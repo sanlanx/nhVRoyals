@@ -1,0 +1,767 @@
+[
+  {
+    "id": "R-TS-01",
+    "zone": "territorial",
+    "domain": "physical",
+    "action": "observe_record",
+    "title": "观察、记录与证据固定",
+    "threat_min": 0,
+    "threat_max": 100,
+    "target_categories": [
+      "all"
+    ],
+    "authority": "海警舰艇指挥员",
+    "legal_basis": [
+      "UNCLOS 第2、17、19、21条",
+      "《海警法》第三章"
+    ],
+    "conditions": "发现外国船舶进入领海或邻近海域，首先建立稳定跟踪与证据链。",
+    "constraints": "不得干扰船舶正常无害通过；记录时间、位置、航向、航速、舷号、行为与通信。",
+    "evidence": [
+      "AIS/雷达航迹",
+      "光电录像",
+      "VHF录音",
+      "现场照片",
+      "船舶识别信息"
+    ],
+    "escalation": "若行为升级，转入识别喊话与警告。",
+    "severity": "low"
+  },
+  {
+    "id": "R-TS-02",
+    "zone": "territorial",
+    "domain": "physical",
+    "action": "hail_identify",
+    "title": "甚高频识别与喊话",
+    "threat_min": 10,
+    "threat_max": 100,
+    "target_categories": [
+      "all"
+    ],
+    "authority": "海警舰艇指挥员",
+    "legal_basis": [
+      "UNCLOS 第21条",
+      "《海警法》第三章",
+      "COLREG 第5-8条"
+    ],
+    "conditions": "目标身份不明或行为异常，需通过VHF16/指定频道要求其表明身份、意图与航向。",
+    "constraints": "使用标准海事用语；同步录音；避免挑衅性语言；保留多语种喊话脚本。",
+    "evidence": [
+      "VHF录音",
+      "喊话记录",
+      "目标回复",
+      "现场影像"
+    ],
+    "escalation": "无回应或继续接近时，实施警告与拦阻。",
+    "severity": "low"
+  },
+  {
+    "id": "R-TS-03",
+    "zone": "territorial",
+    "domain": "physical",
+    "action": "warning_broadcast",
+    "title": "警告与航路管制广播",
+    "threat_min": 30,
+    "threat_max": 100,
+    "target_categories": [
+      "all"
+    ],
+    "authority": "海警舰艇指挥员 / 值班室",
+    "legal_basis": [
+      "UNCLOS 第21条",
+      "《海警法》第三章",
+      "COLREG 第2条"
+    ],
+    "conditions": "目标持续接近敏感岛礁、锚泊或阻碍执法，需明确警告其改变航向。",
+    "constraints": "警告应具体、可执行；避免以广播代替必要的外交沟通；不得威胁使用不成比例武力。",
+    "evidence": [
+      "广播录音",
+      "航迹变化",
+      "现场影像"
+    ],
+    "escalation": "警告无效且威胁持续，依法采取拦阻、驱离。",
+    "severity": "medium"
+  },
+  {
+    "id": "R-TS-04",
+    "zone": "territorial",
+    "domain": "physical",
+    "action": "intercept_stop",
+    "title": "拦阻与要求停船",
+    "threat_min": 50,
+    "threat_max": 100,
+    "target_categories": [
+      "fishing",
+      "merchant",
+      "research",
+      "unknown",
+      "coast_guard"
+    ],
+    "authority": "海警舰艇指挥员；高风险时上报指挥中心",
+    "legal_basis": [
+      "UNCLOS 第21、27条",
+      "《海警法》第三章",
+      "COLREG 第8、13-18条"
+    ],
+    "conditions": "有合理理由怀疑目标实施违法活动，且警告无效；目标非军用舰艇。",
+    "constraints": "保持安全距离与避碰余量；不得横越他船船首；不得使用武力迫停，除非存在紧迫危险且符合比例原则。",
+    "evidence": [
+      "航迹与速度变化",
+      "光电录像",
+      "VHF录音",
+      "执法记录仪"
+    ],
+    "escalation": "目标停船后进入登临检查；拒不停船则跟踪并请求增援。",
+    "severity": "high"
+  },
+  {
+    "id": "R-TS-05",
+    "zone": "territorial",
+    "domain": "physical",
+    "action": "board_inspect",
+    "title": "登临、检查与查证",
+    "threat_min": 55,
+    "threat_max": 100,
+    "target_categories": [
+      "fishing",
+      "merchant",
+      "research",
+      "unknown"
+    ],
+    "authority": "海警舰艇指挥员 + 法制审核",
+    "legal_basis": [
+      "UNCLOS 第21、27条",
+      "《海警法》第三章",
+      "《渔业法》"
+    ],
+    "conditions": "目标已停船，存在涉嫌非法捕捞、走私、污染、无证调查等具体违法线索。",
+    "constraints": "出示执法证件；说明检查范围；保障人员安全；避免进入封闭舱室强行搜查；尊重船旗国领事通知义务。",
+    "evidence": [
+      "登临检查笔录",
+      "证件与船籍资料",
+      "渔获/货物照片",
+      "船员证言"
+    ],
+    "escalation": "发现违法证据后依法扣押或驱离；无违法则尽快放行并说明。",
+    "severity": "high"
+  },
+  {
+    "id": "R-TS-06",
+    "zone": "territorial",
+    "domain": "physical",
+    "action": "expel",
+    "title": "驱离",
+    "threat_min": 60,
+    "threat_max": 100,
+    "target_categories": [
+      "fishing",
+      "merchant",
+      "research",
+      "unknown",
+      "coast_guard"
+    ],
+    "authority": "海警舰艇指挥员；高风险时上报",
+    "legal_basis": [
+      "UNCLOS 第21、27条",
+      "《海警法》第三章、第四章"
+    ],
+    "conditions": "外国船舶在领海内从事非无害活动，或拒不服从合法执法指令。",
+    "constraints": "选择安全航向与最低必要强度；不得对非军用船舶使用致命武力；为人员留出撤离通道；同步取证。",
+    "evidence": [
+      "驱离指令",
+      "航迹复现",
+      "现场影像",
+      "通信记录"
+    ],
+    "escalation": "驱离后持续监视；如再次进入，评估扣押与外交交涉。",
+    "severity": "high"
+  },
+  {
+    "id": "R-TS-07",
+    "zone": "territorial",
+    "domain": "physical",
+    "action": "seize_detain",
+    "title": "扣押船舶与人员",
+    "threat_min": 70,
+    "threat_max": 100,
+    "target_categories": [
+      "fishing",
+      "merchant",
+      "unknown"
+    ],
+    "authority": "海警机构负责人 + 法制部门 + 上级指挥",
+    "legal_basis": [
+      "UNCLOS 第27、73条",
+      "《海警法》第三章、第四章",
+      "《渔业法》法律责任"
+    ],
+    "conditions": "有充分证据证明严重违法，且现场控制条件允许；非军用舰艇。",
+    "constraints": "必须履行告知、通知船旗国、司法/行政程序；保障人员基本权利；避免在恶劣海况下强行跳帮。",
+    "evidence": [
+      "完整证据链",
+      "扣押清单",
+      "船旗国通知",
+      "人员名单",
+      "法律文书"
+    ],
+    "escalation": "进入司法或行政处理程序；同步启动领事与外交沟通。",
+    "severity": "severe"
+  },
+  {
+    "id": "R-CZ-01",
+    "zone": "contiguous",
+    "domain": "physical",
+    "action": "board_inspect",
+    "title": "毗连区特定事项检查",
+    "threat_min": 40,
+    "threat_max": 100,
+    "target_categories": [
+      "merchant",
+      "fishing",
+      "unknown"
+    ],
+    "authority": "海警舰艇指挥员 + 法制审核",
+    "legal_basis": [
+      "UNCLOS 第33条",
+      "《领海及毗连区法》第13条",
+      "《海警法》第三章"
+    ],
+    "conditions": "涉嫌违反海关、财政、移民、卫生等特定法律规章，且行为发生在毗连区内。",
+    "constraints": "仅限UNCLOS第33条所列事项；不得将毗连区执法扩大至一般刑事或主权争议。",
+    "evidence": [
+      "违法线索",
+      "登临记录",
+      "货物/人员证件",
+      "现场影像"
+    ],
+    "escalation": "构成严重违法的，依法扣留并移交主管机关。",
+    "severity": "medium"
+  },
+  {
+    "id": "R-CZ-02",
+    "zone": "contiguous",
+    "domain": "physical",
+    "action": "expel",
+    "title": "毗连区警告与驱离",
+    "threat_min": 55,
+    "threat_max": 100,
+    "target_categories": [
+      "fishing",
+      "merchant",
+      "unknown"
+    ],
+    "authority": "海警舰艇指挥员",
+    "legal_basis": [
+      "UNCLOS 第33条",
+      "《海警法》第三章"
+    ],
+    "conditions": "目标在毗连区内实施或准备实施特定违法行为，警告无效。",
+    "constraints": "行动应限于防止和惩治特定违法；避免影响正常航行；同步记录。",
+    "evidence": [
+      "警告记录",
+      "航迹",
+      "影像"
+    ],
+    "escalation": "反复进入的，评估扣押与外交沟通。",
+    "severity": "medium"
+  },
+  {
+    "id": "R-EEZ-01",
+    "zone": "eez",
+    "domain": "physical",
+    "action": "observe_record",
+    "title": "专属经济区监视与识别",
+    "threat_min": 0,
+    "threat_max": 100,
+    "target_categories": [
+      "all"
+    ],
+    "authority": "海警舰艇指挥员",
+    "legal_basis": [
+      "UNCLOS 第56、58、73条",
+      "《专属经济区和大陆架法》"
+    ],
+    "conditions": "在专属经济区发现外国船舶活动，首先确认船旗、船型、作业性质与是否持有许可。",
+    "constraints": "尊重航行自由与船旗国管辖权；不得仅以存在为由实施强制措施。",
+    "evidence": [
+      "AIS/雷达",
+      "光电",
+      "船舶证书",
+      "作业许可信息"
+    ],
+    "escalation": "发现具体违法线索的，进入喊话与查证。",
+    "severity": "low"
+  },
+  {
+    "id": "R-EEZ-02",
+    "zone": "eez",
+    "domain": "physical",
+    "action": "board_inspect",
+    "title": "专属经济区渔业登临检查",
+    "threat_min": 50,
+    "threat_max": 100,
+    "target_categories": [
+      "fishing"
+    ],
+    "authority": "海警舰艇指挥员 + 法制审核 + 渔业主管部门",
+    "legal_basis": [
+      "UNCLOS 第56、73条",
+      "《专属经济区和大陆架法》第12条",
+      "《渔业法》"
+    ],
+    "conditions": "有合理理由怀疑无证捕捞、使用禁用渔具、捕捞受保护物种或违反双边渔业安排。",
+    "constraints": "优先通过船旗国通报/双边机制；如登临，应避免使用武力，除非必要；不得扣押船员作为人质。",
+    "evidence": [
+      "渔获种类与数量",
+      "渔具",
+      "作业日志",
+      "AIS轨迹",
+      "许可证"
+    ],
+    "escalation": "依法采取罚款、没收渔获/渔具、扣留船舶等措施，并通知船旗国。",
+    "severity": "high"
+  },
+  {
+    "id": "R-EEZ-03",
+    "zone": "eez",
+    "domain": "physical",
+    "action": "expel",
+    "title": "专属经济区驱离",
+    "threat_min": 65,
+    "threat_max": 100,
+    "target_categories": [
+      "fishing",
+      "research",
+      "unknown"
+    ],
+    "authority": "海警舰艇指挥员；高风险上报",
+    "legal_basis": [
+      "UNCLOS 第56、73条",
+      "《海警法》第三章"
+    ],
+    "conditions": "外国船舶在专属经济区内从事严重违法资源开发或未经许可的调查，且拒不停止。",
+    "constraints": "驱离应与违法程度相称；不得危及船舶与人员安全；避免在争议未决海域单方面升级。",
+    "evidence": [
+      "违法作业影像",
+      "航迹",
+      "警告记录",
+      "许可核查"
+    ],
+    "escalation": "持续违法或拒不离场的，评估扣留与外交交涉。",
+    "severity": "high"
+  },
+  {
+    "id": "R-EEZ-04",
+    "zone": "eez",
+    "domain": "physical",
+    "action": "seize_detain",
+    "title": "专属经济区扣留",
+    "threat_min": 75,
+    "threat_max": 100,
+    "target_categories": [
+      "fishing",
+      "research"
+    ],
+    "authority": "海警机构负责人 + 法制部门 + 上级指挥",
+    "legal_basis": [
+      "UNCLOS 第73条",
+      "《专属经济区和大陆架法》第12条",
+      "《渔业法》"
+    ],
+    "conditions": "严重违反渔业或海洋科研管理法规，证据充分，且已履行必要程序。",
+    "constraints": "UNCLOS第73条要求避免使用武力，除非必要；扣留后应迅速通知船旗国并启动司法/行政程序。",
+    "evidence": [
+      "证据链",
+      "扣留清单",
+      "船旗国通知",
+      "法律文书"
+    ],
+    "escalation": "进入司法程序；同步开展领事探视与外交沟通。",
+    "severity": "severe"
+  },
+  {
+    "id": "R-EEZ-05",
+    "zone": "eez",
+    "domain": "physical",
+    "action": "monitor_warship",
+    "title": "军用舰艇监视与伴航",
+    "threat_min": 0,
+    "threat_max": 100,
+    "target_categories": [
+      "navy"
+    ],
+    "authority": "海警指挥中心 + 海军/外交协调",
+    "legal_basis": [
+      "UNCLOS 第32、95、110条",
+      "CUES 2014",
+      "《海警法》第二章"
+    ],
+    "conditions": "外国军用舰艇在专属经济区或国际航道通过；海警不适用登临、扣押等执法程序。",
+    "constraints": "保持安全距离；不阻碍航行；通过CUES通信；避免模拟攻击、火控照射等危险动作；外交抗议另行处理。",
+    "evidence": [
+      "航迹",
+      "光电影像",
+      "通信记录",
+      "航行警告"
+    ],
+    "escalation": "如进入领海，依据领海制度要求其离开并启动外交渠道；不自行升级。",
+    "severity": "high"
+  },
+  {
+    "id": "R-EEZ-06",
+    "zone": "eez",
+    "domain": "physical",
+    "action": "intercept_stop",
+    "title": "未经许可调查船拦阻",
+    "threat_min": 55,
+    "threat_max": 100,
+    "target_categories": [
+      "research"
+    ],
+    "authority": "海警舰艇指挥员 + 海洋主管部门",
+    "legal_basis": [
+      "UNCLOS 第56、245、246条",
+      "《专属经济区和大陆架法》第4条"
+    ],
+    "conditions": "外国调查船在专属经济区内进行海洋科学研究，未按规定申请或违反许可条件。",
+    "constraints": "避免靠近拖曳阵列；保持安全距离；不得破坏科研设备；优先通过喊话与外交渠道解决。",
+    "evidence": [
+      "作业类型",
+      "拖曳设备影像",
+      "AIS航迹",
+      "许可核查"
+    ],
+    "escalation": "必要时要求停止作业并离开；严重者依法处理。",
+    "severity": "high"
+  },
+  {
+    "id": "R-HS-01",
+    "zone": "high_seas",
+    "domain": "physical",
+    "action": "monitor_warship",
+    "title": "公海监视与航行安全",
+    "threat_min": 0,
+    "threat_max": 100,
+    "target_categories": [
+      "all"
+    ],
+    "authority": "海警舰艇指挥员",
+    "legal_basis": [
+      "UNCLOS 第87、110条",
+      "COLREG"
+    ],
+    "conditions": "在公海或超出200海里的海域发现目标；沿海国一般无执法管辖权。",
+    "constraints": "尊重船旗国专属管辖；仅在海盗、奴役、未经许可广播等有限情形下行使登临权；优先监视与救援。",
+    "evidence": [
+      "航迹",
+      "影像",
+      "通信记录"
+    ],
+    "escalation": "发现海盗、暴力劫船等情形，按SUA与国内法启动合作程序。",
+    "severity": "medium"
+  },
+  {
+    "id": "R-HS-02",
+    "zone": "high_seas",
+    "domain": "physical",
+    "action": "rescue",
+    "title": "海上人命救助",
+    "threat_min": 0,
+    "threat_max": 100,
+    "target_categories": [
+      "all"
+    ],
+    "authority": "海警舰艇指挥员 / 搜救中心",
+    "legal_basis": [
+      "SOLAS 第V章",
+      "SAR 1979",
+      "UNCLOS 第98条"
+    ],
+    "conditions": "发现遇险、落水、船舶故障或人员伤亡。",
+    "constraints": "救人优先；与RCC协调；不得以救助为名改变主权现状；记录救助过程。",
+    "evidence": [
+      "救助日志",
+      "医疗记录",
+      "影像",
+      "RCC通信"
+    ],
+    "escalation": "救助完成后移交或护送；同步开展人道叙事。",
+    "severity": "low"
+  },
+  {
+    "id": "R-ANY-01",
+    "zone": "any",
+    "domain": "physical",
+    "action": "cues_communicate",
+    "title": "海上意外相遇安全通信",
+    "threat_min": 30,
+    "threat_max": 100,
+    "target_categories": [
+      "navy",
+      "coast_guard"
+    ],
+    "authority": "舰艇指挥员 / 编队指挥",
+    "legal_basis": [
+      "CUES 2014",
+      "COLREG 第5-8条",
+      "《海警法》第二章"
+    ],
+    "conditions": "与外方政府船舶、军用舰艇近距离相遇，存在误判风险。",
+    "constraints": "使用标准信号与频道；明确意图；保持安全距离；避免危险机动与火控雷达照射。",
+    "evidence": [
+      "通信录音",
+      "航迹",
+      "影像"
+    ],
+    "escalation": "误判风险上升时，通过热线与外交渠道降级。",
+    "severity": "medium"
+  },
+  {
+    "id": "R-ANY-02",
+    "zone": "any",
+    "domain": "physical",
+    "action": "pollution_response",
+    "title": "海洋污染应急处置",
+    "threat_min": 20,
+    "threat_max": 100,
+    "target_categories": [
+      "merchant",
+      "fishing",
+      "research",
+      "unknown"
+    ],
+    "authority": "海警指挥中心 + 海事/生态环境部门",
+    "legal_basis": [
+      "UNCLOS 第192、194、211条",
+      "MARPOL",
+      "《海洋环境保护法》"
+    ],
+    "conditions": "发现油污、化学品泄漏、垃圾倾倒或船舶排污嫌疑。",
+    "constraints": "先控制污染源与救助人员；依法取样；避免破坏证据；跨部门通报。",
+    "evidence": [
+      "水质样本",
+      "油污影像",
+      "船舶排污记录",
+      "AIS航迹"
+    ],
+    "escalation": "涉嫌犯罪的，移交司法机关；同步发布环境信息。",
+    "severity": "medium"
+  },
+  {
+    "id": "R-ANY-03",
+    "zone": "any",
+    "domain": "cognitive",
+    "action": "public_evidence_package",
+    "title": "可验证证据包发布",
+    "threat_min": 20,
+    "threat_max": 100,
+    "target_categories": [
+      "all"
+    ],
+    "authority": "宣传/新闻部门 + 法制部门 + 指挥中心",
+    "legal_basis": [
+      "信息公开与新闻发布相关规定",
+      "《海警法》第五章"
+    ],
+    "conditions": "现场行动已形成完整证据链，需在黄金窗口内对外说明事实。",
+    "constraints": "只发布可核验事实；保护个人隐私与行动安全；标注时间、坐标、来源；避免夸大与煽动性语言；中英双语。",
+    "evidence": [
+      "时间戳影像",
+      "AIS/雷达截图",
+      "法律依据",
+      "第三方可验证信息"
+    ],
+    "escalation": "出现虚假信息时，以事实更正而非情绪对抗回应。",
+    "severity": "low"
+  },
+  {
+    "id": "R-ANY-04",
+    "zone": "any",
+    "domain": "cognitive",
+    "action": "legal_position_brief",
+    "title": "法律立场与技术简报",
+    "threat_min": 30,
+    "threat_max": 100,
+    "target_categories": [
+      "all"
+    ],
+    "authority": "法制部门 + 外交/宣传部门",
+    "legal_basis": [
+      "UNCLOS",
+      "《海警法》",
+      "DOC 2002"
+    ],
+    "conditions": "事件涉及岛礁法律地位、执法管辖权或国际法解释争议。",
+    "constraints": "并列呈现各方立场；避免把国内法直接等同于国际法；引用原文与官方链接；不做主权裁决。",
+    "evidence": [
+      "法律条文",
+      "官方声明",
+      "地图与坐标",
+      "学术/第三方分析"
+    ],
+    "escalation": "争议升级时，建议启动外交磋商与第三方观察。",
+    "severity": "low"
+  },
+  {
+    "id": "R-ANY-05",
+    "zone": "any",
+    "domain": "cognitive",
+    "action": "ship_to_ship_message",
+    "title": "舷对舷多语种信息传递",
+    "threat_min": 40,
+    "threat_max": 100,
+    "target_categories": [
+      "coast_guard",
+      "navy",
+      "fishing",
+      "merchant"
+    ],
+    "authority": "舰艇指挥员 + 翻译/联络官",
+    "legal_basis": [
+      "CUES 2014",
+      "COLREG 第5-8条"
+    ],
+    "conditions": "需要直接向目标船舶说明意图、警告风险或提出避碰建议。",
+    "constraints": "使用标准海事英语/目标语言；语句简短、可执行；避免侮辱性与威胁性表达；全程录音。",
+    "evidence": [
+      "通信录音",
+      "目标回复",
+      "航迹变化"
+    ],
+    "escalation": "通信无效时，使用灯光/旗语/汽笛等备用手段。",
+    "severity": "low"
+  },
+  {
+    "id": "R-ANY-06",
+    "zone": "any",
+    "domain": "cognitive",
+    "action": "third_party_observer",
+    "title": "第三方观察与透明机制",
+    "threat_min": 60,
+    "threat_max": 100,
+    "target_categories": [
+      "all"
+    ],
+    "authority": "指挥中心 + 外交部门",
+    "legal_basis": [
+      "DOC 2002",
+      "UNCLOS 第十五部分"
+    ],
+    "conditions": "事件高度敏感、国际舆论关注度高，单方面叙述难以获得信任。",
+    "constraints": "邀请中立媒体、学者或地区机制观察；确保安全与保密边界；不选择性展示。",
+    "evidence": [
+      "观察记录",
+      "第三方声明",
+      "影像",
+      "时间线"
+    ],
+    "escalation": "观察结果与官方叙述不一致时，公开更正并说明。",
+    "severity": "medium"
+  },
+  {
+    "id": "R-ANY-07",
+    "zone": "any",
+    "domain": "cognitive",
+    "action": "hotline_deescalation",
+    "title": "热线与外交降级",
+    "threat_min": 50,
+    "threat_max": 100,
+    "target_categories": [
+      "all"
+    ],
+    "authority": "指挥中心 + 外交部门",
+    "legal_basis": [
+      "UN Charter 第33条",
+      "DOC 2002",
+      "CUES 2014"
+    ],
+    "conditions": "出现近距离对峙、误判风险或人员安全受到威胁。",
+    "constraints": "热线内容保密、专业、可核查；避免公开最后通牒；为对方保留降级空间。",
+    "evidence": [
+      "通话记录",
+      "双方声明",
+      "现场态势变化"
+    ],
+    "escalation": "降级失败时，维持安全距离并寻求更高层级沟通。",
+    "severity": "medium"
+  },
+  {
+    "id": "R-ANY-08",
+    "zone": "any",
+    "domain": "cognitive",
+    "action": "fact_check_response",
+    "title": "虚假信息事实更正",
+    "threat_min": 30,
+    "threat_max": 100,
+    "target_categories": [
+      "all"
+    ],
+    "authority": "新闻/宣传部门 + 法制部门",
+    "legal_basis": [
+      "信息公开与新闻发布相关规定"
+    ],
+    "conditions": "出现与现场证据明显不符的叙事或被广泛传播的虚假信息。",
+    "constraints": "以证据与时间线回应；避免人身攻击、泄露隐私、定向骚扰；不使用虚假账号或机器人放大。",
+    "evidence": [
+      "原始影像",
+      "AIS数据",
+      "第三方报道",
+      "法律文本"
+    ],
+    "escalation": "重复虚假信息时，发布完整证据包并邀请第三方核验。",
+    "severity": "low"
+  },
+  {
+    "id": "R-ANY-09",
+    "zone": "any",
+    "domain": "cognitive",
+    "action": "fisher_safety_notice",
+    "title": "渔民安全与航行通告",
+    "threat_min": 10,
+    "threat_max": 100,
+    "target_categories": [
+      "fishing"
+    ],
+    "authority": "海警指挥中心 + 渔业主管部门",
+    "legal_basis": [
+      "SOLAS 第V章",
+      "《海上交通安全法》"
+    ],
+    "conditions": "海况恶化、演习区域、对峙区域或存在航行风险。",
+    "constraints": "使用渔民可理解的语言与频道；提供避风港、救助电话与安全航线；不利用通知制造恐慌。",
+    "evidence": [
+      "气象数据",
+      "航行警告",
+      "渔民回执"
+    ],
+    "escalation": "遇险时转入搜救程序。",
+    "severity": "low"
+  },
+  {
+    "id": "R-ANY-10",
+    "zone": "any",
+    "domain": "cognitive",
+    "action": "after_action_transparency",
+    "title": "行动后透明报告",
+    "threat_min": 20,
+    "threat_max": 100,
+    "target_categories": [
+      "all"
+    ],
+    "authority": "指挥中心 + 法制/新闻部门",
+    "legal_basis": [
+      "信息公开与新闻发布相关规定",
+      "DOC 2002"
+    ],
+    "conditions": "行动结束或进入稳定阶段，需对内复盘、对外说明。",
+    "constraints": "包含事实、法律依据、证据、人员伤亡与环境影响；承认不确定性；提出改进措施。",
+    "evidence": [
+      "行动日志",
+      "证据清单",
+      "评估数据",
+      "第三方反馈"
+    ],
+    "escalation": "发现执法过错时，启动问责与纠正程序。",
+    "severity": "low"
+  }
+]

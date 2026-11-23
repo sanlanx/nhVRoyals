@@ -1,0 +1,26 @@
+[
+  {
+    "id": "DOC-UNCLOS-EN",
+    "instrument_id": "UNCLOS",
+    "language": "en",
+    "title": "《联合国海洋法公约》英文作准本",
+    "path": "/docs/unclos_e.pdf",
+    "bytes": 980298,
+    "sha256": "b7e16c2d2140cca5f391b108d652690b1ff4d00b5f959effc060f8b15ffaf336",
+    "source_url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+    "license": "UN public document",
+    "note": "Local mirror for offline reading; official UN text prevails."
+  },
+  {
+    "id": "DOC-UNCLOS-ZH",
+    "instrument_id": "UNCLOS",
+    "language": "zh",
+    "title": "《联合国海洋法公约》中文本",
+    "path": "/docs/unclos_c.pdf",
+    "bytes": 937462,
+    "sha256": "e5ae81ce983725b7766f3ee0ece6f7dabda3675b5f141ed067b03215e7e0754d",
+    "source_url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_c.pdf",
+    "license": "UN public document",
+    "note": "Local mirror for offline reading; official UN text prevails."
+  }
+]

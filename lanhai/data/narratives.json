@@ -1,0 +1,213 @@
+[
+  {
+    "id": "NAR-01",
+    "title": "“灰色地带/民兵船”叙事",
+    "frame": "gray_zone",
+    "volume": 46,
+    "tone": -0.52,
+    "trend": "up",
+    "source_count": 14,
+    "countries": [
+      "PHL",
+      "USA",
+      "JPN"
+    ],
+    "keywords": [
+      "militia",
+      "gray zone",
+      "maritime militia",
+      "coercion"
+    ],
+    "summary": "部分外方媒体将渔船编组、海警伴随与岛礁活动描述为“灰色地带胁迫”，强调民用船只与执法力量界限模糊。",
+    "assessment": "叙事把复杂执法行为简化为“胁迫”，易忽视现场挑衅与法律争议；需要以可验证航迹、通信记录与法律依据回应。",
+    "response": "发布多语种事实时间线，区分渔船、海警与海军行为；邀请第三方观察；避免以“舆论战”语言升级对抗。"
+  },
+  {
+    "id": "NAR-02",
+    "title": "“危险拦截/水炮”叙事",
+    "frame": "dangerous_intercept",
+    "volume": 39,
+    "tone": -0.61,
+    "trend": "up",
+    "source_count": 11,
+    "countries": [
+      "PHL",
+      "USA",
+      "AUS"
+    ],
+    "keywords": [
+      "water cannon",
+      "blocking",
+      "collision",
+      "dangerous maneuver"
+    ],
+    "summary": "现场视频与船桥视角被快速剪辑传播，聚焦水炮、横切与近距离机动，形成“危险执法”印象。",
+    "assessment": "短视频去语境化风险高；需要完整时间线、双方航迹与COLREG分析，避免只发布片段。",
+    "response": "在24小时内发布原始长镜头、AIS/雷达复现与避碰规则说明；承认操作风险；提出联合调查。"
+  },
+  {
+    "id": "NAR-03",
+    "title": "“仲裁裁决即国际法”叙事",
+    "frame": "arbitration",
+    "volume": 28,
+    "tone": -0.22,
+    "trend": "flat",
+    "source_count": 9,
+    "countries": [
+      "PHL",
+      "USA",
+      "FRA"
+    ],
+    "keywords": [
+      "arbitration",
+      "UNCLOS",
+      "legal ruling",
+      "binding"
+    ],
+    "summary": "部分评论将2016年仲裁裁决等同于普遍接受的国际法，要求各方以此为基础行动。",
+    "assessment": "裁决效力与管辖权存在根本争议；中国不接受、不承认；需要并列呈现双方法律立场，而非简单否认。",
+    "response": "发布法律问答，引述UNCLOS第十五部分与中方立场文件；强调谈判协商与DOC/COC进程。"
+  },
+  {
+    "id": "NAR-04",
+    "title": "“航行自由受威胁”叙事",
+    "frame": "freedom_of_navigation",
+    "volume": 33,
+    "tone": -0.18,
+    "trend": "up",
+    "source_count": 12,
+    "countries": [
+      "USA",
+      "JPN",
+      "AUS",
+      "SGP"
+    ],
+    "keywords": [
+      "freedom of navigation",
+      "FONOP",
+      "international waters",
+      "shipping lane"
+    ],
+    "summary": "域外国家以航行自由为框架解释军舰通过、联合巡航与对华批评，强调商船与供应链安全。",
+    "assessment": "航行自由是共同利益，但军舰行动与商船航行需区分；可借共同利益降低对抗叙事。",
+    "response": "强调商船航行安全与南海航道开放；公布护渔护航与搜救数据；避免把航行自由等同于军事存在。"
+  },
+  {
+    "id": "NAR-05",
+    "title": "“非法捕鱼/生态破坏”叙事",
+    "frame": "illegal_fishing",
+    "volume": 21,
+    "tone": -0.44,
+    "trend": "flat",
+    "source_count": 8,
+    "countries": [
+      "PHL",
+      "IDN",
+      "MYS"
+    ],
+    "keywords": [
+      "IUU fishing",
+      "cyanide",
+      "coral damage",
+      "fish stocks"
+    ],
+    "summary": "周边国家媒体关注外国渔船非法捕捞、破坏珊瑚与渔业资源枯竭，要求更强执法。",
+    "assessment": "该叙事与资源管理共同利益高度重合，可作为合作切入点；需避免将其民族化。",
+    "response": "推动联合渔业资源评估、增殖放流与IUU信息共享；公开执法数据；邀请区域渔业组织参与。"
+  },
+  {
+    "id": "NAR-06",
+    "title": "“岛礁军事化”叙事",
+    "frame": "militarization",
+    "volume": 42,
+    "tone": -0.58,
+    "trend": "up",
+    "source_count": 15,
+    "countries": [
+      "USA",
+      "PHL",
+      "JPN",
+      "AUS"
+    ],
+    "keywords": [
+      "militarization",
+      "runway",
+      "missiles",
+      "radar",
+      "artificial island"
+    ],
+    "summary": "卫星图像与智库报告聚焦岛礁跑道、港池与设施，使用“军事化”框架描述建设活动。",
+    "assessment": "设施性质与用途存在争议；过度强调军事维度会压缩外交空间；应区分民用公共服务与防御设施。",
+    "response": "公开民用设施（灯塔、气象、搜救、渔业服务）的运行数据；邀请记者参访；避免展示武器系统。"
+  },
+  {
+    "id": "NAR-07",
+    "title": "“人道补给/被困人员”叙事",
+    "frame": "humanitarian_supply",
+    "volume": 25,
+    "tone": 0.08,
+    "trend": "up",
+    "source_count": 10,
+    "countries": [
+      "PHL",
+      "USA",
+      "AUS"
+    ],
+    "keywords": [
+      "humanitarian",
+      "resupply",
+      "stranded",
+      "food and water"
+    ],
+    "summary": "菲律宾将仁爱礁补给行动框定为人道主义任务，强调被困人员的基本需求。",
+    "assessment": "人道框架具有强道德感召；简单阻拦会被解读为不人道。应区分生活物资与建筑材料，并提供可核查安排。",
+    "response": "提出经核查的人道补给通道与透明清单；强调人员安全与人道原则；避免将补给政治化。"
+  },
+  {
+    "id": "NAR-08",
+    "title": "“历史性权利/先占”叙事",
+    "frame": "historic_rights",
+    "volume": 18,
+    "tone": 0.12,
+    "trend": "flat",
+    "source_count": 7,
+    "countries": [
+      "CHN",
+      "VNM",
+      "TWN"
+    ],
+    "keywords": [
+      "historic rights",
+      "prior occupation",
+      "ancient maps",
+      "sovereignty"
+    ],
+    "summary": "中方与越方媒体均强调历史性权利、先占与长期管辖，援引古地图、渔民口述与行政记录。",
+    "assessment": "历史叙事能凝聚国内共识，但国际受众接受度有限；需要与UNCLOS框架衔接，避免自说自话。",
+    "response": "以史料、考古与行政档案做公开学术研讨；同时用UNCLOS语言解释立场；避免民族主义动员。"
+  },
+  {
+    "id": "NAR-09",
+    "title": "“东盟中心性/COC谈判”叙事",
+    "frame": "asean_centrality",
+    "volume": 16,
+    "tone": 0.18,
+    "trend": "up",
+    "source_count": 9,
+    "countries": [
+      "IDN",
+      "MYS",
+      "SGP",
+      "VNM"
+    ],
+    "keywords": [
+      "ASEAN centrality",
+      "COC",
+      "code of conduct",
+      "diplomacy"
+    ],
+    "summary": "东南亚媒体与智库关注COC磋商进度，强调东盟中心性、危机沟通与避免冲突机制。",
+    "assessment": "该叙事为降级与合作提供空间；可将执法行动嵌入地区规则进程，而非单边对抗。",
+    "response": "支持COC磋商与热线机制；发布区域公共产品清单（搜救、气象、渔业）；邀请东盟观察员。"
+  }
+]

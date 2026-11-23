@@ -1,0 +1,367 @@
+[
+  {
+    "id": "SA-GULF",
+    "name": "北部湾",
+    "name_en": "Gulf of Tonkin",
+    "code": "SCS-N01",
+    "risk": "中",
+    "color": "#3f9fb5",
+    "polygon": [
+      [
+        105.0,
+        17.0
+      ],
+      [
+        110.5,
+        17.0
+      ],
+      [
+        110.5,
+        22.2
+      ],
+      [
+        105.5,
+        22.2
+      ]
+    ],
+    "description": "中越北部湾划界与渔业合作重点海域；走私、越界捕捞与航行冲突风险并存。",
+    "feature_ids": [
+      "F-ZHONGJIAN",
+      "F-SHANHU"
+    ],
+    "type": "analytic_subregion",
+    "synthetic": false
+  },
+  {
+    "id": "SA-XISHA",
+    "name": "西沙海域",
+    "name_en": "Paracel Islands",
+    "code": "SCS-N02",
+    "risk": "高",
+    "color": "#47b7b0",
+    "polygon": [
+      [
+        110.0,
+        15.0
+      ],
+      [
+        113.6,
+        15.0
+      ],
+      [
+        113.6,
+        17.6
+      ],
+      [
+        110.0,
+        17.6
+      ]
+    ],
+    "description": "西沙群岛及周边航道；主权与渔业纠纷敏感，台风季海况复杂。",
+    "feature_ids": [
+      "F-YONGXING",
+      "F-CHENHANG",
+      "F-BEIJIAO"
+    ],
+    "type": "analytic_subregion",
+    "synthetic": false
+  },
+  {
+    "id": "SA-ZHONGSHA",
+    "name": "中沙海域",
+    "name_en": "Macclesfield Bank",
+    "code": "SCS-N03",
+    "risk": "中",
+    "color": "#4aa3c7",
+    "polygon": [
+      [
+        113.6,
+        13.0
+      ],
+      [
+        116.6,
+        13.0
+      ],
+      [
+        116.6,
+        17.2
+      ],
+      [
+        113.6,
+        17.2
+      ]
+    ],
+    "description": "中沙大环礁与黄岩岛以西海域；水下滩体多，商船与渔船交通流密集。",
+    "feature_ids": [
+      "F-ZHONGSHA",
+      "F-HUANGYAN"
+    ],
+    "type": "analytic_subregion",
+    "synthetic": false
+  },
+  {
+    "id": "SA-NS-N",
+    "name": "南沙北部海域",
+    "name_en": "North Spratlys",
+    "code": "SCS-N04",
+    "risk": "高",
+    "color": "#e0a052",
+    "polygon": [
+      [
+        111.0,
+        9.5
+      ],
+      [
+        116.8,
+        9.5
+      ],
+      [
+        116.8,
+        12.8
+      ],
+      [
+        111.0,
+        12.8
+      ]
+    ],
+    "description": "南沙岛礁最密集区域；多国驻守点、补给航线与渔业活动高度交织。",
+    "feature_ids": [
+      "F-TAIPING",
+      "F-ZHONGYE",
+      "F-TIEXIAN",
+      "F-NANXUN"
+    ],
+    "type": "analytic_subregion",
+    "synthetic": false
+  },
+  {
+    "id": "SA-NS-C",
+    "name": "南沙中部海域",
+    "name_en": "Central Spratlys",
+    "code": "SCS-N05",
+    "risk": "高",
+    "color": "#e07a58",
+    "polygon": [
+      [
+        111.0,
+        7.5
+      ],
+      [
+        116.8,
+        7.5
+      ],
+      [
+        116.8,
+        9.5
+      ],
+      [
+        111.0,
+        9.5
+      ]
+    ],
+    "description": "仁爱礁、仙宾礁、信义礁等热点集中；补给与执法对峙频发。",
+    "feature_ids": [
+      "F-RENAI",
+      "F-XIANBIN",
+      "F-XINYI",
+      "F-BISHENG"
+    ],
+    "type": "analytic_subregion",
+    "synthetic": false
+  },
+  {
+    "id": "SA-NS-S",
+    "name": "南沙南部海域",
+    "name_en": "South Spratlys",
+    "code": "SCS-N06",
+    "risk": "中",
+    "color": "#c78b52",
+    "polygon": [
+      [
+        110.5,
+        3.0
+      ],
+      [
+        116.8,
+        3.0
+      ],
+      [
+        116.8,
+        7.5
+      ],
+      [
+        110.5,
+        7.5
+      ]
+    ],
+    "description": "南沙南部礁体与油气区块；马来西亚、文莱、越南主张重叠。",
+    "feature_ids": [
+      "F-DANWAN",
+      "F-NANTONG",
+      "F-NANHAI"
+    ],
+    "type": "analytic_subregion",
+    "synthetic": false
+  },
+  {
+    "id": "SA-HUANGYAN",
+    "name": "黄岩岛海域",
+    "name_en": "Scarborough Shoal",
+    "code": "SCS-N07",
+    "risk": "高",
+    "color": "#e05555",
+    "polygon": [
+      [
+        116.6,
+        13.5
+      ],
+      [
+        119.8,
+        13.5
+      ],
+      [
+        119.8,
+        16.8
+      ],
+      [
+        116.6,
+        16.8
+      ]
+    ],
+    "description": "黄岩岛及周边传统渔场；渔业、护渔与舆论高度敏感。",
+    "feature_ids": [
+      "F-HUANGYAN"
+    ],
+    "type": "analytic_subregion",
+    "synthetic": false
+  },
+  {
+    "id": "SA-LILE",
+    "name": "礼乐滩—东北海域",
+    "name_en": "Reed Bank / NE Spratlys",
+    "code": "SCS-N08",
+    "risk": "中",
+    "color": "#b78be0",
+    "polygon": [
+      [
+        116.0,
+        9.5
+      ],
+      [
+        119.0,
+        9.5
+      ],
+      [
+        119.0,
+        12.8
+      ],
+      [
+        116.0,
+        12.8
+      ]
+    ],
+    "description": "礼乐滩油气勘探与地震调查活动集中；菲律宾巴拉望以西。",
+    "feature_ids": [
+      "F-LILE",
+      "F-HAIMA"
+    ],
+    "type": "analytic_subregion",
+    "synthetic": false
+  },
+  {
+    "id": "SA-ZENGMI",
+    "name": "曾母暗沙—南康海域",
+    "name_en": "James Shoal / Luconia",
+    "code": "SCS-N09",
+    "risk": "中",
+    "color": "#7fae72",
+    "polygon": [
+      [
+        109.5,
+        2.5
+      ],
+      [
+        114.0,
+        2.5
+      ],
+      [
+        114.0,
+        5.8
+      ],
+      [
+        109.5,
+        5.8
+      ]
+    ],
+    "description": "中国最南端主张区域与马来西亚大陆架主张重叠；渔业与油气活动并存。",
+    "feature_ids": [
+      "F-ZENGMI",
+      "F-BEIKANG",
+      "F-NANKANG"
+    ],
+    "type": "analytic_subregion",
+    "synthetic": false
+  },
+  {
+    "id": "SA-WANAN",
+    "name": "万安滩海域",
+    "name_en": "Vanguard Bank",
+    "code": "SCS-N10",
+    "risk": "高",
+    "color": "#d18b45",
+    "polygon": [
+      [
+        108.0,
+        6.0
+      ],
+      [
+        111.2,
+        6.0
+      ],
+      [
+        111.2,
+        9.5
+      ],
+      [
+        108.0,
+        9.5
+      ]
+    ],
+    "description": "中越油气勘探对峙高发区；钻井平台与补给船活动需重点监测。",
+    "feature_ids": [
+      "F-WANAN"
+    ],
+    "type": "analytic_subregion",
+    "synthetic": false
+  },
+  {
+    "id": "SA-NATUNA",
+    "name": "北纳土纳海域",
+    "name_en": "North Natuna Sea",
+    "code": "SCS-N11",
+    "risk": "中",
+    "color": "#5b9bd5",
+    "polygon": [
+      [
+        104.0,
+        -3.0
+      ],
+      [
+        110.0,
+        -3.0
+      ],
+      [
+        110.0,
+        6.0
+      ],
+      [
+        104.0,
+        6.0
+      ]
+    ],
+    "description": "印度尼西亚纳土纳群岛专属经济区；渔业与能源活动密集。",
+    "feature_ids": [],
+    "type": "analytic_subregion",
+    "synthetic": false
+  }
+]

@@ -1,0 +1,1311 @@
+[
+  {
+    "id": "V-CCG-01",
+    "name": "海警 3301（演示）",
+    "name_en": "CCG Demo 3301",
+    "operator": "中国海警局",
+    "flag": "CHN",
+    "category": "coast_guard",
+    "class_id": "CCG-10000",
+    "homeport": "三亚",
+    "mission": "仁爱礁方向警戒与补给拦截",
+    "status": "patrolling",
+    "mmsi": "999CCG010",
+    "callsign": "SIM-CCG-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "racetrack",
+      "center": [
+        9.9,
+        115.6
+      ],
+      "bearing": 55,
+      "length_nm": 42,
+      "speed_kn": 12,
+      "points": 49,
+      "phase": 0.12
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-CCG-02",
+    "name": "海警 3302（演示）",
+    "name_en": "CCG Demo 3302",
+    "operator": "中国海警局",
+    "flag": "CHN",
+    "category": "coast_guard",
+    "class_id": "CCG-718B",
+    "homeport": "美济礁",
+    "mission": "仙宾礁潟湖口管控",
+    "status": "patrolling",
+    "mmsi": "999CCG020",
+    "callsign": "SIM-CCG-02",
+    "imo": null,
+    "track_spec": {
+      "pattern": "orbit",
+      "center": [
+        9.75,
+        116.55
+      ],
+      "radius_nm": 3.2,
+      "speed_kn": 10,
+      "points": 49,
+      "phase": 0.3
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-CCG-03",
+    "name": "海警 3303（演示）",
+    "name_en": "CCG Demo 3303",
+    "operator": "中国海警局",
+    "flag": "CHN",
+    "category": "coast_guard",
+    "class_id": "CCG-056",
+    "homeport": "黄岩岛",
+    "mission": "黄岩岛潟湖口护渔",
+    "status": "patrolling",
+    "mmsi": "999CCG030",
+    "callsign": "SIM-CCG-03",
+    "imo": null,
+    "track_spec": {
+      "pattern": "racetrack",
+      "center": [
+        15.15,
+        117.75
+      ],
+      "bearing": 300,
+      "length_nm": 26,
+      "speed_kn": 11,
+      "points": 49,
+      "phase": 0.55
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-CCG-04",
+    "name": "海警 3304（演示）",
+    "name_en": "CCG Demo 3304",
+    "operator": "中国海警局",
+    "flag": "CHN",
+    "category": "coast_guard",
+    "class_id": "CCG-618B",
+    "homeport": "中业岛",
+    "mission": "铁线礁登礁活动查证",
+    "status": "patrolling",
+    "mmsi": "999CCG040",
+    "callsign": "SIM-CCG-04",
+    "imo": null,
+    "track_spec": {
+      "pattern": "loiter",
+      "center": [
+        11.05,
+        114.28
+      ],
+      "radius_nm": 2.0,
+      "speed_kn": 8,
+      "points": 49,
+      "phase": 0.45
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-CCG-05",
+    "name": "海警 3305（演示）",
+    "name_en": "CCG Demo 3305",
+    "operator": "中国海警局",
+    "flag": "CHN",
+    "category": "coast_guard",
+    "class_id": "CCG-718B",
+    "homeport": "永暑礁",
+    "mission": "万安滩油气作业监视",
+    "status": "underway",
+    "mmsi": "999CCG050",
+    "callsign": "SIM-CCG-05",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        8.4,
+        110.2
+      ],
+      "end": [
+        7.2,
+        109.1
+      ],
+      "speed_kn": 15,
+      "points": 49,
+      "phase": 0.2
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-CCG-06",
+    "name": "海警 3306（演示）",
+    "name_en": "CCG Demo 3306",
+    "operator": "中国海警局",
+    "flag": "CHN",
+    "category": "coast_guard",
+    "class_id": "CCG-10000",
+    "homeport": "永兴岛",
+    "mission": "中沙方向远海巡航",
+    "status": "underway",
+    "mmsi": "999CCG060",
+    "callsign": "SIM-CCG-06",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        16.2,
+        113.0
+      ],
+      "end": [
+        15.0,
+        115.8
+      ],
+      "speed_kn": 16,
+      "points": 49,
+      "phase": 0.35
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-CCG-07",
+    "name": "海警 3307（演示）",
+    "name_en": "CCG Demo 3307",
+    "operator": "中国海警局",
+    "flag": "CHN",
+    "category": "coast_guard",
+    "class_id": "CCG-056",
+    "homeport": "三亚",
+    "mission": "曾母暗沙方向护渔",
+    "status": "underway",
+    "mmsi": "999CCG070",
+    "callsign": "SIM-CCG-07",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        5.2,
+        111.5
+      ],
+      "end": [
+        3.7,
+        112.2
+      ],
+      "speed_kn": 14,
+      "points": 49,
+      "phase": 0.6
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-CCG-08",
+    "name": "海警 3308（演示）",
+    "name_en": "CCG Demo 3308",
+    "operator": "中国海警局",
+    "flag": "CHN",
+    "category": "coast_guard",
+    "class_id": "CCG-618B",
+    "homeport": "西沙",
+    "mission": "西沙南部航道巡查",
+    "status": "patrolling",
+    "mmsi": "999CCG080",
+    "callsign": "SIM-CCG-08",
+    "imo": null,
+    "track_spec": {
+      "pattern": "orbit",
+      "center": [
+        16.1,
+        111.8
+      ],
+      "radius_nm": 5.0,
+      "speed_kn": 9,
+      "points": 49,
+      "phase": 0.7
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-PLAN-01",
+    "name": "海军 170（演示）",
+    "name_en": "PLAN Demo 170",
+    "operator": "中国人民解放军海军",
+    "flag": "CHN",
+    "category": "navy",
+    "class_id": "PLAN-054A",
+    "homeport": "湛江",
+    "mission": "南沙战备巡逻",
+    "status": "underway",
+    "mmsi": "999PLAN01",
+    "callsign": "SIM-PLAN-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "racetrack",
+      "center": [
+        10.2,
+        113.4
+      ],
+      "bearing": 20,
+      "length_nm": 70,
+      "speed_kn": 16,
+      "points": 49,
+      "phase": 0.25
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-PLAN-02",
+    "name": "海军 601（演示）",
+    "name_en": "PLAN Demo 601",
+    "operator": "中国人民解放军海军",
+    "flag": "CHN",
+    "category": "navy",
+    "class_id": "PLAN-056A",
+    "homeport": "榆林",
+    "mission": "近海警戒",
+    "status": "patrolling",
+    "mmsi": "999PLAN02",
+    "callsign": "SIM-PLAN-02",
+    "imo": null,
+    "track_spec": {
+      "pattern": "orbit",
+      "center": [
+        17.2,
+        112.0
+      ],
+      "radius_nm": 8.0,
+      "speed_kn": 14,
+      "points": 49,
+      "phase": 0.5
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-VCG-01",
+    "name": "越南海警 8001（演示）",
+    "name_en": "VCG Demo 8001",
+    "operator": "越南海警",
+    "flag": "VNM",
+    "category": "coast_guard",
+    "class_id": "VCG-DN2000",
+    "homeport": "金兰湾",
+    "mission": "南沙中部巡逻",
+    "status": "patrolling",
+    "mmsi": "999VCG010",
+    "callsign": "SIM-VCG-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "racetrack",
+      "center": [
+        8.9,
+        113.8
+      ],
+      "bearing": 100,
+      "length_nm": 46,
+      "speed_kn": 12,
+      "points": 49,
+      "phase": 0.65
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-VCG-02",
+    "name": "越南海警 8002（演示）",
+    "name_en": "VCG Demo 8002",
+    "operator": "越南海警",
+    "flag": "VNM",
+    "category": "coast_guard",
+    "class_id": "VCG-TT400",
+    "homeport": "头顿",
+    "mission": "万安滩油气平台护航",
+    "status": "patrolling",
+    "mmsi": "999VCG020",
+    "callsign": "SIM-VCG-02",
+    "imo": null,
+    "track_spec": {
+      "pattern": "orbit",
+      "center": [
+        7.55,
+        109.6
+      ],
+      "radius_nm": 4.0,
+      "speed_kn": 11,
+      "points": 49,
+      "phase": 0.2
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-VPN-01",
+    "name": "越南海军 012（演示）",
+    "name_en": "VPN Demo 012",
+    "operator": "越南人民海军",
+    "flag": "VNM",
+    "category": "navy",
+    "class_id": "VPN-GEPARD",
+    "homeport": "金兰湾",
+    "mission": "南沙南部战备巡逻",
+    "status": "underway",
+    "mmsi": "999VPN010",
+    "callsign": "SIM-VPN-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        9.2,
+        112.5
+      ],
+      "end": [
+        7.0,
+        111.4
+      ],
+      "speed_kn": 15,
+      "points": 49,
+      "phase": 0.4
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-FV-01",
+    "name": "越南渔船 01（演示）",
+    "name_en": "Vietnam FV Demo 01",
+    "operator": "民用渔船",
+    "flag": "VNM",
+    "category": "fishing",
+    "class_id": "FV-STEEL",
+    "homeport": "庆和",
+    "mission": "万安滩邻近海域捕捞",
+    "status": "underway",
+    "mmsi": "999F01000",
+    "callsign": "SIM-F01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "loiter",
+      "center": [
+        7.35,
+        109.4
+      ],
+      "radius_nm": 3.5,
+      "speed_kn": 5,
+      "points": 49,
+      "phase": 0.1
+    },
+    "confidence": 0.65,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-PCG-01",
+    "name": "菲律宾海警 9701（演示）",
+    "name_en": "PCG Demo 9701",
+    "operator": "菲律宾海岸警卫队",
+    "flag": "PHL",
+    "category": "coast_guard",
+    "class_id": "PCG-OPV-2200",
+    "homeport": "巴拉望",
+    "mission": "仁爱礁补给护送",
+    "status": "patrolling",
+    "mmsi": "999PCG010",
+    "callsign": "SIM-PCG-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "racetrack",
+      "center": [
+        9.7,
+        115.95
+      ],
+      "bearing": 250,
+      "length_nm": 36,
+      "speed_kn": 13,
+      "points": 49,
+      "phase": 0.35
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-PCG-02",
+    "name": "菲律宾海警 4401（演示）",
+    "name_en": "PCG Demo 4401",
+    "operator": "菲律宾海岸警卫队",
+    "flag": "PHL",
+    "category": "coast_guard",
+    "class_id": "PCG-PAROLA",
+    "homeport": "巴拉望",
+    "mission": "仙宾礁方向巡逻",
+    "status": "patrolling",
+    "mmsi": "999PCG020",
+    "callsign": "SIM-PCG-02",
+    "imo": null,
+    "track_spec": {
+      "pattern": "loiter",
+      "center": [
+        9.78,
+        116.5
+      ],
+      "radius_nm": 2.5,
+      "speed_kn": 8,
+      "points": 49,
+      "phase": 0.55
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-PN-01",
+    "name": "菲律宾海军 150（演示）",
+    "name_en": "PN Demo 150",
+    "operator": "菲律宾海军",
+    "flag": "PHL",
+    "category": "navy",
+    "class_id": "PN-DELPILAR",
+    "homeport": "甲米地",
+    "mission": "黄岩岛以西监视",
+    "status": "underway",
+    "mmsi": "999PN0100",
+    "callsign": "SIM-PN-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "racetrack",
+      "center": [
+        15.0,
+        117.4
+      ],
+      "bearing": 10,
+      "length_nm": 50,
+      "speed_kn": 14,
+      "points": 49,
+      "phase": 0.2
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-PN-02",
+    "name": "菲律宾海军 160（演示）",
+    "name_en": "PN Demo 160",
+    "operator": "菲律宾海军",
+    "flag": "PHL",
+    "category": "navy",
+    "class_id": "PN-JOSERIZAL",
+    "homeport": "甲米地",
+    "mission": "南沙东部护航",
+    "status": "underway",
+    "mmsi": "999PN0200",
+    "callsign": "SIM-PN-02",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        11.0,
+        117.5
+      ],
+      "end": [
+        9.2,
+        116.4
+      ],
+      "speed_kn": 15,
+      "points": 49,
+      "phase": 0.5
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-FV-02",
+    "name": "菲律宾渔船 02（演示）",
+    "name_en": "Philippines FV Demo 02",
+    "operator": "民用渔船",
+    "flag": "PHL",
+    "category": "fishing",
+    "class_id": "FV-STEEL",
+    "homeport": "巴拉望",
+    "mission": "仁爱礁邻近海域补给",
+    "status": "underway",
+    "mmsi": "999F02000",
+    "callsign": "SIM-F02",
+    "imo": null,
+    "track_spec": {
+      "pattern": "orbit",
+      "center": [
+        9.8,
+        115.8
+      ],
+      "radius_nm": 2.2,
+      "speed_kn": 6,
+      "points": 49,
+      "phase": 0.4
+    },
+    "confidence": 0.6,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-PCG-03",
+    "name": "菲律宾海警 4403（演示）",
+    "name_en": "PCG Demo 4403",
+    "operator": "菲律宾海岸警卫队",
+    "flag": "PHL",
+    "category": "coast_guard",
+    "class_id": "PCG-PAROLA",
+    "homeport": "巴拉望",
+    "mission": "铁线礁登礁活动伴随与影像采集",
+    "status": "patrolling",
+    "mmsi": "999PCG030",
+    "callsign": "SIM-PCG-03",
+    "imo": null,
+    "track_spec": {
+      "pattern": "loiter",
+      "center": [
+        11.06,
+        114.3
+      ],
+      "radius_nm": 2.4,
+      "speed_kn": 8,
+      "points": 49,
+      "phase": 0.25
+    },
+    "confidence": 0.82,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-RV-02",
+    "name": "越南调查船 02（演示）",
+    "name_en": "Vietnam Survey Demo 02",
+    "operator": "越南国家油气集团（演示）",
+    "flag": "VNM",
+    "category": "research",
+    "class_id": "RV-SURVEY",
+    "homeport": "头顿",
+    "mission": "万安滩区块地震勘探",
+    "status": "underway",
+    "mmsi": "999R02000",
+    "callsign": "SIM-R02",
+    "imo": null,
+    "track_spec": {
+      "pattern": "racetrack",
+      "center": [
+        7.55,
+        109.55
+      ],
+      "bearing": 60,
+      "length_nm": 18,
+      "speed_kn": 5,
+      "points": 49,
+      "phase": 0.35
+    },
+    "confidence": 0.7,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-FV-04",
+    "name": "越南渔船 04（演示）",
+    "name_en": "Vietnam FV Demo 04",
+    "operator": "民用渔船",
+    "flag": "VNM",
+    "category": "fishing",
+    "class_id": "FV-STEEL",
+    "homeport": "庆和",
+    "mission": "曾母暗沙以北渔场作业",
+    "status": "underway",
+    "mmsi": "999F04000",
+    "callsign": "SIM-F04",
+    "imo": null,
+    "track_spec": {
+      "pattern": "loiter",
+      "center": [
+        3.75,
+        112.25
+      ],
+      "radius_nm": 5.5,
+      "speed_kn": 5,
+      "points": 49,
+      "phase": 0.4
+    },
+    "confidence": 0.62,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-MMEA-01",
+    "name": "马来西亚海事局 01（演示）",
+    "name_en": "MMEA Demo 01",
+    "operator": "马来西亚海事执法局",
+    "flag": "MYS",
+    "category": "coast_guard",
+    "class_id": "MMEA-OPV",
+    "homeport": "哥打基纳巴卢",
+    "mission": "弹丸礁方向巡逻",
+    "status": "patrolling",
+    "mmsi": "999MMEA01",
+    "callsign": "SIM-MMEA-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "orbit",
+      "center": [
+        7.4,
+        113.85
+      ],
+      "radius_nm": 4.5,
+      "speed_kn": 11,
+      "points": 49,
+      "phase": 0.6
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-RMN-01",
+    "name": "马来西亚海军 01（演示）",
+    "name_en": "RMN Demo 01",
+    "operator": "马来西亚皇家海军",
+    "flag": "MYS",
+    "category": "navy",
+    "class_id": "RMN-KEDAH",
+    "homeport": "哥打基纳巴卢",
+    "mission": "南海礁附近警戒",
+    "status": "underway",
+    "mmsi": "999RMN010",
+    "callsign": "SIM-RMN-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        6.8,
+        114.4
+      ],
+      "end": [
+        8.2,
+        113.7
+      ],
+      "speed_kn": 14,
+      "points": 49,
+      "phase": 0.25
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-BRN-01",
+    "name": "文莱巡逻舰 01（演示）",
+    "name_en": "Brunei Demo 01",
+    "operator": "文莱皇家海军",
+    "flag": "BRN",
+    "category": "coast_guard",
+    "class_id": "BRN-DARUSSALAM",
+    "homeport": "麻拉",
+    "mission": "南通礁邻近海域巡逻",
+    "status": "patrolling",
+    "mmsi": "999BRN010",
+    "callsign": "SIM-BRN-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "loiter",
+      "center": [
+        6.2,
+        113.1
+      ],
+      "radius_nm": 5.0,
+      "speed_kn": 9,
+      "points": 49,
+      "phase": 0.15
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-IDN-01",
+    "name": "印尼海岸警卫队 01（演示）",
+    "name_en": "Bakamla Demo 01",
+    "operator": "印度尼西亚海岸警卫队",
+    "flag": "IDN",
+    "category": "coast_guard",
+    "class_id": "IDN-BAKAMLA",
+    "homeport": "纳土纳",
+    "mission": "北纳土纳海域巡逻",
+    "status": "patrolling",
+    "mmsi": "999IDN010",
+    "callsign": "SIM-IDN-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "racetrack",
+      "center": [
+        4.8,
+        108.0
+      ],
+      "bearing": 330,
+      "length_nm": 55,
+      "speed_kn": 12,
+      "points": 49,
+      "phase": 0.45
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-IDN-02",
+    "name": "印尼海军 01（演示）",
+    "name_en": "TNI-AL Demo 01",
+    "operator": "印度尼西亚海军",
+    "flag": "IDN",
+    "category": "navy",
+    "class_id": "IDN-DIPONEGORO",
+    "homeport": "雅加达",
+    "mission": "纳土纳方向战备巡逻",
+    "status": "underway",
+    "mmsi": "999IDN020",
+    "callsign": "SIM-IDN-02",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        2.0,
+        108.5
+      ],
+      "end": [
+        5.4,
+        107.2
+      ],
+      "speed_kn": 15,
+      "points": 49,
+      "phase": 0.3
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-TWN-01",
+    "name": "台湾海巡 01（演示）",
+    "name_en": "Taiwan HC Demo 01",
+    "operator": "台湾地区海巡署",
+    "flag": "TWN",
+    "category": "coast_guard",
+    "class_id": "TWN-CHIAYI",
+    "homeport": "高雄",
+    "mission": "太平岛补给护航",
+    "status": "underway",
+    "mmsi": "999TWN010",
+    "callsign": "SIM-TWN-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        12.2,
+        115.4
+      ],
+      "end": [
+        10.5,
+        114.45
+      ],
+      "speed_kn": 15,
+      "points": 49,
+      "phase": 0.55
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-TWN-02",
+    "name": "台湾海巡 02（演示）",
+    "name_en": "Taiwan HC Demo 02",
+    "operator": "台湾地区海巡署",
+    "flag": "TWN",
+    "category": "coast_guard",
+    "class_id": "TWN-ANPING",
+    "homeport": "高雄",
+    "mission": "东沙岛巡查",
+    "status": "patrolling",
+    "mmsi": "999TWN020",
+    "callsign": "SIM-TWN-02",
+    "imo": null,
+    "track_spec": {
+      "pattern": "orbit",
+      "center": [
+        20.7,
+        116.72
+      ],
+      "radius_nm": 3.0,
+      "speed_kn": 12,
+      "points": 49,
+      "phase": 0.3
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-USCG-01",
+    "name": "美国海警 01（演示）",
+    "name_en": "USCG Demo 01",
+    "operator": "美国海岸警卫队",
+    "flag": "USA",
+    "category": "coast_guard",
+    "class_id": "USCG-LEGEND",
+    "homeport": "横须贺",
+    "mission": "南海联合演练",
+    "status": "underway",
+    "mmsi": "999USCG01",
+    "callsign": "SIM-USCG-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        14.0,
+        118.6
+      ],
+      "end": [
+        10.8,
+        117.2
+      ],
+      "speed_kn": 16,
+      "points": 49,
+      "phase": 0.2
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-USN-01",
+    "name": "美国海军 01（演示）",
+    "name_en": "USN Demo 01",
+    "operator": "美国海军",
+    "flag": "USA",
+    "category": "navy",
+    "class_id": "USN-BURKE",
+    "homeport": "横须贺",
+    "mission": "航行自由行动",
+    "status": "underway",
+    "mmsi": "999USN010",
+    "callsign": "SIM-USN-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        17.2,
+        115.2
+      ],
+      "end": [
+        14.2,
+        114.0
+      ],
+      "speed_kn": 18,
+      "points": 49,
+      "phase": 0.45
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-JCG-01",
+    "name": "日本海保 01（演示）",
+    "name_en": "JCG Demo 01",
+    "operator": "日本海上保安厅",
+    "flag": "JPN",
+    "category": "coast_guard",
+    "class_id": "JCG-SHIKISHIMA",
+    "homeport": "那霸",
+    "mission": "南海联合训练",
+    "status": "underway",
+    "mmsi": "999JCG010",
+    "callsign": "SIM-JCG-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        16.0,
+        119.0
+      ],
+      "end": [
+        13.5,
+        118.2
+      ],
+      "speed_kn": 17,
+      "points": 49,
+      "phase": 0.3
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-AUS-01",
+    "name": "澳大利亚边防 01（演示）",
+    "name_en": "ABF Demo 01",
+    "operator": "澳大利亚边防局",
+    "flag": "AUS",
+    "category": "coast_guard",
+    "class_id": "AUS-CAPE",
+    "homeport": "达尔文",
+    "mission": "地区联合巡航",
+    "status": "underway",
+    "mmsi": "999AUS010",
+    "callsign": "SIM-AUS-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        12.0,
+        119.2
+      ],
+      "end": [
+        10.0,
+        118.3
+      ],
+      "speed_kn": 15,
+      "points": 49,
+      "phase": 0.6
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-FV-03",
+    "name": "中国渔船 03（演示）",
+    "name_en": "China FV Demo 03",
+    "operator": "民用渔船",
+    "flag": "CHN",
+    "category": "fishing",
+    "class_id": "FV-STEEL",
+    "homeport": "潭门",
+    "mission": "黄岩岛传统渔场作业",
+    "status": "underway",
+    "mmsi": "999F03000",
+    "callsign": "SIM-F03",
+    "imo": null,
+    "track_spec": {
+      "pattern": "loiter",
+      "center": [
+        15.08,
+        117.68
+      ],
+      "radius_nm": 2.8,
+      "speed_kn": 6,
+      "points": 49,
+      "phase": 0.25
+    },
+    "confidence": 0.7,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-RV-01",
+    "name": "调查船 01（演示）",
+    "name_en": "Survey Demo 01",
+    "operator": "商业调查公司",
+    "flag": "PHL",
+    "category": "research",
+    "class_id": "RV-SURVEY",
+    "homeport": "马尼拉",
+    "mission": "礼乐滩地震勘探",
+    "status": "underway",
+    "mmsi": "999R01000",
+    "callsign": "SIM-R01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "racetrack",
+      "center": [
+        11.2,
+        116.8
+      ],
+      "bearing": 45,
+      "length_nm": 30,
+      "speed_kn": 5,
+      "points": 49,
+      "phase": 0.5
+    },
+    "confidence": 0.65,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-UNK-01",
+    "name": "不明目标 01（演示）",
+    "name_en": "Unknown Demo 01",
+    "operator": "未知",
+    "flag": "UNK",
+    "category": "unknown",
+    "class_id": "UNKNOWN",
+    "homeport": "未知",
+    "mission": "AIS关闭，向仙宾礁接近",
+    "status": "underway",
+    "mmsi": "999UNK010",
+    "callsign": "SIM-UNK-01",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        10.1,
+        116.3
+      ],
+      "end": [
+        9.8,
+        116.5
+      ],
+      "speed_kn": 18,
+      "points": 49,
+      "phase": 0.7
+    },
+    "confidence": 0.35,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  },
+  {
+    "id": "V-UNK-02",
+    "name": "高速目标 02（演示）",
+    "name_en": "Fast contact Demo 02",
+    "operator": "未知",
+    "flag": "UNK",
+    "category": "unknown",
+    "class_id": "UNKNOWN",
+    "homeport": "未知",
+    "mission": "关闭航行灯高速接近西沙中建岛",
+    "status": "underway",
+    "mmsi": "999UNK020",
+    "callsign": "SIM-UNK-02",
+    "imo": null,
+    "track_spec": {
+      "pattern": "transit",
+      "start": [
+        16.55,
+        110.95
+      ],
+      "end": [
+        15.82,
+        111.32
+      ],
+      "speed_kn": 35,
+      "points": 49,
+      "phase": 0.35
+    },
+    "confidence": 0.4,
+    "source_ids": [
+      "S-DEMO",
+      "S-CLASS"
+    ],
+    "real_hull": false,
+    "synthetic": true,
+    "notes": "演示编成：舷号、MMSI、呼号与轨迹均为合成，不对应真实舰艇部署。"
+  }
+]

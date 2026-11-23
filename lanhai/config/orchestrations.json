@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "orchestrations": [
+    {
+      "id": "orch.watch_cycle",
+      "name": "值班态势—预警—方案链",
+      "description": "态势快照 → 威胁扫描 → 预警 → 法律筛选 → 联合方案 → 红队审查 → 简报。",
+      "nodes": [
+        {"id": "situation", "skill": "skill.situation", "agent": "data"},
+        {"id": "threats", "skill": "skill.threat_scan", "agent": "risk", "after": ["situation"]},
+        {"id": "warnings", "skill": "skill.warning_scan", "agent": "risk", "after": ["threats"]},
+        {"id": "legal", "skill": "skill.legal_options", "agent": "legal", "after": ["threats"],
+         "inputs": {"incident_id": "${threats.items.0.id}"}},
+        {"id": "plan", "skill": "skill.plan", "agent": "physical", "after": ["legal"],
+         "inputs": {"incident_id": "${threats.items.0.id}"}},
+        {"id": "redteam", "skill": "skill.redteam", "agent": "redteam", "after": ["plan"],
+         "inputs": {"incident_id": "${threats.items.0.id}"}},
+        {"id": "report", "skill": "skill.report", "agent": "report", "after": ["situation", "warnings", "plan", "redteam"],
+         "inputs": {"summary": "${plan.plan.summary}", "context": "${warnings.counts}"}}
+      ]
+    },
+    {
+      "id": "orch.feature_deep_dive",
+      "name": "岛礁深度画像",
+      "description": "岛礁本体 → 叙事上下文 → 证据缺口 → 威胁排序 → 简报。",
+      "nodes": [
+        {"id": "feature", "skill": "skill.feature_profile", "agent": "data",
+         "inputs": {"feature_id": "${context.feature_id}"}},
+        {"id": "narrative", "skill": "skill.narrative", "agent": "cognitive",
+         "inputs": {"feature_id": "${context.feature_id}"}},
+        {"id": "threats", "skill": "skill.threat_scan", "agent": "risk"},
+        {"id": "report", "skill": "skill.report", "agent": "report", "after": ["feature", "narrative", "threats"],
+         "inputs": {"summary": "${feature.feature.note}", "context": "${narrative.counts}"}}
+      ]
+    },
+    {
+      "id": "orch.task_compile",
+      "name": "自然语言任务编译",
+      "description": "把用户需求编译为任务简报和双域联合方案。",
+      "nodes": [
+        {"id": "task", "skill": "skill.task_compile", "agent": "planner",
+         "inputs": {"text": "${context.text}"}}
+      ]
+    },
+    {
+      "id": "orch.legal_review",
+      "name": "法律审查链",
+      "description": "威胁排序 → 法律筛选 → 红队审查。",
+      "nodes": [
+        {"id": "threats", "skill": "skill.threat_scan", "agent": "risk"},
+        {"id": "legal", "skill": "skill.legal_options", "agent": "legal", "after": ["threats"],
+         "inputs": {"incident_id": "${threats.items.0.id}"}},
+        {"id": "redteam", "skill": "skill.redteam", "agent": "redteam", "after": ["legal"],
+         "inputs": {"incident_id": "${threats.items.0.id}"}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+[
+  {
+    "id": "UNCLOS",
+    "title": "《联合国海洋法公约》",
+    "short": "UNCLOS 1982",
+    "adopted": "1982-12-10",
+    "in_force": "1994-11-16",
+    "parties": "中国、菲律宾、越南、马来西亚、文莱、印度尼西亚等；美国尚未批准。",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_c.pdf",
+    "publisher": "联合国海洋事务和海洋法司（DOALOS）",
+    "key_articles": [
+      {
+        "ref": "第2条",
+        "topic": "领海主权",
+        "summary": "沿海国主权及于领海及其上空、海床和底土。"
+      },
+      {
+        "ref": "第3条",
+        "topic": "领海宽度",
+        "summary": "领海宽度不超过12海里。"
+      },
+      {
+        "ref": "第17条",
+        "topic": "无害通过",
+        "summary": "所有国家船舶享有无害通过领海的权利。"
+      },
+      {
+        "ref": "第19条",
+        "topic": "通过的无害性",
+        "summary": "通过必须不损害沿海国的和平、良好秩序或安全。"
+      },
+      {
+        "ref": "第21条",
+        "topic": "沿海国立法与执法",
+        "summary": "沿海国可制定关于无害通过的法律规章，并依法执行。"
+      },
+      {
+        "ref": "第27条",
+        "topic": "刑事管辖",
+        "summary": "沿海国对通过领海的外国船舶行使刑事管辖受限制。"
+      },
+      {
+        "ref": "第33条",
+        "topic": "毗连区",
+        "summary": "毗连区从领海基线量起不超过24海里，用于防止和惩治特定违法行为。"
+      },
+      {
+        "ref": "第56条",
+        "topic": "专属经济区权利",
+        "summary": "沿海国对自然资源、经济开发和海洋科学研究等享有主权权利和管辖权。"
+      },
+      {
+        "ref": "第60条",
+        "topic": "人工设施",
+        "summary": "人工岛屿、设施和结构不具有岛屿地位，不产生领海。"
+      },
+      {
+        "ref": "第73条",
+        "topic": "专属经济区执法",
+        "summary": "沿海国可采取必要措施确保法律规章得到遵守，包括登临、检查、逮捕和司法程序；应避免使用武力，除非必要。"
+      },
+      {
+        "ref": "第110条",
+        "topic": "登临权",
+        "summary": "军舰对公海上的外国船舶行使登临权限于海盗、奴隶贩运、未经许可广播等特定情形。"
+      },
+      {
+        "ref": "第121条",
+        "topic": "岛屿制度",
+        "summary": "岛屿可拥有领海、毗连区和专属经济区；不能维持人类居住或其本身经济生活的岩礁不应有专属经济区或大陆架。"
+      },
+      {
+        "ref": "第十五部分",
+        "topic": "争端解决",
+        "summary": "缔约国应通过谈判、调解、仲裁、司法等和平方式解决争端。"
+      }
+    ],
+    "note": "公约条文是各方主张与执法辩论的共同文本基础；对具体岛礁、划界与法律地位，各方立场并不一致。",
+    "local_files": [
+      {
+        "language": "en",
+        "path": "/docs/unclos_e.pdf",
+        "title": "《联合国海洋法公约》英文作准本"
+      },
+      {
+        "language": "zh",
+        "path": "/docs/unclos_c.pdf",
+        "title": "《联合国海洋法公约》中文本"
+      }
+    ]
+  },
+  {
+    "id": "CCGL2021",
+    "title": "《中华人民共和国海警法》",
+    "short": "海警法（2021）",
+    "adopted": "2021-01-22",
+    "in_force": "2021-02-01",
+    "parties": "中华人民共和国",
+    "url": "https://flk.npc.gov.cn/",
+    "publisher": "全国人民代表大会 / 国家法律法规数据库",
+    "key_articles": [
+      {
+        "ref": "第一章",
+        "topic": "职责定位",
+        "summary": "海警机构负责海上维权执法，维护国家主权、安全和海洋权益。"
+      },
+      {
+        "ref": "第二章",
+        "topic": "管辖与协作",
+        "summary": "明确海上执法管辖、部门协作与信息共享。"
+      },
+      {
+        "ref": "第三章",
+        "topic": "海上执法措施",
+        "summary": "规定登临、检查、扣押、驱离、拖离等执法措施及适用条件。"
+      },
+      {
+        "ref": "第四章",
+        "topic": "武力使用",
+        "summary": "规定使用武力的条件、限度与审批要求；应遵循必要、比例与审慎原则。"
+      },
+      {
+        "ref": "第五章",
+        "topic": "国际合作",
+        "summary": "开展海上执法合作、救援与交流。"
+      }
+    ],
+    "note": "本系统仅引用公开法律文本的章节级要点；具体行动必须由具备权限的指挥员和法制部门逐案审查。"
+  },
+  {
+    "id": "EEZLAW",
+    "title": "《中华人民共和国专属经济区和大陆架法》",
+    "short": "专属经济区和大陆架法",
+    "adopted": "1998-06-26",
+    "in_force": "1998-06-26",
+    "parties": "中华人民共和国",
+    "url": "https://flk.npc.gov.cn/",
+    "publisher": "全国人民代表大会 / 国家法律法规数据库",
+    "key_articles": [
+      {
+        "ref": "第2条",
+        "topic": "专属经济区范围",
+        "summary": "专属经济区从领海基线量起延至200海里。"
+      },
+      {
+        "ref": "第3条",
+        "topic": "主权权利",
+        "summary": "对勘探、开发、养护和管理海床上覆水域、海床及其底土的自然资源享有主权权利。"
+      },
+      {
+        "ref": "第4条",
+        "topic": "管辖权",
+        "summary": "对人工岛屿、设施和结构、海洋科学研究、海洋环境保护等享有管辖权。"
+      },
+      {
+        "ref": "第12条",
+        "topic": "执法措施",
+        "summary": "对违反本法规定的行为，可依法采取必要措施。"
+      }
+    ],
+    "note": "与UNCLOS第56、73条结合使用；划界未决海域的执法需更高层级法律与外交审查。"
+  },
+  {
+    "id": "TERRITORIALLAW",
+    "title": "《中华人民共和国领海及毗连区法》",
+    "short": "领海及毗连区法",
+    "adopted": "1992-02-25",
+    "in_force": "1992-02-25",
+    "parties": "中华人民共和国",
+    "url": "https://flk.npc.gov.cn/",
+    "publisher": "全国人民代表大会 / 国家法律法规数据库",
+    "key_articles": [
+      {
+        "ref": "第3条",
+        "topic": "领海宽度",
+        "summary": "领海宽度从领海基线量起为12海里。"
+      },
+      {
+        "ref": "第6条",
+        "topic": "无害通过",
+        "summary": "外国非军用船舶享有无害通过领海的权利。"
+      },
+      {
+        "ref": "第13条",
+        "topic": "毗连区",
+        "summary": "毗连区从领海基线量起为24海里。"
+      }
+    ],
+    "note": "军用船舶通过领海须经批准；具体程序依据中国法律与相关国际实践。"
+  },
+  {
+    "id": "FISHERYLAW",
+    "title": "《中华人民共和国渔业法》",
+    "short": "渔业法",
+    "adopted": "1986-01-20",
+    "in_force": "1986-07-01（多次修正）",
+    "parties": "中华人民共和国",
+    "url": "https://flk.npc.gov.cn/",
+    "publisher": "全国人民代表大会 / 国家法律法规数据库",
+    "key_articles": [
+      {
+        "ref": "总则",
+        "topic": "养殖与捕捞管理",
+        "summary": "规范渔业资源保护、养殖、捕捞许可与监督管理。"
+      },
+      {
+        "ref": "法律责任",
+        "topic": "违法捕捞",
+        "summary": "对无证捕捞、使用禁用渔具等行为规定行政处罚与刑事责任。"
+      }
+    ],
+    "note": "涉外渔业执法需同时考虑双边渔业协定、船旗国管辖与UNCLOS第73条。"
+  },
+  {
+    "id": "MTSL2021",
+    "title": "《中华人民共和国海上交通安全法》",
+    "short": "海上交通安全法（2021）",
+    "adopted": "2021-04-29",
+    "in_force": "2021-09-01",
+    "parties": "中华人民共和国",
+    "url": "https://flk.npc.gov.cn/",
+    "publisher": "全国人民代表大会 / 国家法律法规数据库",
+    "key_articles": [
+      {
+        "ref": "航行安全",
+        "topic": "交通管理",
+        "summary": "规范船舶航行、停泊、作业与海上交通秩序。"
+      },
+      {
+        "ref": "监督管理",
+        "topic": "执法措施",
+        "summary": "海事管理机构可依法实施监督检查、行政强制和处罚。"
+      }
+    ],
+    "note": "适用于中国管辖海域内的航行与作业安全；与COLREG共同构成现场避碰基础。"
+  },
+  {
+    "id": "MEPLAW",
+    "title": "《中华人民共和国海洋环境保护法》",
+    "short": "海洋环境保护法",
+    "adopted": "1982-08-23",
+    "in_force": "1983-03-01（多次修正）",
+    "parties": "中华人民共和国",
+    "url": "https://flk.npc.gov.cn/",
+    "publisher": "全国人民代表大会 / 国家法律法规数据库",
+    "key_articles": [
+      {
+        "ref": "污染防治",
+        "topic": "海洋环境",
+        "summary": "防治陆源、船舶、倾倒和海洋工程污染。"
+      },
+      {
+        "ref": "法律责任",
+        "topic": "污染处置",
+        "summary": "对违法排放、污染事故规定应急处置与法律责任。"
+      }
+    ],
+    "note": "与MARPOL、UNCLOS第192、194、211条衔接。"
+  },
+  {
+    "id": "UNCHARTER",
+    "title": "《联合国宪章》",
+    "short": "UN Charter",
+    "adopted": "1945-06-26",
+    "in_force": "1945-10-24",
+    "parties": "联合国会员国",
+    "url": "https://www.un.org/zh/about-us/un-charter",
+    "publisher": "联合国",
+    "key_articles": [
+      {
+        "ref": "第2条第4款",
+        "topic": "禁止使用武力",
+        "summary": "禁止在国际关系中威胁或使用武力侵害任何国家的领土完整或政治独立。"
+      },
+      {
+        "ref": "第33条",
+        "topic": "和平解决争端",
+        "summary": "争端当事国应首先通过谈判、调查、调停、和解、仲裁、司法等和平方法解决争端。"
+      }
+    ],
+    "note": "海上执法行动必须置于和平解决争端与避免升级的框架内。"
+  },
+  {
+    "id": "COLREG",
+    "title": "《1972年国际海上避碰规则公约》",
+    "short": "COLREG 1972",
+    "adopted": "1972-10-20",
+    "in_force": "1977-07-15",
+    "parties": "主要海运国家",
+    "url": "https://www.imo.org/en/OurWork/Safety/Pages/COLREG.aspx",
+    "publisher": "国际海事组织（IMO）",
+    "key_articles": [
+      {
+        "ref": "规则第2条",
+        "topic": "责任",
+        "summary": "船舶应遵守规则，并考虑航行与碰撞危险的一切情况。"
+      },
+      {
+        "ref": "规则第5-8条",
+        "topic": "瞭望与避碰",
+        "summary": "保持正规瞭望、安全航速并采取避碰行动。"
+      },
+      {
+        "ref": "规则第13-18条",
+        "topic": "会遇局面",
+        "summary": "规定追越、对遇、交叉相遇及不同船舶间的让路责任。"
+      }
+    ],
+    "note": "现场机动必须优先遵守避碰规则；执法意图不能替代航行安全责任。"
+  },
+  {
+    "id": "SOLAS",
+    "title": "《国际海上人命安全公约》",
+    "short": "SOLAS 1974",
+    "adopted": "1974-11-01",
+    "in_force": "1980-05-25",
+    "parties": "主要海运国家",
+    "url": "https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx",
+    "publisher": "国际海事组织（IMO）",
+    "key_articles": [
+      {
+        "ref": "第V章",
+        "topic": "航行安全",
+        "summary": "规定航行安全、遇险通信与救助义务。"
+      },
+      {
+        "ref": "第IX章",
+        "topic": "安全管理",
+        "summary": "要求船舶与公司建立安全管理体系。"
+      }
+    ],
+    "note": "人命救助优先于执法目的；任何行动不得妨碍遇险救助。"
+  },
+  {
+    "id": "SAR1979",
+    "title": "《1979年国际海上搜寻救助公约》",
+    "short": "SAR 1979",
+    "adopted": "1979-04-27",
+    "in_force": "1985-06-22",
+    "parties": "主要海运国家",
+    "url": "https://www.imo.org/en/About/Conventions/Pages/International-Convention-on-Maritime-Search-and-Rescue.aspx",
+    "publisher": "国际海事组织（IMO）",
+    "key_articles": [
+      {
+        "ref": "第2章",
+        "topic": "组织与协调",
+        "summary": "建立搜救区域、协调中心和通信安排。"
+      },
+      {
+        "ref": "第3章",
+        "topic": "合作",
+        "summary": "邻近国家应协调搜救行动。"
+      }
+    ],
+    "note": "搜救行动不应被用作改变主权主张的工具；应与执法行动明确区分。"
+  },
+  {
+    "id": "SUA",
+    "title": "《制止危及海上航行安全非法行为公约》",
+    "short": "SUA 1988",
+    "adopted": "1988-03-10",
+    "in_force": "1992-03-01",
+    "parties": "主要海运国家",
+    "url": "https://www.imo.org/en/About/Conventions/Pages/SUA-Convention.aspx",
+    "publisher": "国际海事组织（IMO）",
+    "key_articles": [
+      {
+        "ref": "第3条",
+        "topic": "犯罪行为",
+        "summary": "定义危及海上航行安全的非法行为。"
+      },
+      {
+        "ref": "第8条",
+        "topic": "合作",
+        "summary": "缔约国应合作防止和制止相关犯罪。"
+      }
+    ],
+    "note": "适用于暴力劫船、破坏航行安全等情形，不等同于一般渔业或主权争议。"
+  },
+  {
+    "id": "DOC2002",
+    "title": "《南海各方行为宣言》",
+    "short": "DOC 2002",
+    "adopted": "2002-11-04",
+    "in_force": "2002-11-04",
+    "parties": "中国与东盟国家",
+    "url": "https://asean.org/",
+    "publisher": "东盟 / 中国",
+    "key_articles": [
+      {
+        "ref": "第4点",
+        "topic": "和平解决",
+        "summary": "通过和平方式解决争端，不诉诸武力或以武力相威胁。"
+      },
+      {
+        "ref": "第5点",
+        "topic": "自我克制",
+        "summary": "保持自我克制，不采取使争议复杂化、扩大化的行动。"
+      },
+      {
+        "ref": "第6点",
+        "topic": "合作",
+        "summary": "在海洋环保、科研、安全、搜救等领域开展合作。"
+      }
+    ],
+    "note": "政治宣言，不具条约约束力；是判断行动是否有助于降级的重要政策参考。"
+  },
+  {
+    "id": "PCA2016",
+    "title": "南海仲裁案裁决（2016）",
+    "short": "2016 Award",
+    "adopted": "2016-07-12",
+    "in_force": "—",
+    "parties": "菲律宾诉中国；中国不接受、不参与、不承认",
+    "url": "https://pca-cpa.org/en/cases/7/",
+    "publisher": "常设仲裁法院（PCA）",
+    "key_articles": [
+      {
+        "ref": "裁决要点",
+        "topic": "岛礁地位",
+        "summary": "仲裁庭对部分岛礁法律属性、历史性权利与海洋权利范围作出认定。"
+      },
+      {
+        "ref": "各方立场",
+        "topic": "效力争议",
+        "summary": "菲律宾接受裁决；中国政府明确表示不接受、不承认，认为仲裁庭无管辖权。"
+      }
+    ],
+    "note": "本系统并列呈现双方立场，不将裁决作为唯一法律事实来源；现场行动须由法律与政策部门审查。"
+  },
+  {
+    "id": "CUES",
+    "title": "《海上意外相遇规则》",
+    "short": "CUES 2014",
+    "adopted": "2014-04-22",
+    "in_force": "2014-04-22",
+    "parties": "西太平洋海军论坛成员国",
+    "url": "https://www.imo.org/",
+    "publisher": "西太平洋海军论坛（WPNS）",
+    "key_articles": [
+      {
+        "ref": "通信程序",
+        "topic": "海空相遇",
+        "summary": "规定舰机相遇时的通信、机动与安全距离建议。"
+      },
+      {
+        "ref": "避免误判",
+        "topic": "降级",
+        "summary": "通过标准信号与意图表达降低误判风险。"
+      }
+    ],
+    "note": "适用于军用舰机；海警与渔船现场可参考其通信与降级精神。"
+  }
+]

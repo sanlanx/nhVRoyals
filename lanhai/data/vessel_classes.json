@@ -1,0 +1,891 @@
+[
+  {
+    "id": "CCG-10000",
+    "name": "中国海警 10000 吨级巡逻舰",
+    "name_en": "CCG 10,000-tonne cutter",
+    "category": "coast_guard",
+    "country": "CHN",
+    "displacement_t": 12000,
+    "length_m": 165,
+    "beam_m": 20,
+    "draft_m": 6.5,
+    "max_speed_kn": 25,
+    "cruise_kn": 18,
+    "range_nm": 10000,
+    "endurance_days": 60,
+    "helo": 2,
+    "armament_public": "公开资料：舰炮、水炮、直升机平台；具体武器配置不在本系统建模范围。",
+    "sensors_public": "导航雷达、光电、AIS、卫星通信（公开资料）",
+    "capabilities": [
+      "远海巡航",
+      "直升机保障",
+      "海上执法",
+      "搜救",
+      "指挥通信"
+    ],
+    "constraints": [
+      "吃水深，近礁作业受限",
+      "高海况下小艇投放风险上升"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.86
+  },
+  {
+    "id": "CCG-718B",
+    "name": "中国海警 718B 型巡逻舰",
+    "name_en": "CCG Type 718B",
+    "category": "coast_guard",
+    "country": "CHN",
+    "displacement_t": 3000,
+    "length_m": 110,
+    "beam_m": 14,
+    "draft_m": 5.0,
+    "max_speed_kn": 27,
+    "cruise_kn": 18,
+    "range_nm": 6000,
+    "endurance_days": 40,
+    "helo": 1,
+    "armament_public": "公开资料：舰炮、水炮、直升机平台。",
+    "sensors_public": "对海搜索雷达、光电、AIS",
+    "capabilities": [
+      "中远海巡逻",
+      "登临检查",
+      "水炮驱离",
+      "直升机保障"
+    ],
+    "constraints": [
+      "持续高速追击油耗高",
+      "近距离机动需避让渔船"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "id": "CCG-056",
+    "name": "中国海警 056 型巡逻舰",
+    "name_en": "CCG Type 056-derived",
+    "category": "coast_guard",
+    "country": "CHN",
+    "displacement_t": 1500,
+    "length_m": 90,
+    "beam_m": 11,
+    "draft_m": 4.0,
+    "max_speed_kn": 25,
+    "cruise_kn": 16,
+    "range_nm": 3500,
+    "endurance_days": 25,
+    "helo": 1,
+    "armament_public": "公开资料：舰炮、水炮、直升机甲板。",
+    "sensors_public": "对海雷达、光电、AIS",
+    "capabilities": [
+      "近海巡逻",
+      "快速拦截",
+      "登临检查",
+      "搜救"
+    ],
+    "constraints": [
+      "自持力有限",
+      "高海况耐波性一般"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "id": "CCG-618B",
+    "name": "中国海警 618B 型巡逻艇",
+    "name_en": "CCG Type 618B",
+    "category": "coast_guard",
+    "country": "CHN",
+    "displacement_t": 600,
+    "length_m": 60,
+    "beam_m": 8,
+    "draft_m": 2.8,
+    "max_speed_kn": 20,
+    "cruise_kn": 15,
+    "range_nm": 1800,
+    "endurance_days": 12,
+    "helo": 0,
+    "armament_public": "公开资料：水炮、机枪。",
+    "sensors_public": "导航雷达、光电、AIS",
+    "capabilities": [
+      "近礁巡逻",
+      "小艇投放",
+      "喊话取证"
+    ],
+    "constraints": [
+      "自持力短",
+      "恶劣海况限制大"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "id": "PLAN-054A",
+    "name": "中国海军 054A 型护卫舰",
+    "name_en": "PLA(N) Type 054A frigate",
+    "category": "navy",
+    "country": "CHN",
+    "displacement_t": 4000,
+    "length_m": 134,
+    "beam_m": 16,
+    "draft_m": 5.0,
+    "max_speed_kn": 27,
+    "cruise_kn": 18,
+    "range_nm": 8000,
+    "endurance_days": 45,
+    "helo": 1,
+    "armament_public": "公开资料：多用途护卫舰；作战系统参数不在本系统范围。",
+    "sensors_public": "对空/对海雷达、声呐、电子支援（公开资料）",
+    "capabilities": [
+      "远海护航",
+      "区域防空",
+      "反潜",
+      "海上警戒"
+    ],
+    "constraints": [
+      "军用舰艇不适用海警执法程序",
+      "行动受更高层级授权约束"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "id": "PLAN-056A",
+    "name": "中国海军 056A 型轻护卫舰",
+    "name_en": "PLA(N) Type 056A corvette",
+    "category": "navy",
+    "country": "CHN",
+    "displacement_t": 1500,
+    "length_m": 89,
+    "beam_m": 11,
+    "draft_m": 4.0,
+    "max_speed_kn": 28,
+    "cruise_kn": 18,
+    "range_nm": 3500,
+    "endurance_days": 25,
+    "helo": 0,
+    "armament_public": "公开资料：轻型护卫舰；作战系统参数不在本系统范围。",
+    "sensors_public": "对海雷达、声呐、电子支援（公开资料）",
+    "capabilities": [
+      "近海警戒",
+      "反潜",
+      "护航"
+    ],
+    "constraints": [
+      "军用舰艇不适用海警执法程序"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.78
+  },
+  {
+    "id": "VCG-DN2000",
+    "name": "越南海警 DN2000 型巡逻舰",
+    "name_en": "Vietnam Coast Guard DN2000",
+    "category": "coast_guard",
+    "country": "VNM",
+    "displacement_t": 2500,
+    "length_m": 90,
+    "beam_m": 14,
+    "draft_m": 4.5,
+    "max_speed_kn": 21,
+    "cruise_kn": 16,
+    "range_nm": 5000,
+    "endurance_days": 40,
+    "helo": 1,
+    "armament_public": "公开资料：舰炮、水炮、直升机平台。",
+    "sensors_public": "对海雷达、光电、AIS",
+    "capabilities": [
+      "远海巡逻",
+      "搜救",
+      "登临检查"
+    ],
+    "constraints": [
+      "高速性一般",
+      "近距离对抗需控制风险"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.78
+  },
+  {
+    "id": "VCG-4000",
+    "name": "越南海警 4000 吨级巡逻舰",
+    "name_en": "Vietnam Coast Guard 4,000-tonne",
+    "category": "coast_guard",
+    "country": "VNM",
+    "displacement_t": 4000,
+    "length_m": 110,
+    "beam_m": 15,
+    "draft_m": 5.0,
+    "max_speed_kn": 22,
+    "cruise_kn": 16,
+    "range_nm": 7000,
+    "endurance_days": 50,
+    "helo": 1,
+    "armament_public": "公开资料：舰炮、水炮、直升机平台。",
+    "sensors_public": "对海雷达、光电、AIS",
+    "capabilities": [
+      "远海巡逻",
+      "指挥通信",
+      "搜救"
+    ],
+    "constraints": [
+      "数量有限",
+      "后勤依赖港口"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "id": "VCG-TT400",
+    "name": "越南海警 TT400 型巡逻艇",
+    "name_en": "Vietnam Coast Guard TT400",
+    "category": "coast_guard",
+    "country": "VNM",
+    "displacement_t": 400,
+    "length_m": 54,
+    "beam_m": 8,
+    "draft_m": 2.5,
+    "max_speed_kn": 28,
+    "cruise_kn": 20,
+    "range_nm": 1200,
+    "endurance_days": 10,
+    "helo": 0,
+    "armament_public": "公开资料：水炮、机枪。",
+    "sensors_public": "导航雷达、光电、AIS",
+    "capabilities": [
+      "快速拦截",
+      "近礁巡逻",
+      "登临检查"
+    ],
+    "constraints": [
+      "自持力短",
+      "高海况限制"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "id": "VPN-GEPARD",
+    "name": "越南海军猎豹级护卫舰",
+    "name_en": "Vietnam People's Navy Gepard-class",
+    "category": "navy",
+    "country": "VNM",
+    "displacement_t": 2100,
+    "length_m": 102,
+    "beam_m": 13,
+    "draft_m": 4.5,
+    "max_speed_kn": 28,
+    "cruise_kn": 18,
+    "range_nm": 5000,
+    "endurance_days": 30,
+    "helo": 1,
+    "armament_public": "公开资料：轻型护卫舰；作战系统参数不在本系统范围。",
+    "sensors_public": "对海/对空雷达、声呐（公开资料）",
+    "capabilities": [
+      "近海警戒",
+      "反舰",
+      "护航"
+    ],
+    "constraints": [
+      "军用舰艇不适用海警执法程序"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.74
+  },
+  {
+    "id": "PCG-PAROLA",
+    "name": "菲律宾海岸警卫队 Parola 级巡逻艇",
+    "name_en": "PCG Parola-class",
+    "category": "coast_guard",
+    "country": "PHL",
+    "displacement_t": 320,
+    "length_m": 44,
+    "beam_m": 7,
+    "draft_m": 2.5,
+    "max_speed_kn": 25,
+    "cruise_kn": 15,
+    "range_nm": 1500,
+    "endurance_days": 10,
+    "helo": 0,
+    "armament_public": "公开资料：水炮、机枪。",
+    "sensors_public": "导航雷达、光电、AIS",
+    "capabilities": [
+      "近海巡逻",
+      "补给护送",
+      "搜救"
+    ],
+    "constraints": [
+      "吨位小，耐波性有限",
+      "远海自持力短"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.78
+  },
+  {
+    "id": "PCG-OPV-2200",
+    "name": "菲律宾海岸警卫队 2200 吨级巡逻舰",
+    "name_en": "PCG 2,200-tonne OPV",
+    "category": "coast_guard",
+    "country": "PHL",
+    "displacement_t": 2200,
+    "length_m": 97,
+    "beam_m": 14,
+    "draft_m": 4.0,
+    "max_speed_kn": 24,
+    "cruise_kn": 16,
+    "range_nm": 5000,
+    "endurance_days": 30,
+    "helo": 1,
+    "armament_public": "公开资料：舰炮、水炮、直升机平台。",
+    "sensors_public": "对海雷达、光电、AIS",
+    "capabilities": [
+      "远海巡逻",
+      "补给护送",
+      "搜救",
+      "媒体搭载"
+    ],
+    "constraints": [
+      "数量有限",
+      "备件与后勤依赖外部"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.76
+  },
+  {
+    "id": "PN-DELPILAR",
+    "name": "菲律宾海军德尔皮拉尔级巡逻舰",
+    "name_en": "PN Del Pilar-class",
+    "category": "navy",
+    "country": "PHL",
+    "displacement_t": 3250,
+    "length_m": 115,
+    "beam_m": 13,
+    "draft_m": 4.5,
+    "max_speed_kn": 29,
+    "cruise_kn": 18,
+    "range_nm": 7000,
+    "endurance_days": 30,
+    "helo": 1,
+    "armament_public": "公开资料：巡逻舰；作战系统参数不在本系统范围。",
+    "sensors_public": "对海雷达、光电、AIS",
+    "capabilities": [
+      "海上巡逻",
+      "监视",
+      "搜救"
+    ],
+    "constraints": [
+      "军用舰艇不适用海警执法程序",
+      "舰龄较长"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.74
+  },
+  {
+    "id": "PN-JOSERIZAL",
+    "name": "菲律宾海军何塞·黎刹级护卫舰",
+    "name_en": "PN Jose Rizal-class",
+    "category": "navy",
+    "country": "PHL",
+    "displacement_t": 2600,
+    "length_m": 107,
+    "beam_m": 14,
+    "draft_m": 4.5,
+    "max_speed_kn": 25,
+    "cruise_kn": 18,
+    "range_nm": 4500,
+    "endurance_days": 25,
+    "helo": 1,
+    "armament_public": "公开资料：护卫舰；作战系统参数不在本系统范围。",
+    "sensors_public": "对海/对空雷达、声呐（公开资料）",
+    "capabilities": [
+      "近海警戒",
+      "反舰",
+      "防空"
+    ],
+    "constraints": [
+      "军用舰艇不适用海警执法程序"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "id": "MMEA-OPV",
+    "name": "马来西亚海事执法局 OPV",
+    "name_en": "MMEA offshore patrol vessel",
+    "category": "coast_guard",
+    "country": "MYS",
+    "displacement_t": 1500,
+    "length_m": 83,
+    "beam_m": 13,
+    "draft_m": 3.8,
+    "max_speed_kn": 21,
+    "cruise_kn": 15,
+    "range_nm": 5000,
+    "endurance_days": 30,
+    "helo": 1,
+    "armament_public": "公开资料：舰炮、水炮。",
+    "sensors_public": "对海雷达、光电、AIS",
+    "capabilities": [
+      "专属经济区巡逻",
+      "登临检查",
+      "搜救"
+    ],
+    "constraints": [
+      "远海持续存在能力有限"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "id": "RMN-KEDAH",
+    "name": "马来西亚皇家海军吉打级护卫舰",
+    "name_en": "RMN Kedah-class",
+    "category": "navy",
+    "country": "MYS",
+    "displacement_t": 1850,
+    "length_m": 91,
+    "beam_m": 12,
+    "draft_m": 3.6,
+    "max_speed_kn": 24,
+    "cruise_kn": 16,
+    "range_nm": 6000,
+    "endurance_days": 25,
+    "helo": 1,
+    "armament_public": "公开资料：轻型护卫舰；作战系统参数不在本系统范围。",
+    "sensors_public": "对海雷达、光电",
+    "capabilities": [
+      "近海警戒",
+      "巡逻",
+      "搜救"
+    ],
+    "constraints": [
+      "军用舰艇不适用海警执法程序"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "id": "BRN-DARUSSALAM",
+    "name": "文莱达鲁萨兰级巡逻舰",
+    "name_en": "Brunei Darussalam-class OPV",
+    "category": "coast_guard",
+    "country": "BRN",
+    "displacement_t": 1625,
+    "length_m": 80,
+    "beam_m": 13,
+    "draft_m": 3.5,
+    "max_speed_kn": 22,
+    "cruise_kn": 16,
+    "range_nm": 5000,
+    "endurance_days": 21,
+    "helo": 1,
+    "armament_public": "公开资料：舰炮、水炮。",
+    "sensors_public": "对海雷达、光电、AIS",
+    "capabilities": [
+      "专属经济区巡逻",
+      "搜救",
+      "监视"
+    ],
+    "constraints": [
+      "吨位有限",
+      "数量少"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "id": "IDN-BAKAMLA",
+    "name": "印度尼西亚海岸警卫队巡逻舰",
+    "name_en": "Bakamla patrol vessel",
+    "category": "coast_guard",
+    "country": "IDN",
+    "displacement_t": 1500,
+    "length_m": 80,
+    "beam_m": 12,
+    "draft_m": 3.6,
+    "max_speed_kn": 22,
+    "cruise_kn": 16,
+    "range_nm": 4500,
+    "endurance_days": 25,
+    "helo": 1,
+    "armament_public": "公开资料：舰炮、水炮。",
+    "sensors_public": "对海雷达、光电、AIS",
+    "capabilities": [
+      "专属经济区巡逻",
+      "登临检查",
+      "搜救"
+    ],
+    "constraints": [
+      "跨机构协调复杂"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "id": "IDN-DIPONEGORO",
+    "name": "印度尼西亚海军迪波内戈罗级护卫舰",
+    "name_en": "TNI-AL Diponegoro-class",
+    "category": "navy",
+    "country": "IDN",
+    "displacement_t": 2300,
+    "length_m": 105,
+    "beam_m": 14,
+    "draft_m": 4.0,
+    "max_speed_kn": 28,
+    "cruise_kn": 18,
+    "range_nm": 5000,
+    "endurance_days": 25,
+    "helo": 1,
+    "armament_public": "公开资料：护卫舰；作战系统参数不在本系统范围。",
+    "sensors_public": "对海/对空雷达、声呐（公开资料）",
+    "capabilities": [
+      "近海警戒",
+      "反舰",
+      "护航"
+    ],
+    "constraints": [
+      "军用舰艇不适用海警执法程序"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "id": "TWN-CHIAYI",
+    "name": "台湾地区海巡署嘉义级巡防舰",
+    "name_en": "Taiwan region Chiayi-class",
+    "category": "coast_guard",
+    "country": "TWN",
+    "displacement_t": 4000,
+    "length_m": 125,
+    "beam_m": 16,
+    "draft_m": 5.0,
+    "max_speed_kn": 24,
+    "cruise_kn": 18,
+    "range_nm": 7000,
+    "endurance_days": 40,
+    "helo": 1,
+    "armament_public": "公开资料：舰炮、水炮、直升机平台。",
+    "sensors_public": "对海雷达、光电、AIS",
+    "capabilities": [
+      "远海巡逻",
+      "搜救",
+      "指挥通信"
+    ],
+    "constraints": [
+      "军用与执法权限边界需区分"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "id": "TWN-ANPING",
+    "name": "台湾地区海巡署安平级巡防舰",
+    "name_en": "Taiwan region Anping-class",
+    "category": "coast_guard",
+    "country": "TWN",
+    "displacement_t": 600,
+    "length_m": 65,
+    "beam_m": 9,
+    "draft_m": 3.0,
+    "max_speed_kn": 30,
+    "cruise_kn": 20,
+    "range_nm": 2000,
+    "endurance_days": 12,
+    "helo": 0,
+    "armament_public": "公开资料：水炮、机枪。",
+    "sensors_public": "导航雷达、光电、AIS",
+    "capabilities": [
+      "快速拦截",
+      "近海巡逻",
+      "搜救"
+    ],
+    "constraints": [
+      "自持力短"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "id": "USCG-LEGEND",
+    "name": "美国海岸警卫队传奇级国家安全巡逻舰",
+    "name_en": "USCG Legend-class NSC",
+    "category": "coast_guard",
+    "country": "USA",
+    "displacement_t": 4500,
+    "length_m": 127,
+    "beam_m": 16,
+    "draft_m": 5.0,
+    "max_speed_kn": 28,
+    "cruise_kn": 18,
+    "range_nm": 12000,
+    "endurance_days": 60,
+    "helo": 2,
+    "armament_public": "公开资料：舰炮、水炮、直升机平台。",
+    "sensors_public": "对海/对空雷达、光电、AIS",
+    "capabilities": [
+      "远海执法",
+      "搜救",
+      "直升机保障",
+      "指挥通信"
+    ],
+    "constraints": [
+      "域外行动，执法管辖权有限"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "id": "USN-BURKE",
+    "name": "美国海军阿利·伯克级驱逐舰",
+    "name_en": "USN Arleigh Burke-class destroyer",
+    "category": "navy",
+    "country": "USA",
+    "displacement_t": 9200,
+    "length_m": 155,
+    "beam_m": 20,
+    "draft_m": 6.5,
+    "max_speed_kn": 30,
+    "cruise_kn": 20,
+    "range_nm": 8000,
+    "endurance_days": 60,
+    "helo": 2,
+    "armament_public": "公开资料：多用途驱逐舰；作战系统参数不在本系统范围。",
+    "sensors_public": "相控阵雷达、声呐、电子战（公开资料）",
+    "capabilities": [
+      "区域防空",
+      "反舰",
+      "反潜",
+      "远海护航"
+    ],
+    "constraints": [
+      "军用舰艇不适用海警执法程序",
+      "行动受高层授权约束"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.74
+  },
+  {
+    "id": "JCG-SHIKISHIMA",
+    "name": "日本海上保安厅敷岛级巡逻舰",
+    "name_en": "JCG Shikishima-class",
+    "category": "coast_guard",
+    "country": "JPN",
+    "displacement_t": 6500,
+    "length_m": 150,
+    "beam_m": 16,
+    "draft_m": 6.0,
+    "max_speed_kn": 25,
+    "cruise_kn": 18,
+    "range_nm": 12000,
+    "endurance_days": 50,
+    "helo": 2,
+    "armament_public": "公开资料：舰炮、水炮、直升机平台。",
+    "sensors_public": "对海雷达、光电、AIS",
+    "capabilities": [
+      "远海巡逻",
+      "直升机保障",
+      "搜救"
+    ],
+    "constraints": [
+      "域外行动，执法管辖权有限"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "id": "AUS-CAPE",
+    "name": "澳大利亚边防局海角级巡逻艇",
+    "name_en": "ABF Cape-class",
+    "category": "coast_guard",
+    "country": "AUS",
+    "displacement_t": 400,
+    "length_m": 58,
+    "beam_m": 9,
+    "draft_m": 3.0,
+    "max_speed_kn": 26,
+    "cruise_kn": 18,
+    "range_nm": 2000,
+    "endurance_days": 14,
+    "helo": 0,
+    "armament_public": "公开资料：机枪、水炮。",
+    "sensors_public": "导航雷达、光电、AIS",
+    "capabilities": [
+      "近海巡逻",
+      "登临检查",
+      "搜救"
+    ],
+    "constraints": [
+      "自持力短",
+      "域外部署依赖基地"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.66
+  },
+  {
+    "id": "FV-STEEL",
+    "name": "钢质渔船（通用）",
+    "name_en": "Steel-hull fishing vessel",
+    "category": "fishing",
+    "country": "MULTI",
+    "displacement_t": 300,
+    "length_m": 40,
+    "beam_m": 7,
+    "draft_m": 3.0,
+    "max_speed_kn": 12,
+    "cruise_kn": 9,
+    "range_nm": 2500,
+    "endurance_days": 30,
+    "helo": 0,
+    "armament_public": "无（可能加装简易防护）",
+    "sensors_public": "导航雷达、AIS（可能关闭）、北斗/卫星通信",
+    "capabilities": [
+      "捕捞",
+      "补给",
+      "群组作业"
+    ],
+    "constraints": [
+      "耐波性差",
+      "执法登临时需考虑人员安全"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "id": "RV-SURVEY",
+    "name": "海洋调查船（通用）",
+    "name_en": "Marine survey vessel",
+    "category": "research",
+    "country": "MULTI",
+    "displacement_t": 1200,
+    "length_m": 65,
+    "beam_m": 12,
+    "draft_m": 4.5,
+    "max_speed_kn": 14,
+    "cruise_kn": 11,
+    "range_nm": 6000,
+    "endurance_days": 40,
+    "helo": 0,
+    "armament_public": "无",
+    "sensors_public": "多波束、地震勘探、侧扫声呐、AIS",
+    "capabilities": [
+      "地质调查",
+      "地震勘探",
+      "水文测量"
+    ],
+    "constraints": [
+      "作业时航速低、机动受限",
+      "拖曳设备增加碰撞风险"
+    ],
+    "source_ids": [
+      "S-CLASS",
+      "S-PUBLIC"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "id": "UNKNOWN",
+    "name": "未知目标",
+    "name_en": "Unknown contact",
+    "category": "unknown",
+    "country": "UNK",
+    "displacement_t": 0,
+    "length_m": 0,
+    "beam_m": 0,
+    "draft_m": 0,
+    "max_speed_kn": 0,
+    "cruise_kn": 0,
+    "range_nm": 0,
+    "endurance_days": 0,
+    "helo": 0,
+    "armament_public": "未知",
+    "sensors_public": "未知",
+    "capabilities": [
+      "未知"
+    ],
+    "constraints": [
+      "身份未识别，禁止直接采取强制性措施"
+    ],
+    "source_ids": [
+      "S-DEMO"
+    ],
+    "confidence": 0.2
+  }
+]

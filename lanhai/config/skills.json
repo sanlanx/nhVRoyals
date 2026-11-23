@@ -1,0 +1,96 @@
+{
+  "version": "1.0",
+  "skills": [
+    {
+      "id": "skill.situation", "name": "态势快照", "capability": "situation",
+      "description": "读取数据层快照与最高威胁，生成态势摘要。",
+      "kind": "function", "target": "situation_summary", "agent": "data",
+      "inputs": {}, "safety": "read_only", "version": "1.0"
+    },
+    {
+      "id": "skill.feature_profile", "name": "岛礁画像", "capability": "feature",
+      "description": "读取岛礁、关联事件、邻近目标与公开报道。",
+      "kind": "function", "target": "feature_context", "agent": "data",
+      "inputs": {"feature_id": "string"}, "safety": "read_only", "version": "1.0"
+    },
+    {
+      "id": "skill.vessel_profile", "name": "舰船画像", "capability": "vessel",
+      "description": "读取舰船本体、舰级、轨迹摘要与关联事件。",
+      "kind": "function", "target": "vessel_context", "agent": "data",
+      "inputs": {"vessel_id": "string"}, "safety": "read_only", "version": "1.0"
+    },
+    {
+      "id": "skill.threat_scan", "name": "威胁扫描", "capability": "threat",
+      "description": "按透明加权模型排序事件威胁。",
+      "kind": "function", "target": "threat_ranking", "agent": "risk",
+      "inputs": {}, "safety": "read_only", "version": "1.0"
+    },
+    {
+      "id": "skill.legal_options", "name": "法律选项筛选", "capability": "legal",
+      "description": "从本体法律规则中筛选推荐/条件适用/禁止措施。",
+      "kind": "function", "target": "legal_options", "agent": "legal",
+      "inputs": {"incident_id": "string"}, "safety": "read_only", "version": "1.0"
+    },
+    {
+      "id": "skill.warning_scan", "name": "预警扫描", "capability": "warning",
+      "description": "从事件、海域、AIS、海况与叙事压力生成预警。",
+      "kind": "function", "target": "warning_scan", "agent": "risk",
+      "inputs": {}, "safety": "read_only", "version": "1.0"
+    },
+    {
+      "id": "skill.narrative", "name": "叙事上下文", "capability": "cognitive",
+      "description": "读取与岛礁/事件关联的叙事簇和公开报道。",
+      "kind": "function", "target": "narrative_context", "agent": "cognitive",
+      "inputs": {"feature_id": "string?", "incident_id": "string?"}, "safety": "read_only", "version": "1.0"
+    },
+    {
+      "id": "skill.evidence", "name": "证据缺口检查", "capability": "evidence",
+      "description": "识别 AIS、独立来源、合成数据与来源登记缺口。",
+      "kind": "function", "target": "evidence_gaps", "agent": "data",
+      "inputs": {"incident_id": "string"}, "safety": "read_only", "version": "1.0"
+    },
+    {
+      "id": "skill.redteam", "name": "红队审查", "capability": "redteam",
+      "description": "检查法律、升级、证据与军用豁免风险。",
+      "kind": "function", "target": "redteam_review", "agent": "redteam",
+      "inputs": {"incident_id": "string"}, "safety": "read_only", "version": "1.0"
+    },
+    {
+      "id": "skill.plan", "name": "联合方案生成", "capability": "plan",
+      "description": "调用本体动作生成物理域×认知域联合方案。",
+      "kind": "action", "target": "generate_plan", "agent": "physical",
+      "inputs": {"incident_id": "string", "actions": "array?", "options": "object?"},
+      "safety": "human_review", "requires_role": "staff", "version": "1.0"
+    },
+    {
+      "id": "skill.assess", "name": "事件评估", "capability": "threat",
+      "description": "调用本体动作重算事件威胁与法律选项。",
+      "kind": "action", "target": "assess_incident", "agent": "risk",
+      "inputs": {"incident_id": "string"}, "safety": "read_only", "version": "1.0"
+    },
+    {
+      "id": "skill.search", "name": "本体搜索", "capability": "search",
+      "description": "跨对象类型搜索岛礁、舰船、事件、规则与叙事。",
+      "kind": "function", "target": "search", "agent": "data",
+      "inputs": {"q": "string"}, "safety": "read_only", "version": "1.0"
+    },
+    {
+      "id": "skill.task_compile", "name": "自然语言任务编译", "capability": "task",
+      "description": "把自然语言需求编译为任务简报与联合方案。",
+      "kind": "task", "target": "task_compiler", "agent": "planner",
+      "inputs": {"text": "string"}, "safety": "human_review", "requires_role": "staff", "version": "1.0"
+    },
+    {
+      "id": "skill.report", "name": "任务简报汇总", "capability": "report",
+      "description": "把上游智能体输出汇总成可读任务简报。",
+      "kind": "function", "target": "report_brief", "agent": "report",
+      "inputs": {"summary": "string?", "context": "object?"}, "safety": "read_only", "version": "1.0"
+    },
+    {
+      "id": "skill.data_refresh", "name": "公开数据刷新", "capability": "data",
+      "description": "刷新 Open-Meteo 海况与公开新闻，失败保留缓存。",
+      "kind": "action", "target": "refresh_data", "agent": "data",
+      "inputs": {"news": "boolean?"}, "safety": "write", "requires_role": "staff", "version": "1.0"
+    }
+  ]
+}

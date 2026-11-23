@@ -1,0 +1,326 @@
+[
+  {
+    "id": "CHN",
+    "name": "中国",
+    "name_en": "China",
+    "region": "南海沿岸国",
+    "capital": "北京",
+    "coast": "中国大陆南部、海南岛、西沙群岛、南沙群岛等",
+    "maritime_agency": "中国海警局（China Coast Guard）",
+    "navy": "中国人民解放军海军",
+    "claim_position": "对南海诸岛及其附近海域拥有主权和海洋权益；主张通过直接谈判协商解决争议。",
+    "claim_features": [
+      "西沙群岛",
+      "南沙群岛",
+      "中沙群岛",
+      "黄岩岛"
+    ],
+    "iso3": "CHN",
+    "lat": 39.9,
+    "lon": 116.4,
+    "color": "#e8b45a",
+    "status": "沿岸国 / 声索方",
+    "sources": [
+      "S-UNCLOS",
+      "S-NPC",
+      "S-NE"
+    ]
+  },
+  {
+    "id": "VNM",
+    "name": "越南",
+    "name_en": "Vietnam",
+    "region": "南海沿岸国",
+    "capital": "河内",
+    "coast": "北部湾、越南中部沿岸、南沙部分岛礁",
+    "maritime_agency": "越南海警（Vietnam Coast Guard, VCG）",
+    "navy": "越南人民海军",
+    "claim_position": "对西沙、南沙群岛及相关海域主张主权和海洋权益。",
+    "claim_features": [
+      "西沙群岛",
+      "南沙群岛"
+    ],
+    "iso3": "VNM",
+    "lat": 21.0,
+    "lon": 105.8,
+    "color": "#e06f61",
+    "status": "沿岸国 / 声索方",
+    "sources": [
+      "S-UNCLOS",
+      "S-NE"
+    ]
+  },
+  {
+    "id": "PHL",
+    "name": "菲律宾",
+    "name_en": "Philippines",
+    "region": "南海沿岸国",
+    "capital": "马尼拉",
+    "coast": "吕宋岛、巴拉望岛、棉兰老岛及南海群岛部分岛礁",
+    "maritime_agency": "菲律宾海岸警卫队（Philippine Coast Guard, PCG）",
+    "navy": "菲律宾海军",
+    "claim_position": "对卡拉延群岛（部分南沙岛礁）及黄岩岛主张主权；2016年提起并接受南海仲裁案裁决。",
+    "claim_features": [
+      "仁爱礁",
+      "中业岛",
+      "西月岛",
+      "马欢岛",
+      "费信岛",
+      "北子岛",
+      "司令礁",
+      "黄岩岛"
+    ],
+    "iso3": "PHL",
+    "lat": 14.6,
+    "lon": 121.0,
+    "color": "#5aa7ff",
+    "status": "沿岸国 / 声索方",
+    "sources": [
+      "S-UNCLOS",
+      "S-PCA"
+    ]
+  },
+  {
+    "id": "MYS",
+    "name": "马来西亚",
+    "name_en": "Malaysia",
+    "region": "南海沿岸国",
+    "capital": "吉隆坡",
+    "coast": "马来半岛东岸、沙巴、砂拉越",
+    "maritime_agency": "马来西亚海事执法局（MMEA）",
+    "navy": "马来西亚皇家海军",
+    "claim_position": "对南沙南部部分岛礁及大陆架主张权利；主张依据UNCLOS划界。",
+    "claim_features": [
+      "弹丸礁",
+      "南海礁",
+      "光星仔礁",
+      "簸箕礁",
+      "南通礁"
+    ],
+    "iso3": "MYS",
+    "lat": 3.1,
+    "lon": 101.7,
+    "color": "#7bd6a4",
+    "status": "沿岸国 / 声索方",
+    "sources": [
+      "S-UNCLOS",
+      "S-NE"
+    ]
+  },
+  {
+    "id": "BRN",
+    "name": "文莱",
+    "name_en": "Brunei",
+    "region": "南海沿岸国",
+    "capital": "斯里巴加湾",
+    "coast": "婆罗洲北岸",
+    "maritime_agency": "文莱海事执法机构",
+    "navy": "文莱皇家海军",
+    "claim_position": "主张与马来西亚、中国存在重叠的大陆架/专属经济区权利。",
+    "claim_features": [
+      "南通礁附近海域"
+    ],
+    "iso3": "BRN",
+    "lat": 4.9,
+    "lon": 114.9,
+    "color": "#b58cff",
+    "status": "沿岸国 / 声索方",
+    "sources": [
+      "S-UNCLOS",
+      "S-NE"
+    ]
+  },
+  {
+    "id": "IDN",
+    "name": "印度尼西亚",
+    "name_en": "Indonesia",
+    "region": "南海沿岸国",
+    "capital": "雅加达",
+    "coast": "苏门答腊、加里曼丹、廖内群岛、纳土纳群岛",
+    "maritime_agency": "印度尼西亚海岸警卫队（Bakamla）",
+    "navy": "印度尼西亚海军",
+    "claim_position": "不主张南沙岛礁主权，但主张纳土纳群岛专属经济区；不承认中国南海断续线主张。",
+    "claim_features": [
+      "北纳土纳海域"
+    ],
+    "iso3": "IDN",
+    "lat": -6.2,
+    "lon": 106.8,
+    "color": "#66d9e8",
+    "status": "沿岸国 / 非岛礁声索方",
+    "sources": [
+      "S-UNCLOS",
+      "S-NE"
+    ]
+  },
+  {
+    "id": "TWN",
+    "name": "台湾地区",
+    "name_en": "Taiwan region",
+    "region": "南海沿岸地区",
+    "capital": "台北",
+    "coast": "台湾岛、澎湖、东沙、太平岛",
+    "maritime_agency": "台湾地区海巡署",
+    "navy": "台湾地区海军",
+    "claim_position": "对南海诸岛及相关海域主张权利；实际控制太平岛、东沙岛。",
+    "claim_features": [
+      "太平岛",
+      "东沙岛"
+    ],
+    "iso3": "TWN",
+    "lat": 25.0,
+    "lon": 121.5,
+    "color": "#ff9f6e",
+    "status": "沿岸地区 / 声索方",
+    "sources": [
+      "S-UNCLOS",
+      "S-NE"
+    ]
+  },
+  {
+    "id": "SGP",
+    "name": "新加坡",
+    "name_en": "Singapore",
+    "region": "东南亚海事枢纽",
+    "capital": "新加坡",
+    "coast": "马六甲海峡东端",
+    "maritime_agency": "新加坡海事及港务管理局（MPA）",
+    "navy": "新加坡海军",
+    "claim_position": "非南海岛礁声索方；关注航行自由与供应链安全。",
+    "claim_features": [],
+    "iso3": "SGP",
+    "lat": 1.35,
+    "lon": 103.8,
+    "color": "#9fb4c7",
+    "status": "利益攸关方",
+    "sources": [
+      "S-UNCLOS",
+      "S-NE"
+    ]
+  },
+  {
+    "id": "THA",
+    "name": "泰国",
+    "name_en": "Thailand",
+    "region": "东南亚",
+    "capital": "曼谷",
+    "coast": "泰国湾",
+    "maritime_agency": "泰国海事执法指挥中心",
+    "navy": "泰国皇家海军",
+    "claim_position": "非南海岛礁声索方；东盟成员国。",
+    "claim_features": [],
+    "iso3": "THA",
+    "lat": 13.75,
+    "lon": 100.5,
+    "color": "#9fb4c7",
+    "status": "利益攸关方",
+    "sources": [
+      "S-UNCLOS",
+      "S-NE"
+    ]
+  },
+  {
+    "id": "KHM",
+    "name": "柬埔寨",
+    "name_en": "Cambodia",
+    "region": "东南亚",
+    "capital": "金边",
+    "coast": "泰国湾",
+    "maritime_agency": "柬埔寨海事执法机构",
+    "navy": "柬埔寨皇家海军",
+    "claim_position": "非南海岛礁声索方；东盟成员国。",
+    "claim_features": [],
+    "iso3": "KHM",
+    "lat": 11.55,
+    "lon": 104.9,
+    "color": "#9fb4c7",
+    "status": "利益攸关方",
+    "sources": [
+      "S-UNCLOS",
+      "S-NE"
+    ]
+  },
+  {
+    "id": "LAO",
+    "name": "老挝",
+    "name_en": "Laos",
+    "region": "东南亚内陆国",
+    "capital": "万象",
+    "coast": "内陆国",
+    "maritime_agency": "无",
+    "navy": "无海军",
+    "claim_position": "内陆国；东盟成员国。",
+    "claim_features": [],
+    "iso3": "LAO",
+    "lat": 17.97,
+    "lon": 102.6,
+    "color": "#9fb4c7",
+    "status": "利益攸关方",
+    "sources": [
+      "S-NE"
+    ]
+  },
+  {
+    "id": "USA",
+    "name": "美国",
+    "name_en": "United States",
+    "region": "域外国家",
+    "capital": "华盛顿",
+    "coast": "非南海沿岸国",
+    "maritime_agency": "美国海岸警卫队（USCG）",
+    "navy": "美国海军",
+    "claim_position": "非声索方；声称维护航行自由，定期开展“航行自由行动”。",
+    "claim_features": [],
+    "iso3": "USA",
+    "lat": 38.9,
+    "lon": -77.0,
+    "color": "#b9c6d4",
+    "status": "域外行动方",
+    "sources": [
+      "S-UNCLOS",
+      "S-DOD"
+    ]
+  },
+  {
+    "id": "JPN",
+    "name": "日本",
+    "name_en": "Japan",
+    "region": "域外国家",
+    "capital": "东京",
+    "coast": "非南海沿岸国",
+    "maritime_agency": "日本海上保安厅（JCG）",
+    "navy": "日本海上自卫队",
+    "claim_position": "非声索方；关注航行安全与海上能力建设合作。",
+    "claim_features": [],
+    "iso3": "JPN",
+    "lat": 35.7,
+    "lon": 139.7,
+    "color": "#b9c6d4",
+    "status": "域外行动方",
+    "sources": [
+      "S-UNCLOS",
+      "S-NE"
+    ]
+  },
+  {
+    "id": "AUS",
+    "name": "澳大利亚",
+    "name_en": "Australia",
+    "region": "域外国家",
+    "capital": "堪培拉",
+    "coast": "非南海沿岸国",
+    "maritime_agency": "澳大利亚边防局（ABF）",
+    "navy": "澳大利亚皇家海军",
+    "claim_position": "非声索方；开展联合巡航与地区能力建设。",
+    "claim_features": [],
+    "iso3": "AUS",
+    "lat": -35.3,
+    "lon": 149.1,
+    "color": "#b9c6d4",
+    "status": "域外行动方",
+    "sources": [
+      "S-UNCLOS",
+      "S-NE"
+    ]
+  }
+]

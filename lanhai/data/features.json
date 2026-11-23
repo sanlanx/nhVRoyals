@@ -1,0 +1,1648 @@
+[
+  {
+    "id": "F-HUANGYAN",
+    "name_zh": "黄岩岛",
+    "name_en": "Scarborough Shoal",
+    "type": "atoll",
+    "lat": 15.15,
+    "lon": 117.75,
+    "claimants": [
+      "CHN",
+      "TWN",
+      "PHL"
+    ],
+    "controller": "CHN",
+    "control_since": "2012",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "潟湖、礁门、渔业值守与避风条件（公开报道）",
+    "note": "2016年仲裁庭认定黄岩岛为低潮高地，不能产生专属经济区；中国政府不接受、不承认该裁决。",
+    "strategic_value": "高",
+    "confidence": 0.92,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-RENAI",
+    "name_zh": "仁爱礁",
+    "name_en": "Second Thomas Shoal",
+    "type": "reef",
+    "lat": 9.75,
+    "lon": 115.85,
+    "claimants": [
+      "CHN",
+      "TWN",
+      "PHL",
+      "VNM"
+    ],
+    "controller": "PHL",
+    "control_since": "1999",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "菲律宾以报废登陆舰“马德雷山”号坐滩并维持少量人员驻守（公开资料）",
+    "note": "中菲围绕补给与现场管控多次发生对峙；各方对法律地位立场不同。",
+    "strategic_value": "高",
+    "confidence": 0.95,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-XIANBIN",
+    "name_zh": "仙宾礁",
+    "name_en": "Sabina Shoal",
+    "type": "reef",
+    "lat": 9.75,
+    "lon": 116.55,
+    "claimants": [
+      "CHN",
+      "PHL"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "无人驻守；2024年以来双方海警船在附近海域常态化出现（公开报道）",
+    "note": "礁盘周边出现锚泊、补给与执法对峙；法律地位存在争议。",
+    "strategic_value": "高",
+    "confidence": 0.88,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-MEIJI",
+    "name_zh": "美济礁",
+    "name_en": "Mischief Reef",
+    "type": "atoll",
+    "lat": 9.9,
+    "lon": 115.53,
+    "claimants": [
+      "CHN",
+      "PHL"
+    ],
+    "controller": "CHN",
+    "control_since": "1995",
+    "entitlement": "artificial",
+    "entitlement_label": "人工岛/设施（不产生海洋权利）",
+    "entitlement_basis": "UNCLOS第60、80条：人工岛屿、设施和结构不具有岛屿地位，不产生领海，不影响划界。",
+    "facilities": "人工岛、港池、灯塔、渔民服务中心等（公开报道）",
+    "note": "中国实际控制并建设；菲律宾主张其位于卡拉延群岛范围内。",
+    "strategic_value": "高",
+    "confidence": 0.93,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-YONGSHU",
+    "name_zh": "永暑礁",
+    "name_en": "Fiery Cross Reef",
+    "type": "reef",
+    "lat": 9.55,
+    "lon": 112.9,
+    "claimants": [
+      "CHN",
+      "TWN",
+      "VNM"
+    ],
+    "controller": "CHN",
+    "control_since": "1988",
+    "entitlement": "artificial",
+    "entitlement_label": "人工岛/设施（不产生海洋权利）",
+    "entitlement_basis": "UNCLOS第60、80条：人工岛屿、设施和结构不具有岛屿地位，不产生领海，不影响划界。",
+    "facilities": "人工岛、跑道、医院、灯塔、港池（公开报道）",
+    "note": "中国实际控制；越南主张主权。",
+    "strategic_value": "高",
+    "confidence": 0.94,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-ZHUBI",
+    "name_zh": "渚碧礁",
+    "name_en": "Subi Reef",
+    "type": "reef",
+    "lat": 10.92,
+    "lon": 114.07,
+    "claimants": [
+      "CHN",
+      "PHL",
+      "VNM",
+      "TWN"
+    ],
+    "controller": "CHN",
+    "control_since": "1988",
+    "entitlement": "artificial",
+    "entitlement_label": "人工岛/设施（不产生海洋权利）",
+    "entitlement_basis": "UNCLOS第60、80条：人工岛屿、设施和结构不具有岛屿地位，不产生领海，不影响划界。",
+    "facilities": "人工岛、跑道、港池、灯塔（公开报道）",
+    "note": "中国实际控制；菲律宾、越南主张主权。",
+    "strategic_value": "高",
+    "confidence": 0.94,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-YONGXING",
+    "name_zh": "永兴岛",
+    "name_en": "Woody Island",
+    "type": "island",
+    "lat": 16.83,
+    "lon": 112.34,
+    "claimants": [
+      "CHN",
+      "TWN",
+      "VNM"
+    ],
+    "controller": "CHN",
+    "control_since": "1956",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "政府驻地、机场、港口、医院、海水淡化（公开资料）",
+    "note": "西沙群岛最大岛屿，中国实际控制；越南主张主权。",
+    "strategic_value": "高",
+    "confidence": 0.96,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-TAIPING",
+    "name_zh": "太平岛",
+    "name_en": "Itu Aba",
+    "type": "island",
+    "lat": 10.38,
+    "lon": 114.37,
+    "claimants": [
+      "CHN",
+      "TWN",
+      "VNM",
+      "PHL"
+    ],
+    "controller": "TWN",
+    "control_since": "1956",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "跑道、码头、淡水与医疗设施（公开资料）",
+    "note": "南沙群岛最大自然岛，台湾地区实际控制；各方均主张权利。",
+    "strategic_value": "高",
+    "confidence": 0.94,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-ZHONGYE",
+    "name_zh": "中业岛",
+    "name_en": "Thitu Island",
+    "type": "island",
+    "lat": 11.45,
+    "lon": 114.28,
+    "claimants": [
+      "CHN",
+      "TWN",
+      "PHL",
+      "VNM"
+    ],
+    "controller": "PHL",
+    "control_since": "1971",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "机场、码头、学校、渔民定居点（公开资料）",
+    "note": "菲律宾实际控制，称Pag-asa岛；中国、越南主张主权。",
+    "strategic_value": "高",
+    "confidence": 0.95,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-NANWEI",
+    "name_zh": "南威岛",
+    "name_en": "Spratly Island",
+    "type": "island",
+    "lat": 8.64,
+    "lon": 111.92,
+    "claimants": [
+      "CHN",
+      "TWN",
+      "VNM",
+      "PHL"
+    ],
+    "controller": "VNM",
+    "control_since": "1974",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "跑道、港口、驻守设施（公开资料）",
+    "note": "越南实际控制；中国、菲律宾、台湾地区主张权利。",
+    "strategic_value": "高",
+    "confidence": 0.93,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-DANWAN",
+    "name_zh": "弹丸礁",
+    "name_en": "Swallow Reef",
+    "type": "atoll",
+    "lat": 7.37,
+    "lon": 113.82,
+    "claimants": [
+      "CHN",
+      "TWN",
+      "MYS",
+      "VNM"
+    ],
+    "controller": "MYS",
+    "control_since": "1983",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "潜水度假村、跑道、码头（公开资料）",
+    "note": "马来西亚实际控制，称Layang-Layang；中国、越南、台湾地区主张权利。",
+    "strategic_value": "中",
+    "confidence": 0.91,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-ZENGMI",
+    "name_zh": "曾母暗沙",
+    "name_en": "James Shoal",
+    "type": "submerged",
+    "lat": 3.58,
+    "lon": 112.28,
+    "claimants": [
+      "CHN",
+      "MYS",
+      "BRN"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "submerged",
+    "entitlement_label": "水下滩体（不产生领土权利）",
+    "entitlement_basis": "完全淹没的滩体不构成岛屿；相关权利取决于大陆架与专属经济区划界。",
+    "facilities": "完全淹没，无常驻设施",
+    "note": "中国主张位于其南海权利范围内；马来西亚主张位于其大陆架范围内。",
+    "strategic_value": "中",
+    "confidence": 0.87,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-WANAN",
+    "name_zh": "万安滩",
+    "name_en": "Vanguard Bank",
+    "type": "bank",
+    "lat": 7.5,
+    "lon": 109.5,
+    "claimants": [
+      "CHN",
+      "VNM"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "submerged",
+    "entitlement_label": "水下滩体（不产生领土权利）",
+    "entitlement_basis": "完全淹没的滩体不构成岛屿；相关权利取决于大陆架与专属经济区划界。",
+    "facilities": "油气勘探区块、钻井平台与补给活动（公开报道）",
+    "note": "中越围绕油气勘探多次发生对峙；该区域法律地位与划界主张重叠。",
+    "strategic_value": "高",
+    "confidence": 0.88,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-LILE",
+    "name_zh": "礼乐滩",
+    "name_en": "Reed Bank",
+    "type": "bank",
+    "lat": 11.2,
+    "lon": 116.8,
+    "claimants": [
+      "CHN",
+      "PHL"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "submerged",
+    "entitlement_label": "水下滩体（不产生领土权利）",
+    "entitlement_basis": "完全淹没的滩体不构成岛屿；相关权利取决于大陆架与专属经济区划界。",
+    "facilities": "天然气勘探区块、地震勘探作业（公开报道）",
+    "note": "菲律宾主张位于其专属经济区；中国主张主权权利；法律立场分歧明显。",
+    "strategic_value": "高",
+    "confidence": 0.89,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-TIEXIAN",
+    "name_zh": "铁线礁",
+    "name_en": "Sandy Cay",
+    "type": "cay",
+    "lat": 11.05,
+    "lon": 114.28,
+    "claimants": [
+      "CHN",
+      "TWN",
+      "PHL",
+      "VNM"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "沙洲，无常驻设施；2024年出现登礁采样活动（公开报道）",
+    "note": "靠近中业岛，现场执法与主权表达高度敏感。",
+    "strategic_value": "高",
+    "confidence": 0.9,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-SILING",
+    "name_zh": "司令礁",
+    "name_en": "Commodore Reef",
+    "type": "reef",
+    "lat": 8.38,
+    "lon": 115.23,
+    "claimants": [
+      "CHN",
+      "PHL",
+      "VNM",
+      "TWN"
+    ],
+    "controller": "PHL",
+    "control_since": "1980",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "菲律宾驻守设施（公开资料）",
+    "note": "菲律宾实际控制，称Rizal Reef；中国、越南主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.88,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-XINYI",
+    "name_zh": "信义礁",
+    "name_en": "First Thomas Shoal",
+    "type": "reef",
+    "lat": 9.35,
+    "lon": 115.95,
+    "claimants": [
+      "CHN",
+      "PHL"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "无人驻守",
+    "note": "位于仁爱礁与仙宾礁之间，是补给与巡逻航线敏感节点。",
+    "strategic_value": "中",
+    "confidence": 0.85,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-BISHENG",
+    "name_zh": "毕生礁",
+    "name_en": "Pearson Reef",
+    "type": "reef",
+    "lat": 8.95,
+    "lon": 113.7,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "TWN",
+      "PHL"
+    ],
+    "controller": "VNM",
+    "control_since": "1988",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "越南驻守设施、灯塔（公开资料）",
+    "note": "越南实际控制；中国、菲律宾、台湾地区主张权利。",
+    "strategic_value": "中",
+    "confidence": 0.88,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-LIUMEN",
+    "name_zh": "六门礁",
+    "name_en": "Alison Reef",
+    "type": "reef",
+    "lat": 8.83,
+    "lon": 114.0,
+    "claimants": [
+      "CHN",
+      "VNM"
+    ],
+    "controller": "VNM",
+    "control_since": "1988",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "越南驻守设施（公开资料）",
+    "note": "越南实际控制；中国主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.86,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-NANHUA",
+    "name_zh": "南华礁",
+    "name_en": "Cornwallis South Reef",
+    "type": "reef",
+    "lat": 8.72,
+    "lon": 114.18,
+    "claimants": [
+      "CHN",
+      "VNM"
+    ],
+    "controller": "VNM",
+    "control_since": "1988",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "越南驻守设施（公开资料）",
+    "note": "越南实际控制；中国主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.86,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-DONG",
+    "name_zh": "东礁",
+    "name_en": "East Reef",
+    "type": "reef",
+    "lat": 8.82,
+    "lon": 112.6,
+    "claimants": [
+      "CHN",
+      "VNM"
+    ],
+    "controller": "VNM",
+    "control_since": "1988",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "越南驻守设施（公开资料）",
+    "note": "越南实际控制；中国主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.85,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-XI",
+    "name_zh": "西礁",
+    "name_en": "West Reef",
+    "type": "reef",
+    "lat": 8.83,
+    "lon": 112.2,
+    "claimants": [
+      "CHN",
+      "VNM"
+    ],
+    "controller": "VNM",
+    "control_since": "1988",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "越南驻守设施（公开资料）",
+    "note": "越南实际控制；中国主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.85,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-ZHONG",
+    "name_zh": "中礁",
+    "name_en": "Central Reef",
+    "type": "reef",
+    "lat": 8.75,
+    "lon": 112.35,
+    "claimants": [
+      "CHN",
+      "VNM"
+    ],
+    "controller": "VNM",
+    "control_since": "1988",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "越南驻守设施（公开资料）",
+    "note": "越南实际控制；中国主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.84,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-HUAYANG",
+    "name_zh": "华阳礁",
+    "name_en": "Cuarteron Reef",
+    "type": "reef",
+    "lat": 8.87,
+    "lon": 112.83,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "TWN"
+    ],
+    "controller": "CHN",
+    "control_since": "1988",
+    "entitlement": "artificial",
+    "entitlement_label": "人工岛/设施（不产生海洋权利）",
+    "entitlement_basis": "UNCLOS第60、80条：人工岛屿、设施和结构不具有岛屿地位，不产生领海，不影响划界。",
+    "facilities": "人工岛、灯塔、港池（公开报道）",
+    "note": "中国实际控制；越南主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.91,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-CHIGUA",
+    "name_zh": "赤瓜礁",
+    "name_en": "Johnson South Reef",
+    "type": "reef",
+    "lat": 9.72,
+    "lon": 114.28,
+    "claimants": [
+      "CHN",
+      "VNM"
+    ],
+    "controller": "CHN",
+    "control_since": "1988",
+    "entitlement": "artificial",
+    "entitlement_label": "人工岛/设施（不产生海洋权利）",
+    "entitlement_basis": "UNCLOS第60、80条：人工岛屿、设施和结构不具有岛屿地位，不产生领海，不影响划界。",
+    "facilities": "人工岛、灯塔、驻守设施（公开报道）",
+    "note": "中国实际控制；越南主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.92,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-DONGMEN",
+    "name_zh": "东门礁",
+    "name_en": "Hughes Reef",
+    "type": "reef",
+    "lat": 9.92,
+    "lon": 114.5,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "PHL"
+    ],
+    "controller": "CHN",
+    "control_since": "1988",
+    "entitlement": "artificial",
+    "entitlement_label": "人工岛/设施（不产生海洋权利）",
+    "entitlement_basis": "UNCLOS第60、80条：人工岛屿、设施和结构不具有岛屿地位，不产生领海，不影响划界。",
+    "facilities": "人工岛、灯塔、港池（公开报道）",
+    "note": "中国实际控制；越南、菲律宾主张权利。",
+    "strategic_value": "中",
+    "confidence": 0.9,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-NANXUN",
+    "name_zh": "南薰礁",
+    "name_en": "Gaven Reefs",
+    "type": "reef",
+    "lat": 10.12,
+    "lon": 114.22,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "PHL",
+      "TWN"
+    ],
+    "controller": "CHN",
+    "control_since": "1988",
+    "entitlement": "artificial",
+    "entitlement_label": "人工岛/设施（不产生海洋权利）",
+    "entitlement_basis": "UNCLOS第60、80条：人工岛屿、设施和结构不具有岛屿地位，不产生领海，不影响划界。",
+    "facilities": "人工岛、灯塔、驻守设施（公开报道）",
+    "note": "中国实际控制；越南、菲律宾主张权利。",
+    "strategic_value": "中",
+    "confidence": 0.9,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-HONGXIU",
+    "name_zh": "鸿庥岛",
+    "name_en": "Namyit Island",
+    "type": "island",
+    "lat": 10.18,
+    "lon": 114.36,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "PHL",
+      "TWN"
+    ],
+    "controller": "VNM",
+    "control_since": "1975",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "码头、驻守设施、灯塔（公开资料）",
+    "note": "越南实际控制；中国、菲律宾、台湾地区主张权利。",
+    "strategic_value": "中",
+    "confidence": 0.9,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-JINGHONG",
+    "name_zh": "景宏岛",
+    "name_en": "Sin Cowe Island",
+    "type": "island",
+    "lat": 9.88,
+    "lon": 114.33,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "PHL",
+      "TWN"
+    ],
+    "controller": "VNM",
+    "control_since": "1974",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "码头、驻守设施（公开资料）",
+    "note": "越南实际控制；中国、菲律宾、台湾地区主张权利。",
+    "strategic_value": "中",
+    "confidence": 0.9,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-DUNQIAN",
+    "name_zh": "敦谦沙洲",
+    "name_en": "Sand Cay",
+    "type": "cay",
+    "lat": 10.37,
+    "lon": 114.47,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "PHL",
+      "TWN"
+    ],
+    "controller": "VNM",
+    "control_since": "1974",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "驻守设施、码头（公开资料）",
+    "note": "越南实际控制；中国、菲律宾、台湾地区主张权利。",
+    "strategic_value": "中",
+    "confidence": 0.88,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-NANYAO",
+    "name_zh": "南钥岛",
+    "name_en": "Loaita Island",
+    "type": "island",
+    "lat": 10.67,
+    "lon": 114.42,
+    "claimants": [
+      "CHN",
+      "PHL",
+      "TWN",
+      "VNM"
+    ],
+    "controller": "PHL",
+    "control_since": "1968",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "驻守设施、渔村（公开资料）",
+    "note": "菲律宾实际控制；中国、越南、台湾地区主张权利。",
+    "strategic_value": "中",
+    "confidence": 0.9,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-XIYUE",
+    "name_zh": "西月岛",
+    "name_en": "West York Island",
+    "type": "island",
+    "lat": 11.08,
+    "lon": 115.02,
+    "claimants": [
+      "CHN",
+      "PHL",
+      "TWN",
+      "VNM"
+    ],
+    "controller": "PHL",
+    "control_since": "1963",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "驻守设施、灯塔（公开资料）",
+    "note": "菲律宾实际控制；中国、越南、台湾地区主张权利。",
+    "strategic_value": "中",
+    "confidence": 0.89,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-MAHUAN",
+    "name_zh": "马欢岛",
+    "name_en": "Nanshan Island",
+    "type": "island",
+    "lat": 10.73,
+    "lon": 115.8,
+    "claimants": [
+      "CHN",
+      "PHL"
+    ],
+    "controller": "PHL",
+    "control_since": "1968",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "驻守设施、渔村（公开资料）",
+    "note": "菲律宾实际控制；中国主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.9,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-FEIXIN",
+    "name_zh": "费信岛",
+    "name_en": "Flat Island",
+    "type": "island",
+    "lat": 10.82,
+    "lon": 115.82,
+    "claimants": [
+      "CHN",
+      "PHL"
+    ],
+    "controller": "PHL",
+    "control_since": "1970",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "驻守设施（公开资料）",
+    "note": "菲律宾实际控制；中国主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.89,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-BEIZI",
+    "name_zh": "北子岛",
+    "name_en": "Northeast Cay",
+    "type": "island",
+    "lat": 11.45,
+    "lon": 114.36,
+    "claimants": [
+      "CHN",
+      "PHL",
+      "TWN",
+      "VNM"
+    ],
+    "controller": "PHL",
+    "control_since": "1971",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "驻守设施、渔民聚居点（公开资料）",
+    "note": "菲律宾实际控制；中国、越南、台湾地区主张权利。",
+    "strategic_value": "中",
+    "confidence": 0.9,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-NANZI",
+    "name_zh": "南子岛",
+    "name_en": "Southwest Cay",
+    "type": "island",
+    "lat": 11.43,
+    "lon": 114.33,
+    "claimants": [
+      "CHN",
+      "PHL",
+      "TWN",
+      "VNM"
+    ],
+    "controller": "VNM",
+    "control_since": "1975",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "码头、驻守设施、灯塔（公开资料）",
+    "note": "越南实际控制；中国、菲律宾、台湾地区主张权利。",
+    "strategic_value": "中",
+    "confidence": 0.9,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-ZHONGJIAN",
+    "name_zh": "中建岛",
+    "name_en": "Triton Island",
+    "type": "island",
+    "lat": 15.78,
+    "lon": 111.2,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "TWN"
+    ],
+    "controller": "CHN",
+    "control_since": "1974",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "驻守设施、灯塔、码头（公开资料）",
+    "note": "中国实际控制；越南主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.93,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-SHANHU",
+    "name_zh": "珊瑚岛",
+    "name_en": "Coral Island",
+    "type": "island",
+    "lat": 16.53,
+    "lon": 111.61,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "TWN"
+    ],
+    "controller": "CHN",
+    "control_since": "1974",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "驻守设施、码头（公开资料）",
+    "note": "中国实际控制；越南主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.92,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-GANQUAN",
+    "name_zh": "甘泉岛",
+    "name_en": "Robert Island",
+    "type": "island",
+    "lat": 16.5,
+    "lon": 111.58,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "TWN"
+    ],
+    "controller": "CHN",
+    "control_since": "1974",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "驻守设施、淡水井（公开资料）",
+    "note": "中国实际控制；越南主张主权。",
+    "strategic_value": "低",
+    "confidence": 0.92,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-JINYIN",
+    "name_zh": "金银岛",
+    "name_en": "Money Island",
+    "type": "island",
+    "lat": 16.45,
+    "lon": 111.51,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "TWN"
+    ],
+    "controller": "CHN",
+    "control_since": "1974",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "驻守设施（公开资料）",
+    "note": "中国实际控制；越南主张主权。",
+    "strategic_value": "低",
+    "confidence": 0.91,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-CHENHANG",
+    "name_zh": "琛航岛",
+    "name_en": "Duncan Island",
+    "type": "island",
+    "lat": 16.45,
+    "lon": 111.7,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "TWN"
+    ],
+    "controller": "CHN",
+    "control_since": "1974",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "码头、驻守设施、纪念碑（公开资料）",
+    "note": "中国实际控制；越南主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.92,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-JINQING",
+    "name_zh": "晋卿岛",
+    "name_en": "Drummond Island",
+    "type": "island",
+    "lat": 16.46,
+    "lon": 111.74,
+    "claimants": [
+      "CHN",
+      "VNM",
+      "TWN"
+    ],
+    "controller": "CHN",
+    "control_since": "1974",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "驻守设施、码头（公开资料）",
+    "note": "中国实际控制；越南主张主权。",
+    "strategic_value": "低",
+    "confidence": 0.91,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-BEIJIAO",
+    "name_zh": "北礁",
+    "name_en": "North Reef",
+    "type": "reef",
+    "lat": 17.05,
+    "lon": 111.3,
+    "claimants": [
+      "CHN",
+      "VNM"
+    ],
+    "controller": "CHN",
+    "control_since": "1974",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "灯塔、巡航值守（公开资料）",
+    "note": "中国实际控制；越南主张主权。",
+    "strategic_value": "低",
+    "confidence": 0.88,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-LANGHUA",
+    "name_zh": "浪花礁",
+    "name_en": "Bombay Reef",
+    "type": "reef",
+    "lat": 16.05,
+    "lon": 112.3,
+    "claimants": [
+      "CHN",
+      "VNM"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "无人驻守，航行危险区",
+    "note": "西沙群岛南部礁体，周边航道密集。",
+    "strategic_value": "低",
+    "confidence": 0.84,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-HUAGUANG",
+    "name_zh": "华光礁",
+    "name_en": "Discovery Reef",
+    "type": "reef",
+    "lat": 16.22,
+    "lon": 111.6,
+    "claimants": [
+      "CHN",
+      "VNM"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "无人驻守",
+    "note": "西沙群岛南部大型礁体。",
+    "strategic_value": "低",
+    "confidence": 0.84,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-PANSHI",
+    "name_zh": "盘石屿",
+    "name_en": "Passu Keah",
+    "type": "reef",
+    "lat": 16.05,
+    "lon": 111.45,
+    "claimants": [
+      "CHN",
+      "VNM"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "无人驻守",
+    "note": "西沙群岛南部礁体。",
+    "strategic_value": "低",
+    "confidence": 0.84,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-ZHONGSHA",
+    "name_zh": "中沙大环礁",
+    "name_en": "Macclesfield Bank",
+    "type": "bank",
+    "lat": 15.8,
+    "lon": 114.3,
+    "claimants": [
+      "CHN",
+      "TWN",
+      "PHL"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "submerged",
+    "entitlement_label": "水下滩体（不产生领土权利）",
+    "entitlement_basis": "完全淹没的滩体不构成岛屿；相关权利取决于大陆架与专属经济区划界。",
+    "facilities": "完全淹没，无常驻设施",
+    "note": "中沙群岛主要水下环礁；周边为重要航道。",
+    "strategic_value": "中",
+    "confidence": 0.86,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-HAIMA",
+    "name_zh": "海马滩",
+    "name_en": "Seahorse Shoal",
+    "type": "shoal",
+    "lat": 10.9,
+    "lon": 117.3,
+    "claimants": [
+      "CHN",
+      "PHL"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "submerged",
+    "entitlement_label": "水下滩体（不产生领土权利）",
+    "entitlement_basis": "完全淹没的滩体不构成岛屿；相关权利取决于大陆架与专属经济区划界。",
+    "facilities": "完全淹没，无常驻设施",
+    "note": "礼乐滩以东水下滩体，勘测活动敏感。",
+    "strategic_value": "低",
+    "confidence": 0.82,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-BANYUE",
+    "name_zh": "半月礁",
+    "name_en": "Half Moon Shoal",
+    "type": "reef",
+    "lat": 8.87,
+    "lon": 116.28,
+    "claimants": [
+      "CHN",
+      "PHL",
+      "VNM"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "无人驻守",
+    "note": "南沙东部航道节点，渔船活动频繁。",
+    "strategic_value": "低",
+    "confidence": 0.84,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-JIANZHANG",
+    "name_zh": "舰长礁",
+    "name_en": "Royal Captain Shoal",
+    "type": "reef",
+    "lat": 9.03,
+    "lon": 116.65,
+    "claimants": [
+      "CHN",
+      "PHL"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "无人驻守",
+    "note": "南沙东部礁体，靠近菲律宾巴拉望航道。",
+    "strategic_value": "低",
+    "confidence": 0.83,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-NANTONG",
+    "name_zh": "南通礁",
+    "name_en": "Louisa Reef",
+    "type": "reef",
+    "lat": 6.33,
+    "lon": 113.25,
+    "claimants": [
+      "CHN",
+      "MYS",
+      "BRN"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "无人驻守",
+    "note": "南沙南部礁体，靠近文莱与马来西亚主张海域。",
+    "strategic_value": "中",
+    "confidence": 0.84,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-BEIKANG",
+    "name_zh": "北康暗沙",
+    "name_en": "North Luconia Shoals",
+    "type": "shoal",
+    "lat": 5.6,
+    "lon": 112.6,
+    "claimants": [
+      "CHN",
+      "MYS"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "submerged",
+    "entitlement_label": "水下滩体（不产生领土权利）",
+    "entitlement_basis": "完全淹没的滩体不构成岛屿；相关权利取决于大陆架与专属经济区划界。",
+    "facilities": "完全淹没，油气区块邻近",
+    "note": "南沙南部水下滩体，马来西亚油气作业区邻近。",
+    "strategic_value": "中",
+    "confidence": 0.82,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-NANKANG",
+    "name_zh": "南康暗沙",
+    "name_en": "South Luconia Shoals",
+    "type": "shoal",
+    "lat": 4.8,
+    "lon": 112.7,
+    "claimants": [
+      "CHN",
+      "MYS"
+    ],
+    "controller": "NONE",
+    "control_since": "—",
+    "entitlement": "submerged",
+    "entitlement_label": "水下滩体（不产生领土权利）",
+    "entitlement_basis": "完全淹没的滩体不构成岛屿；相关权利取决于大陆架与专属经济区划界。",
+    "facilities": "完全淹没，油气区块邻近",
+    "note": "南沙南部水下滩体。",
+    "strategic_value": "低",
+    "confidence": 0.82,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-NANHAI",
+    "name_zh": "南海礁",
+    "name_en": "Mariveles Reef",
+    "type": "reef",
+    "lat": 7.98,
+    "lon": 113.9,
+    "claimants": [
+      "CHN",
+      "MYS",
+      "VNM"
+    ],
+    "controller": "MYS",
+    "control_since": "1986",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "马来西亚驻守设施、灯塔（公开资料）",
+    "note": "马来西亚实际控制；中国、越南主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.87,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-GUANGXING",
+    "name_zh": "光星仔礁",
+    "name_en": "Ardasier Reef",
+    "type": "reef",
+    "lat": 7.6,
+    "lon": 113.75,
+    "claimants": [
+      "CHN",
+      "MYS"
+    ],
+    "controller": "MYS",
+    "control_since": "1986",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "马来西亚驻守设施（公开资料）",
+    "note": "马来西亚实际控制；中国主张主权。",
+    "strategic_value": "低",
+    "confidence": 0.86,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-BOJI",
+    "name_zh": "簸箕礁",
+    "name_en": "Erica Reef",
+    "type": "reef",
+    "lat": 8.1,
+    "lon": 114.15,
+    "claimants": [
+      "CHN",
+      "MYS"
+    ],
+    "controller": "MYS",
+    "control_since": "1986",
+    "entitlement": "low_tide",
+    "entitlement_label": "低潮高地（不当然产生领海）",
+    "entitlement_basis": "UNCLOS第13条：低潮高地是否可作为领海基线取决于其位置；人工设施不改变法律属性。",
+    "facilities": "马来西亚驻守设施（公开资料）",
+    "note": "马来西亚实际控制；中国主张主权。",
+    "strategic_value": "低",
+    "confidence": 0.86,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  },
+  {
+    "id": "F-DONGSHA",
+    "name_zh": "东沙岛",
+    "name_en": "Pratas Island",
+    "type": "island",
+    "lat": 20.7,
+    "lon": 116.72,
+    "claimants": [
+      "CHN",
+      "TWN"
+    ],
+    "controller": "TWN",
+    "control_since": "1946",
+    "entitlement": "island_full",
+    "entitlement_label": "岛屿（可主张12/24/200海里）",
+    "entitlement_basis": "UNCLOS第121条：岛屿可拥有领海、毗连区和专属经济区。",
+    "facilities": "机场、码头、驻守设施（公开资料）",
+    "note": "台湾地区实际控制；中国大陆主张主权。",
+    "strategic_value": "中",
+    "confidence": 0.9,
+    "source_ids": [
+      "S-NE",
+      "S-UNCLOS",
+      "S-GAZETTEER"
+    ],
+    "disputed": true,
+    "synthetic": false
+  }
+]

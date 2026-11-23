@@ -1,0 +1,22 @@
+services:
+  lanhai:
+    build:
+      context: ../..
+      dockerfile: lanhai/Dockerfile
+    image: lanhai-demo:2.0.0
+    ports:
+      - "8776:8776"
+    volumes:
+      - lanhai-var:/app/lanhai/var
+    environment:
+      LANHAI_HOST: "0.0.0.0"
+      LANHAI_PORT: "8776"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8776/api/health', timeout=3)"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  lanhai-var:

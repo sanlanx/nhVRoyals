@@ -1,0 +1,393 @@
+[
+  {
+    "id": "POST-001",
+    "source_id": "S-GDELT",
+    "outlet": "Demo Maritime Wire",
+    "country": "PHL",
+    "platform": "news",
+    "published_at": "2026-11-06T09:10:00+08:00",
+    "title": "Coast guard escort shadows resupply mission near disputed reef",
+    "excerpt": "A Philippine coast guard patrol vessel was observed escorting a fishing boat toward a resupply route, according to a maritime monitoring group. The report described close-quarter maneuvering but did not provide independent track data.",
+    "url": "https://example.org/lanhai/post-001",
+    "tone": -0.48,
+    "narrative_ids": [
+      "NAR-01",
+      "NAR-07"
+    ],
+    "feature_ids": [
+      "F-RENAI"
+    ],
+    "vessel_ids": [
+      "V-PCG-01"
+    ],
+    "synthetic": true,
+    "reliability": 0.62,
+    "language": "en",
+    "reach": 4800
+  },
+  {
+    "id": "POST-002",
+    "source_id": "S-OSINT",
+    "outlet": "Demo Social Monitor",
+    "country": "PHL",
+    "platform": "social",
+    "published_at": "2026-11-06T09:22:00+08:00",
+    "title": "Video shows water cannon near resupply boat",
+    "excerpt": "A short clip circulating online shows a white vessel using a water cannon. The clip is edited and does not show the minutes before the encounter.",
+    "url": "https://example.org/lanhai/post-002",
+    "tone": -0.66,
+    "narrative_ids": [
+      "NAR-02"
+    ],
+    "feature_ids": [
+      "F-RENAI"
+    ],
+    "vessel_ids": [
+      "V-PCG-01"
+    ],
+    "synthetic": true,
+    "reliability": 0.45,
+    "language": "en",
+    "reach": 1200
+  },
+  {
+    "id": "POST-003",
+    "source_id": "S-GDELT",
+    "outlet": "Demo Asia Desk",
+    "country": "USA",
+    "platform": "news",
+    "published_at": "2026-11-06T08:55:00+08:00",
+    "title": "Beijing deploys large coast guard cutters in disputed waters",
+    "excerpt": "The report cites satellite imagery and describes an increased coast guard presence, framing it as coercive gray-zone activity.",
+    "url": "https://example.org/lanhai/post-003",
+    "tone": -0.55,
+    "narrative_ids": [
+      "NAR-01",
+      "NAR-06"
+    ],
+    "feature_ids": [
+      "F-XIANBIN"
+    ],
+    "vessel_ids": [
+      "V-CCG-01"
+    ],
+    "synthetic": true,
+    "reliability": 0.62,
+    "language": "en",
+    "reach": 4800
+  },
+  {
+    "id": "POST-004",
+    "source_id": "S-GDELT",
+    "outlet": "Demo Legal Review",
+    "country": "GBR",
+    "platform": "analysis",
+    "published_at": "2026-11-06T07:40:00+08:00",
+    "title": "What the 2016 arbitration means for maritime enforcement",
+    "excerpt": "A legal commentary argues that the award clarifies entitlements around low-tide features and should guide enforcement. It acknowledges China rejects the award.",
+    "url": "https://example.org/lanhai/post-004",
+    "tone": -0.18,
+    "narrative_ids": [
+      "NAR-03"
+    ],
+    "feature_ids": [],
+    "vessel_ids": [],
+    "synthetic": true,
+    "reliability": 0.62,
+    "language": "en",
+    "reach": 4800
+  },
+  {
+    "id": "POST-005",
+    "source_id": "S-GDELT",
+    "outlet": "Demo Shipping Journal",
+    "country": "SGP",
+    "platform": "news",
+    "published_at": "2026-11-06T06:50:00+08:00",
+    "title": "South China Sea shipping lanes remain open despite patrols",
+    "excerpt": "Commercial traffic data shows no sustained disruption to major routes, though insurers are monitoring risk near several reefs.",
+    "url": "https://example.org/lanhai/post-005",
+    "tone": 0.14,
+    "narrative_ids": [
+      "NAR-04"
+    ],
+    "feature_ids": [
+      "F-ZHONGSHA"
+    ],
+    "vessel_ids": [
+      "V-USN-01"
+    ],
+    "synthetic": true,
+    "reliability": 0.62,
+    "language": "en",
+    "reach": 4800
+  },
+  {
+    "id": "POST-006",
+    "source_id": "S-GDELT",
+    "outlet": "Demo Fishery Watch",
+    "country": "IDN",
+    "platform": "news",
+    "published_at": "2026-11-06T05:30:00+08:00",
+    "title": "IUU fishing pressure rises in southern waters",
+    "excerpt": "Regional fisheries monitors report increased foreign fishing activity near the Natuna and Luconia areas, with calls for joint patrols.",
+    "url": "https://example.org/lanhai/post-006",
+    "tone": -0.38,
+    "narrative_ids": [
+      "NAR-05"
+    ],
+    "feature_ids": [
+      "F-ZENGMI",
+      "F-NANKANG"
+    ],
+    "vessel_ids": [
+      "V-FV-01"
+    ],
+    "synthetic": true,
+    "reliability": 0.62,
+    "language": "en",
+    "reach": 4800
+  },
+  {
+    "id": "POST-007",
+    "source_id": "S-OSINT",
+    "outlet": "Demo Social Monitor",
+    "country": "VNM",
+    "platform": "social",
+    "published_at": "2026-11-06T08:05:00+08:00",
+    "title": "Fishing boats escorted near oil block",
+    "excerpt": "Posts by local fishermen describe coast guard escorts near an oil exploration block. Locations are approximated and cannot be independently verified.",
+    "url": "https://example.org/lanhai/post-007",
+    "tone": -0.22,
+    "narrative_ids": [
+      "NAR-08"
+    ],
+    "feature_ids": [
+      "F-WANAN"
+    ],
+    "vessel_ids": [
+      "V-VCG-02"
+    ],
+    "synthetic": true,
+    "reliability": 0.45,
+    "language": "en",
+    "reach": 1200
+  },
+  {
+    "id": "POST-008",
+    "source_id": "S-GDELT",
+    "outlet": "Demo Security Review",
+    "country": "AUS",
+    "platform": "analysis",
+    "published_at": "2026-11-06T04:20:00+08:00",
+    "title": "Militarization concerns grow after new runway imagery",
+    "excerpt": "An analysis of commercial satellite imagery says new infrastructure could support military aircraft, while noting the facilities may also serve civilian purposes.",
+    "url": "https://example.org/lanhai/post-008",
+    "tone": -0.52,
+    "narrative_ids": [
+      "NAR-06"
+    ],
+    "feature_ids": [
+      "F-YONGSHU",
+      "F-ZHUBI"
+    ],
+    "vessel_ids": [],
+    "synthetic": true,
+    "reliability": 0.62,
+    "language": "en",
+    "reach": 4800
+  },
+  {
+    "id": "POST-009",
+    "source_id": "S-GDELT",
+    "outlet": "Demo ASEAN Brief",
+    "country": "IDN",
+    "platform": "news",
+    "published_at": "2026-11-06T03:45:00+08:00",
+    "title": "COC talks resume amid renewed incidents",
+    "excerpt": "Diplomats say negotiations on a code of conduct are continuing, with crisis communication and fishing management among the priorities.",
+    "url": "https://example.org/lanhai/post-009",
+    "tone": 0.2,
+    "narrative_ids": [
+      "NAR-09"
+    ],
+    "feature_ids": [],
+    "vessel_ids": [],
+    "synthetic": true,
+    "reliability": 0.62,
+    "language": "en",
+    "reach": 4800
+  },
+  {
+    "id": "POST-010",
+    "source_id": "S-OSINT",
+    "outlet": "Demo Social Monitor",
+    "country": "PHL",
+    "platform": "social",
+    "published_at": "2026-11-06T09:35:00+08:00",
+    "title": "Calls for international observer mission",
+    "excerpt": "Civil society groups urge an independent observer mission to verify reports of dangerous maneuvers and environmental damage.",
+    "url": "https://example.org/lanhai/post-010",
+    "tone": 0.05,
+    "narrative_ids": [
+      "NAR-02",
+      "NAR-03"
+    ],
+    "feature_ids": [
+      "F-XIANBIN"
+    ],
+    "vessel_ids": [],
+    "synthetic": true,
+    "reliability": 0.45,
+    "language": "en",
+    "reach": 1200
+  },
+  {
+    "id": "POST-011",
+    "source_id": "S-GDELT",
+    "outlet": "Demo Regional Desk",
+    "country": "MYS",
+    "platform": "news",
+    "published_at": "2026-11-06T02:55:00+08:00",
+    "title": "Malaysian patrols monitor drilling support convoy",
+    "excerpt": "Malaysian maritime authorities say routine patrols are monitoring a platform support convoy in the southern South China Sea.",
+    "url": "https://example.org/lanhai/post-011",
+    "tone": 0.08,
+    "narrative_ids": [
+      "NAR-05"
+    ],
+    "feature_ids": [
+      "F-NANHAI"
+    ],
+    "vessel_ids": [
+      "V-MMEA-01"
+    ],
+    "synthetic": true,
+    "reliability": 0.62,
+    "language": "en",
+    "reach": 4800
+  },
+  {
+    "id": "POST-012",
+    "source_id": "S-GDELT",
+    "outlet": "Demo Human Rights Wire",
+    "country": "PHL",
+    "platform": "news",
+    "published_at": "2026-11-06T09:50:00+08:00",
+    "title": "Concern grows for crew of grounded vessel",
+    "excerpt": "Advocacy groups call for guaranteed food, water and medical access for personnel on a grounded transport ship.",
+    "url": "https://example.org/lanhai/post-012",
+    "tone": 0.18,
+    "narrative_ids": [
+      "NAR-07"
+    ],
+    "feature_ids": [
+      "F-RENAI"
+    ],
+    "vessel_ids": [],
+    "synthetic": true,
+    "reliability": 0.62,
+    "language": "en",
+    "reach": 4800
+  },
+  {
+    "id": "POST-013",
+    "source_id": "S-OSINT",
+    "outlet": "Demo Social Monitor",
+    "country": "CHN",
+    "platform": "social",
+    "published_at": "2026-11-06T07:15:00+08:00",
+    "title": "Fishermen describe dangerous encounters with foreign patrols",
+    "excerpt": "Posts shared by fishing communities describe aggressive close passes and call for stronger protection. Individual claims have not been verified.",
+    "url": "https://example.org/lanhai/post-013",
+    "tone": -0.42,
+    "narrative_ids": [
+      "NAR-08",
+      "NAR-02"
+    ],
+    "feature_ids": [
+      "F-HUANGYAN"
+    ],
+    "vessel_ids": [
+      "V-FV-03"
+    ],
+    "synthetic": true,
+    "reliability": 0.45,
+    "language": "en",
+    "reach": 1200
+  },
+  {
+    "id": "POST-014",
+    "source_id": "S-GDELT",
+    "outlet": "Demo Energy Monitor",
+    "country": "SGP",
+    "platform": "analysis",
+    "published_at": "2026-11-06T01:30:00+08:00",
+    "title": "Seismic survey raises tensions near Reed Bank",
+    "excerpt": "Energy analysts say a survey vessel is operating in a contested area, raising questions about permitting and environmental review.",
+    "url": "https://example.org/lanhai/post-014",
+    "tone": -0.24,
+    "narrative_ids": [
+      "NAR-05",
+      "NAR-03"
+    ],
+    "feature_ids": [
+      "F-LILE"
+    ],
+    "vessel_ids": [
+      "V-RV-01"
+    ],
+    "synthetic": true,
+    "reliability": 0.62,
+    "language": "en",
+    "reach": 4800
+  },
+  {
+    "id": "POST-015",
+    "source_id": "S-OSINT",
+    "outlet": "Demo Social Monitor",
+    "country": "USA",
+    "platform": "social",
+    "published_at": "2026-11-06T10:05:00+08:00",
+    "title": "Destroyer transit challenged by coast guard radio",
+    "excerpt": "Accounts describe radio challenges during a warship transit. AIS data shows the vessel remained outside the 12-nautical-mile ring of the nearest feature.",
+    "url": "https://example.org/lanhai/post-015",
+    "tone": -0.12,
+    "narrative_ids": [
+      "NAR-04"
+    ],
+    "feature_ids": [
+      "F-ZHONGSHA"
+    ],
+    "vessel_ids": [
+      "V-USN-01"
+    ],
+    "synthetic": true,
+    "reliability": 0.45,
+    "language": "en",
+    "reach": 1200
+  },
+  {
+    "id": "POST-016",
+    "source_id": "S-GDELT",
+    "outlet": "Demo Environmental Wire",
+    "country": "PHL",
+    "platform": "news",
+    "published_at": "2026-11-06T00:45:00+08:00",
+    "title": "Coral damage reported after reef incident",
+    "excerpt": "Marine scientists report possible coral damage near a reef. The cause has not been independently established.",
+    "url": "https://example.org/lanhai/post-016",
+    "tone": -0.35,
+    "narrative_ids": [
+      "NAR-05"
+    ],
+    "feature_ids": [
+      "F-TIEXIAN"
+    ],
+    "vessel_ids": [],
+    "synthetic": true,
+    "reliability": 0.62,
+    "language": "en",
+    "reach": 4800
+  }
+]

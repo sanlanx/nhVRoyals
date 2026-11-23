@@ -1,0 +1,278 @@
+[
+  {
+    "id": "INC-001",
+    "title": "仁爱礁邻近海域补给编队活动",
+    "feature_id": "F-RENAI",
+    "started_at": "2026-11-06T08:40:00+08:00",
+    "status": "active",
+    "severity_hint": "high",
+    "summary": "菲律宾海警巡逻舰伴随渔船向仁爱礁坐滩舰方向接近，AIS信号间歇中断，航速与航向指向潟湖口。",
+    "vessel_ids": [
+      "V-PCG-01",
+      "V-FV-02",
+      "V-CCG-01"
+    ],
+    "primary_vessel_id": "V-PCG-01",
+    "behaviors": [
+      "resupply_grounded",
+      "formation",
+      "ais_intermittent",
+      "close_approach"
+    ],
+    "evidence_count": 8,
+    "source_ids": [
+      "S-DEMO",
+      "S-AIS",
+      "S-GDELT"
+    ],
+    "synthetic": true,
+    "sensitivity": "高"
+  },
+  {
+    "id": "INC-002",
+    "title": "黄岩岛潟湖口渔船群聚集",
+    "feature_id": "F-HUANGYAN",
+    "started_at": "2026-11-06T06:15:00+08:00",
+    "status": "active",
+    "severity_hint": "medium",
+    "summary": "约12艘渔船在黄岩岛潟湖口外侧聚集，部分关闭AIS，伴随一艘外方执法船远距离监视。",
+    "vessel_ids": [
+      "V-FV-03",
+      "V-CCG-03",
+      "V-PN-01"
+    ],
+    "primary_vessel_id": "V-FV-03",
+    "behaviors": [
+      "fishing_cluster",
+      "ais_intermittent",
+      "formation"
+    ],
+    "evidence_count": 6,
+    "source_ids": [
+      "S-DEMO",
+      "S-AIS"
+    ],
+    "synthetic": true,
+    "sensitivity": "高"
+  },
+  {
+    "id": "INC-003",
+    "title": "仙宾礁锚泊滞留与接近",
+    "feature_id": "F-XIANBIN",
+    "started_at": "2026-11-06T09:20:00+08:00",
+    "status": "active",
+    "severity_hint": "high",
+    "summary": "菲律宾海警船在仙宾礁潟湖口外侧低速锚泊，另一不明目标关闭AIS向礁盘接近。",
+    "vessel_ids": [
+      "V-PCG-02",
+      "V-CCG-02",
+      "V-UNK-01"
+    ],
+    "primary_vessel_id": "V-UNK-01",
+    "behaviors": [
+      "anchoring_in_reef",
+      "ais_dark",
+      "close_approach",
+      "unknown_identity"
+    ],
+    "evidence_count": 7,
+    "source_ids": [
+      "S-DEMO",
+      "S-AIS",
+      "S-OSINT"
+    ],
+    "synthetic": true,
+    "sensitivity": "高"
+  },
+  {
+    "id": "INC-004",
+    "title": "铁线礁登礁活动查证",
+    "feature_id": "F-TIEXIAN",
+    "started_at": "2026-11-06T07:55:00+08:00",
+    "status": "active",
+    "severity_hint": "high",
+    "summary": "外方人员乘小艇登上铁线礁沙洲并开展采样，附近有海警船与渔船协同，现场视频已出现在社交平台。",
+    "vessel_ids": [
+      "V-CCG-04",
+      "V-PCG-03"
+    ],
+    "primary_vessel_id": "V-PCG-03",
+    "behaviors": [
+      "landing_on_feature",
+      "media_presence",
+      "close_approach"
+    ],
+    "evidence_count": 9,
+    "source_ids": [
+      "S-DEMO",
+      "S-OSINT",
+      "S-GDELT"
+    ],
+    "synthetic": true,
+    "sensitivity": "极高"
+  },
+  {
+    "id": "INC-005",
+    "title": "万安滩油气勘探船作业",
+    "feature_id": "F-WANAN",
+    "started_at": "2026-11-06T05:30:00+08:00",
+    "status": "monitoring",
+    "severity_hint": "medium",
+    "summary": "外方调查船在万安滩邻近区块拖曳地震电缆作业，未发布航行警告；越南海警船在附近护航。",
+    "vessel_ids": [
+      "V-RV-02",
+      "V-VCG-02",
+      "V-CCG-05",
+      "V-FV-01"
+    ],
+    "primary_vessel_id": "V-RV-02",
+    "behaviors": [
+      "unauthorized_survey",
+      "no_notice",
+      "escort"
+    ],
+    "evidence_count": 5,
+    "source_ids": [
+      "S-DEMO",
+      "S-AIS",
+      "S-GDELT"
+    ],
+    "synthetic": true,
+    "sensitivity": "高"
+  },
+  {
+    "id": "INC-006",
+    "title": "礼乐滩地震勘探作业",
+    "feature_id": "F-LILE",
+    "started_at": "2026-11-06T04:10:00+08:00",
+    "status": "monitoring",
+    "severity_hint": "medium",
+    "summary": "调查船在礼乐滩以南实施地震勘探，航速低于5节，拖曳设备导致转向受限，附近商船流量较大。",
+    "vessel_ids": [
+      "V-RV-01",
+      "V-PN-02",
+      "V-CCG-01"
+    ],
+    "primary_vessel_id": "V-RV-01",
+    "behaviors": [
+      "unauthorized_survey",
+      "low_speed_towing",
+      "traffic_conflict"
+    ],
+    "evidence_count": 4,
+    "source_ids": [
+      "S-DEMO",
+      "S-AIS"
+    ],
+    "synthetic": true,
+    "sensitivity": "中"
+  },
+  {
+    "id": "INC-007",
+    "title": "曾母暗沙方向渔船队活动",
+    "feature_id": "F-ZENGMI",
+    "started_at": "2026-11-06T03:20:00+08:00",
+    "status": "active",
+    "severity_hint": "medium",
+    "summary": "多艘外方渔船在曾母暗沙以北作业，部分关闭AIS，最近距离马来西亚钻井平台约18海里。",
+    "vessel_ids": [
+      "V-CCG-07",
+      "V-FV-04",
+      "V-MMEA-01"
+    ],
+    "primary_vessel_id": "V-FV-04",
+    "behaviors": [
+      "fishing_cluster",
+      "ais_intermittent",
+      "platform_proximity"
+    ],
+    "evidence_count": 4,
+    "source_ids": [
+      "S-DEMO",
+      "S-AIS"
+    ],
+    "synthetic": true,
+    "sensitivity": "中"
+  },
+  {
+    "id": "INC-008",
+    "title": "外军驱逐舰中沙以东通过",
+    "feature_id": "F-ZHONGSHA",
+    "started_at": "2026-11-06T10:05:00+08:00",
+    "status": "monitoring",
+    "severity_hint": "high",
+    "summary": "美国海军驱逐舰以18节航速在中沙大环礁以东国际航道通过，未进入岛礁12海里，伴随舰载直升机活动。",
+    "vessel_ids": [
+      "V-USN-01",
+      "V-CCG-06"
+    ],
+    "primary_vessel_id": "V-USN-01",
+    "behaviors": [
+      "warship_transit",
+      "helo_activity",
+      "freedom_of_navigation"
+    ],
+    "evidence_count": 6,
+    "source_ids": [
+      "S-DEMO",
+      "S-AIS",
+      "S-OSINT"
+    ],
+    "synthetic": true,
+    "sensitivity": "高"
+  },
+  {
+    "id": "INC-009",
+    "title": "西沙中建岛附近高速目标拦截",
+    "feature_id": "F-ZHONGJIAN",
+    "started_at": "2026-11-06T02:45:00+08:00",
+    "status": "active",
+    "severity_hint": "medium",
+    "summary": "一艘高速快艇关闭航行灯，以35节速度向中建岛方向接近，疑似走私，海况2级。",
+    "vessel_ids": [
+      "V-CCG-08",
+      "V-UNK-02"
+    ],
+    "primary_vessel_id": "V-UNK-02",
+    "behaviors": [
+      "dark_ship",
+      "high_speed",
+      "smuggling_suspected",
+      "no_lights"
+    ],
+    "evidence_count": 5,
+    "source_ids": [
+      "S-DEMO",
+      "S-AIS",
+      "S-WEATHER"
+    ],
+    "synthetic": true,
+    "sensitivity": "中"
+  },
+  {
+    "id": "INC-010",
+    "title": "南海礁钻井平台补给伴随",
+    "feature_id": "F-NANHAI",
+    "started_at": "2026-11-06T11:30:00+08:00",
+    "status": "monitoring",
+    "severity_hint": "low",
+    "summary": "马来西亚海事执法船为钻井平台补给船护航，航向稳定，未进入他方驻守岛礁12海里。",
+    "vessel_ids": [
+      "V-MMEA-01",
+      "V-RMN-01"
+    ],
+    "primary_vessel_id": "V-MMEA-01",
+    "behaviors": [
+      "platform_support",
+      "escort",
+      "routine_transit"
+    ],
+    "evidence_count": 3,
+    "source_ids": [
+      "S-DEMO",
+      "S-AIS"
+    ],
+    "synthetic": true,
+    "sensitivity": "低"
+  }
+]

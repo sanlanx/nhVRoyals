@@ -1,0 +1,2 @@
+# LANHAI v2.0.0 intentionally uses only the Python standard library.
+# No third-party runtime packages are required.

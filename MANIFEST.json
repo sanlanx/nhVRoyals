@@ -1,0 +1,582 @@
+{
+  "product": "澜海 LANHAI",
+  "version": "2.0.0",
+  "build_time": "2026-11-09T14:43:59+08:00",
+  "python_min": "3.11",
+  "entrypoints": {
+    "direct": "python -m lanhai.server --port 8776",
+    "windows": "lanhai/deploy/start.ps1",
+    "docker": "lanhai/Dockerfile",
+    "health": "/api/health"
+  },
+  "counts": {
+    "features": 137,
+    "features_curated": 57,
+    "features_osm": 80,
+    "vessels": 37,
+    "reference_vessels": 15,
+    "tracks": 37,
+    "incidents": 10,
+    "legal_rules": 27,
+    "legal_documents": 2,
+    "sources": 18,
+    "posts": 16,
+    "live_posts": 0,
+    "synthetic_posts": 16
+  },
+  "boundaries": [
+    "demo vessel tracks are synthetic",
+    "public reference hulls have no tracks or deployment data",
+    "OSM records are geographic names only; no sovereignty inference",
+    "no real AIS is bundled",
+    "no API keys are bundled",
+    "LLM agents fall back to deterministic rules when unavailable"
+  ],
+  "files": [
+    {
+      "path": "DEPLOY.md",
+      "bytes": 5646,
+      "sha256": "a533611a4b265165bee7b21b16e1e51214e8fcdce520f4fec2fc22c90ddb7c76"
+    },
+    {
+      "path": "lanhai/.dockerignore",
+      "bytes": 37,
+      "sha256": "bdd8a4c80a1fb285c0177b99322207101e52f5b83b8822fe3a226b5335aad73d"
+    },
+    {
+      "path": "lanhai/.gitignore",
+      "bytes": 30,
+      "sha256": "8b1a189b8c861258a1ff5c60f9570854bc2fda3578d81efb9b68ca7ec6835894"
+    },
+    {
+      "path": "lanhai/__init__.py",
+      "bytes": 243,
+      "sha256": "2af8f3456e29904db2e24d99e1604e0d21c354d3a2203649cb202a17f4130192"
+    },
+    {
+      "path": "lanhai/__main__.py",
+      "bytes": 64,
+      "sha256": "f62b759b2fe633bc41a4387bf504a2ec502f643dd5922dc64053c9203670ff3b"
+    },
+    {
+      "path": "lanhai/agents.py",
+      "bytes": 29148,
+      "sha256": "accfe7a9bf168046182835e90531feaee81a6de1ece27748e5c793fde52ba818"
+    },
+    {
+      "path": "lanhai/config/agents.json",
+      "bytes": 3409,
+      "sha256": "20b3a2f9de7b8e7f8f1083173623d99292109652b02ebe8a03c472e8ccb0d3ab"
+    },
+    {
+      "path": "lanhai/config/orchestrations.json",
+      "bytes": 2902,
+      "sha256": "7270ccf01e0c6ebc51f814a7dabc4bc7b04db07f14c35547f6bbeeb97dab490a"
+    },
+    {
+      "path": "lanhai/config/skills.json",
+      "bytes": 5124,
+      "sha256": "85b6268d085a61e9ed8c35a65a8e04c3d437acacf745788654e1928e75316002"
+    },
+    {
+      "path": "lanhai/config.py",
+      "bytes": 1754,
+      "sha256": "26f905c474f8ec69b9e961c83a92a46e7d3ba8fec5702560b192ec6873ded6b9"
+    },
+    {
+      "path": "lanhai/core.py",
+      "bytes": 22447,
+      "sha256": "d9b1d3d0c9104f659ea6d382bb102182c9fd1ed3dd0b4e529ab9d89501522475"
+    },
+    {
+      "path": "lanhai/data/countries.json",
+      "bytes": 8865,
+      "sha256": "d9910aab3bdacbf63afe980afdcea5143d0675acc98bc5805425375e1615ee7c"
+    },
+    {
+      "path": "lanhai/data/features.json",
+      "bytes": 47761,
+      "sha256": "a006af83670e62e43333d646beaf79889c9965d879c01ffef860f05bbf353fb5"
+    },
+    {
+      "path": "lanhai/data/features_osm.json",
+      "bytes": 79684,
+      "sha256": "8bd38bf90f558523270f8f1b61b82b9f7f1d0ccd1f39bd62aac14698da25de9a"
+    },
+    {
+      "path": "lanhai/data/incidents.json",
+      "bytes": 7355,
+      "sha256": "288b6fbed8c5a5b28f5376c28997016e12a8bd79574f8625f1bb0e1680f85900"
+    },
+    {
+      "path": "lanhai/data/legal_documents.json",
+      "bytes": 1017,
+      "sha256": "22a5fdebcff9275a97596502b555cd120a710dfb458059733671ac965128397e"
+    },
+    {
+      "path": "lanhai/data/legal_instruments.json",
+      "bytes": 16520,
+      "sha256": "980efc4f053de410778a0f494711600d9a2d11279697ba469c2f868945381353"
+    },
+    {
+      "path": "lanhai/data/legal_rules.json",
+      "bytes": 24832,
+      "sha256": "48beb1cf3ba0bfad2b31f3ee849410a8c9a5b59c05f2e86b8c73cd662d42dc9c"
+    },
+    {
+      "path": "lanhai/data/narratives.json",
+      "bytes": 7364,
+      "sha256": "e3591399e18740c31dafda81cf9ab22a5c36cb8cb59d2dc54bdaf38648667655"
+    },
+    {
+      "path": "lanhai/data/osm_raw.json",
+      "bytes": 526478,
+      "sha256": "57360d144d7f7945f078b90c58d2b99b4b6b47f46ba287ac85a859910e4e8e03"
+    },
+    {
+      "path": "lanhai/data/posts.json",
+      "bytes": 11678,
+      "sha256": "5fea43b1fa46daf078b7e2d4a350689735d152829809222722482455c6e08ece"
+    },
+    {
+      "path": "lanhai/data/prohibited.json",
+      "bytes": 1371,
+      "sha256": "c1694241e02746a5cf23e475da556a3557d1ec82f52f5a4591bf2f5e12f03f7f"
+    },
+    {
+      "path": "lanhai/data/reference_vessels.json",
+      "bytes": 10516,
+      "sha256": "ff0a8a4aba4f1750529dea358be13d96a48d2b008076ab7c0b93d599e8332edf"
+    },
+    {
+      "path": "lanhai/data/sea_areas.json",
+      "bytes": 6978,
+      "sha256": "245a00e1967536db6709a9539e6ad27bcabbc5a5db27462d8ddfb314e04b88b4"
+    },
+    {
+      "path": "lanhai/data/sources.json",
+      "bytes": 8127,
+      "sha256": "526a944c13402ce02b56f71259f435bda2e45ae44c4896de59b4c6a75a01984f"
+    },
+    {
+      "path": "lanhai/data/vessel_classes.json",
+      "bytes": 22370,
+      "sha256": "e4a222563f98d61e30a31d963642a6319c9fab6d5da68ae028fcad4a770be704"
+    },
+    {
+      "path": "lanhai/data/vessels.json",
+      "bytes": 32344,
+      "sha256": "22e5226f5a34a5df4f10f4820d59989c65b3f0daf1f2943c9d4cba09ddd8c51a"
+    },
+    {
+      "path": "lanhai/data/weather.json",
+      "bytes": 33603,
+      "sha256": "0e7f33bc904120a14d6c579075e3c088691fadbeb891a345afcf11a7031ff8fc"
+    },
+    {
+      "path": "lanhai/deploy/docker-compose.yml",
+      "bytes": 524,
+      "sha256": "b716fc9785116524c9ccfc5d1e7d0a081966ae634d215d4fc0b9c37f59c26a80"
+    },
+    {
+      "path": "lanhai/deploy/install-autostart.ps1",
+      "bytes": 638,
+      "sha256": "5a5301c83dafd9b48a28c3be0446ad2d9957538d9a36836b10b74bf219f7e914"
+    },
+    {
+      "path": "lanhai/deploy/start.ps1",
+      "bytes": 2579,
+      "sha256": "7568be13eed9d52755d3b68c75236f7f3686dac6eceda70c36a2d30209591e22"
+    },
+    {
+      "path": "lanhai/deploy/status.ps1",
+      "bytes": 689,
+      "sha256": "199b39f1eeb8f3431810c868cb2e30a65c3593b4ce36cd55864a2ab65d8735d8"
+    },
+    {
+      "path": "lanhai/deploy/stop.ps1",
+      "bytes": 663,
+      "sha256": "151f7e4392ab8a7fe3cab366d3f7b0dd39f6e811d1fea60bd3953aa52540d75d"
+    },
+    {
+      "path": "lanhai/deploy/uninstall-autostart.ps1",
+      "bytes": 198,
+      "sha256": "6c36f457e1d77f7b22003e7aed8afdee977b181046f6efcaf739b29726b92289"
+    },
+    {
+      "path": "lanhai/Dockerfile",
+      "bytes": 522,
+      "sha256": "3ccef47b56165d88660229878a5f00d5f35789da4056bcbd71ff99509529d25f"
+    },
+    {
+      "path": "lanhai/docs/AGENTS.md",
+      "bytes": 5096,
+      "sha256": "c5f4f4cfe69de65c16281af029d9026fdcc13ffaa8b9840db2c91354ac724e33"
+    },
+    {
+      "path": "lanhai/docs/ARCHITECTURE.md",
+      "bytes": 13710,
+      "sha256": "6cf7cc129f6632afb5c9a093b26233baf8f2c4c47195462143fd14a440587be5"
+    },
+    {
+      "path": "lanhai/docs/assets/architecture.png",
+      "bytes": 513266,
+      "sha256": "f2ab9e72a64a42ee2d28f79b47deef466ea9a62b173e5dfd89009793d9157c21"
+    },
+    {
+      "path": "lanhai/docs/assets/chart2d.png",
+      "bytes": 394866,
+      "sha256": "9632981346c50e86bc34796f0dec89fb0f3a028b3f33b209ccd4680c6ca4b623"
+    },
+    {
+      "path": "lanhai/docs/assets/cognitive.png",
+      "bytes": 523412,
+      "sha256": "147bfe5c6f6440cf438bd4350cbb46ec0ceb15d7c43e5297d7c4cdddba8c3278"
+    },
+    {
+      "path": "lanhai/docs/assets/data.png",
+      "bytes": 456481,
+      "sha256": "5bd506fc12246c58a4644adf778b7fd6366ca0a10d640ca8963cd2971168bb02"
+    },
+    {
+      "path": "lanhai/docs/assets/feature-drawer.png",
+      "bytes": 451215,
+      "sha256": "6cb39b7e726eb650412db79ae60bc4a11e7df165dd1cf44b703b8709f057f8a3"
+    },
+    {
+      "path": "lanhai/docs/assets/feature-library.png",
+      "bytes": 475968,
+      "sha256": "0df162a0f5343c6be2ddcd707ded606b1e18f3cfd8f23667cb434bd0611ece85"
+    },
+    {
+      "path": "lanhai/docs/assets/incidents.png",
+      "bytes": 520837,
+      "sha256": "4deb7b0fec1cac3a09f8153645f0376cc1cc9928cb1a1e2f6972ca08c5015cb5"
+    },
+    {
+      "path": "lanhai/docs/assets/layout-three-column.png",
+      "bytes": 513266,
+      "sha256": "f2ab9e72a64a42ee2d28f79b47deef466ea9a62b173e5dfd89009793d9157c21"
+    },
+    {
+      "path": "lanhai/docs/assets/legal.png",
+      "bytes": 488984,
+      "sha256": "bec2e1587a82adc551eb0c804e87c7ed1628e5c069beba877128fdd221e14600"
+    },
+    {
+      "path": "lanhai/docs/assets/overview.png",
+      "bytes": 686372,
+      "sha256": "8a6597e481cd08bcbca59536e7c4e631ee3b91a7e96811146b20f167479eeb4b"
+    },
+    {
+      "path": "lanhai/docs/assets/plans.png",
+      "bytes": 479160,
+      "sha256": "bf5a3be24da2de44c8c094ca69c7e3c3b48cce02a1631ede16992ef32f2732ae"
+    },
+    {
+      "path": "lanhai/docs/assets/reference-vessels.png",
+      "bytes": 504060,
+      "sha256": "f62f8dc0a8206046a3c519064d7b582c5ab39dfb5d92edb73c38f27d272987b6"
+    },
+    {
+      "path": "lanhai/docs/assets/task-workbench.png",
+      "bytes": 538486,
+      "sha256": "4a54ace512b65b367bfeac10413f256a5816a79342ce8db9510572adb3f35827"
+    },
+    {
+      "path": "lanhai/docs/assets/vessels.png",
+      "bytes": 507636,
+      "sha256": "eac3fb36d991aef66653ed418448ac65c8801d89d2735bf9730574bd0469729f"
+    },
+    {
+      "path": "lanhai/docs/assets/warnings.png",
+      "bytes": 543520,
+      "sha256": "34c2c263bab2fbc645e95a9cd806d242c15483d1b7d1aa44ae395bc154c36599"
+    },
+    {
+      "path": "lanhai/docs/DATA-AND-LIMITS.md",
+      "bytes": 6573,
+      "sha256": "6e5fd8d855dca127cf605ae1b32463788e38332f676b626b795dc4c950b2686d"
+    },
+    {
+      "path": "lanhai/docs/DEPLOY.md",
+      "bytes": 5646,
+      "sha256": "a533611a4b265165bee7b21b16e1e51214e8fcdce520f4fec2fc22c90ddb7c76"
+    },
+    {
+      "path": "lanhai/docs/DESIGN.md",
+      "bytes": 17715,
+      "sha256": "4c7ac12930a8f160ac5b6243957734bced9f77e313a4cfe609021b1e18f2ee7b"
+    },
+    {
+      "path": "lanhai/geo.py",
+      "bytes": 9479,
+      "sha256": "aa5f6e61522decf3162c29be77a23c4a3c2ce9d02232a76ea4eeae6cb8361915"
+    },
+    {
+      "path": "lanhai/ingest.py",
+      "bytes": 13400,
+      "sha256": "c5d093e1f26f4a49df7bdde7e87ae0dcdc64878bc93a1a3e8bf0e4b19baca7d0"
+    },
+    {
+      "path": "lanhai/layers/__init__.py",
+      "bytes": 196,
+      "sha256": "a19b395a710fca55f0379b952b56350e0e704d735d90e32695e4e243c47388d5"
+    },
+    {
+      "path": "lanhai/layers/agent.py",
+      "bytes": 17838,
+      "sha256": "7b056b5e3b959429089dc87549f769ad046b3bb7c73b97f1f6e5f777939570f6"
+    },
+    {
+      "path": "lanhai/layers/business.py",
+      "bytes": 9405,
+      "sha256": "36d98734733a8241067322b248287557dc6f15a123eb1fd0bc366c10fb4441c9"
+    },
+    {
+      "path": "lanhai/layers/container.py",
+      "bytes": 3333,
+      "sha256": "f5f671832d4d9437ba921d356283760f680d1bdb791c9257f7d57bb977625470"
+    },
+    {
+      "path": "lanhai/layers/contracts.py",
+      "bytes": 1993,
+      "sha256": "49be7bac45c9742bc5d7663068043d15e9e9f6e836a086d6074feb61d2f09273"
+    },
+    {
+      "path": "lanhai/layers/data.py",
+      "bytes": 15884,
+      "sha256": "6745f7fc09ef33fd7babc89648808f9ea420750e80404383758b143fcb019fd7"
+    },
+    {
+      "path": "lanhai/layers/ontology.py",
+      "bytes": 26599,
+      "sha256": "d532186534845fcad2c7115b0f201d7dc511325db900bf8d7b3334429c1709db"
+    },
+    {
+      "path": "lanhai/legal.py",
+      "bytes": 9359,
+      "sha256": "eb9d0c54b1a679b58e2a5b9d8af42903e85a802b64b2b7fd09eed6efa76707fa"
+    },
+    {
+      "path": "lanhai/plan.py",
+      "bytes": 27458,
+      "sha256": "6c361e84f8b93a3e0605474bfcdf690446d3986fcc887c58f4bdc89ed78b8cd9"
+    },
+    {
+      "path": "lanhai/README.md",
+      "bytes": 24918,
+      "sha256": "c87bc8675e222f47373deb9c50e242f930233a7fbad46854b0e05181a007d0f9"
+    },
+    {
+      "path": "lanhai/refresh.py",
+      "bytes": 2921,
+      "sha256": "ed12259628b25aa69b98c2b0025f2b3f87f230edd3095de172299d28c705fd5c"
+    },
+    {
+      "path": "lanhai/requirements.txt",
+      "bytes": 120,
+      "sha256": "a4fa34e03f9e1ba7bd3f5fa38f863663c0a8438cb687c114c7b871fdf36c5b77"
+    },
+    {
+      "path": "lanhai/risk.py",
+      "bytes": 10415,
+      "sha256": "24107e6b05fc910afb1951cf6fb4ed894ab63e258208819cd12852a4facbb9aa"
+    },
+    {
+      "path": "lanhai/run.bat",
+      "bytes": 173,
+      "sha256": "e71b6df81fdfa09f21bce9e4f9d1b001709c842155e55ce1ee4a9f6956af34e8"
+    },
+    {
+      "path": "lanhai/server.py",
+      "bytes": 31846,
+      "sha256": "9fb5d3b8d0864c7f1d2d74aa6f247d4d007ce46dc5fe8123a6d5c5ef740d4169"
+    },
+    {
+      "path": "lanhai/static/app.js",
+      "bytes": 137957,
+      "sha256": "dab4b6aa3b50c945df35498a72bc7440a6275e53946b47c4c9b101cb5d26cc72"
+    },
+    {
+      "path": "lanhai/static/app.min.js",
+      "bytes": 123371,
+      "sha256": "b2790d508b2f663aaedae83816efa1e1ee0ae0faae90cc056595c3f573104aba"
+    },
+    {
+      "path": "lanhai/static/chart2d.js",
+      "bytes": 14903,
+      "sha256": "e660fceca97988038868f9faa6ec0eb157c5fba95139df9a36e5257dff62e98e"
+    },
+    {
+      "path": "lanhai/static/chart2d.min.js",
+      "bytes": 11512,
+      "sha256": "126da8e99a2cecca63bddced73a3017e8fa669b533b98d0c65184c69c4f20c79"
+    },
+    {
+      "path": "lanhai/static/docs/unclos_c.pdf",
+      "bytes": 937462,
+      "sha256": "e5ae81ce983725b7766f3ee0ece6f7dabda3675b5f141ed067b03215e7e0754d"
+    },
+    {
+      "path": "lanhai/static/docs/unclos_e.pdf",
+      "bytes": 980298,
+      "sha256": "b7e16c2d2140cca5f391b108d652690b1ff4d00b5f959effc060f8b15ffaf336"
+    },
+    {
+      "path": "lanhai/static/favicon.svg",
+      "bytes": 533,
+      "sha256": "0b8a1dd00e6e862a55c13af39bd7ea3b20472beda3fccf3077a2b2460c8c2dfe"
+    },
+    {
+      "path": "lanhai/static/geo/ne_10m_land.geojson",
+      "bytes": 10157965,
+      "sha256": "1ac90796408bc6ad6911d69448485d3c4dbf2190370080368a09976e1c9f7416"
+    },
+    {
+      "path": "lanhai/static/geo/ne_10m_reefs.geojson",
+      "bytes": 460003,
+      "sha256": "4dcfb7cb57e7c04108df66ca0ac1bb4125b2b40b6bb45d7d2aa589bd4e46dc57"
+    },
+    {
+      "path": "lanhai/static/geo/ne_50m_admin_0_countries.geojson",
+      "bytes": 3083490,
+      "sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb"
+    },
+    {
+      "path": "lanhai/static/geo/ne_50m_land.geojson",
+      "bytes": 1636166,
+      "sha256": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b"
+    },
+    {
+      "path": "lanhai/static/geo/region.json",
+      "bytes": 303662,
+      "sha256": "db4d7a7675bb94c82ae14327555e8c1e1bd13dbeae2d23ec0f3c2b8d29836cdb"
+    },
+    {
+      "path": "lanhai/static/geo/world.json",
+      "bytes": 195869,
+      "sha256": "1dde90086b572c1e10a6a431fc413b8bc1b704e7127f1d359a8d963ead56265d"
+    },
+    {
+      "path": "lanhai/static/globe3d.js",
+      "bytes": 35860,
+      "sha256": "da2d53118391a90a79ae483495ea08cfd3e5a9dec53a1e35b6be185cb9889bc3"
+    },
+    {
+      "path": "lanhai/static/globe3d.min.js",
+      "bytes": 28409,
+      "sha256": "a8014cfafe6f3ad0e75736dfeb63ad4250655897d65d431ab9dec7cf228b720d"
+    },
+    {
+      "path": "lanhai/static/index.html",
+      "bytes": 46356,
+      "sha256": "1ab72bc572215ed6ec2c707a7a3558b1a545050ef0f1b5bfd933ea2e0cdffba2"
+    },
+    {
+      "path": "lanhai/static/index.min.html",
+      "bytes": 45331,
+      "sha256": "027add4c8e67a840a1387cb71922a8c89c685376de306b3e10c3130086facc64"
+    },
+    {
+      "path": "lanhai/static/styles.css",
+      "bytes": 81169,
+      "sha256": "89a427eb950823cf721077920c6a27e35f9a264cbbd5811762a2855fb749627a"
+    },
+    {
+      "path": "lanhai/static/styles.min.css",
+      "bytes": 78153,
+      "sha256": "896516a132feed3ecc45f80b47ec3d5376d4c415ce228de3f94c93d189b6bcf3"
+    },
+    {
+      "path": "lanhai/store.py",
+      "bytes": 14195,
+      "sha256": "ea67462ea4bd5c4f79dd5edf360dc700bc80549d550407142a9274e1f7b3036c"
+    },
+    {
+      "path": "lanhai/tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lanhai/tests/test_lanhai.py",
+      "bytes": 14837,
+      "sha256": "354607c05337131b26a2dd12fbc739121f6c6dc32945410ea7d51adee4841e2a"
+    },
+    {
+      "path": "lanhai/tracks.py",
+      "bytes": 5254,
+      "sha256": "a2185b424b21320e4f94cbd9342bec618fcec6f412a4a158ed627260ea6ad716"
+    },
+    {
+      "path": "lanhai/validation.py",
+      "bytes": 9608,
+      "sha256": "3c558f137a6c7f17f55826a5269ba800cf69e24172a071e1fd15146e8be705ce"
+    },
+    {
+      "path": "README.md",
+      "bytes": 24918,
+      "sha256": "c87bc8675e222f47373deb9c50e242f930233a7fbad46854b0e05181a007d0f9"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 119,
+      "sha256": "ef992f4bd08699e28bd45c7cbf0b6ec8af23a7198b2736e5dd6b0b6320cce905"
+    },
+    {
+      "path": "START-HERE.md",
+      "bytes": 2475,
+      "sha256": "5add94ee7bed9d38e533b06057fab6bcedd6a05d9521fbbc01379fbdbdadcd25"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 558,
+      "sha256": "39edb8b0b9f68b280c96992cb6da3ef54d357d03ed159c278e87aae4375576b3"
+    },
+    {
+      "path": "tools/enrich_osm.py",
+      "bytes": 6108,
+      "sha256": "855d70ec32b4ff9983b113e3524edc21838c700aa988894c8118cb2d50da410a"
+    },
+    {
+      "path": "tools/fetch_legal_docs.py",
+      "bytes": 2095,
+      "sha256": "ec33c0f0ba09b5b51261aa4688f3eac41e73130c5a6f319851d1da6c10999a88"
+    },
+    {
+      "path": "tools/prepare_geo.py",
+      "bytes": 7432,
+      "sha256": "46ce7d35b7ddcf5e97f19dc5a1942c66f367ac3b6a692eabc2a09558dde202a6"
+    },
+    {
+      "path": "tools/seed_fleet.py",
+      "bytes": 39129,
+      "sha256": "2d1356a8b3361ebebb4422a782b4fcb46c9a3ce937401398d68f7f5b0bf0c545"
+    },
+    {
+      "path": "tools/seed_geo.py",
+      "bytes": 28795,
+      "sha256": "5459bd317c012e1f82d47aa39507be6ce60749d6ea8fd64b949dae3e403beba8"
+    },
+    {
+      "path": "tools/seed_knowledge.py",
+      "bytes": 63296,
+      "sha256": "72caf14799a6fdcddb2da9c838e325e732737aff2090e7b621f882cc025f7897"
+    },
+    {
+      "path": "tools/seed_reference.py",
+      "bytes": 5614,
+      "sha256": "af90acd5d4345efcebf9a2b72ef8eeee0e48d92b0ef3d616f4728a4a12406fca"
+    },
+    {
+      "path": "verify_release.py",
+      "bytes": 734,
+      "sha256": "7368bd7ba9a791325c1cc674198e1fa59d1ce4888d646490f6d96a037660f8e9"
+    },
+    {
+      "path": "交付说明.md",
+      "bytes": 7073,
+      "sha256": "4ac7ac2542da28ca22117d200479e2760662936ae5341d505b2171f50a06a4fd"
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07131c">
+  <title>澜海 LANHAI · 南海海警联合执法辅助决策系统</title>
+  <meta name="description" content="公开数据驱动的南海海警联合执法与公共沟通辅助决策演示系统：3D WebGIS、舰船本体、法律规则、认知态势与双域联合方案。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true">
+    <defs>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.6 3.8 9S14.5 18.5 12 21c-2.5-2.5-3.8-5.6-3.8-9S9.5 5.5 12 3Z"/></symbol>
+      <symbol id="i-ship" viewBox="0 0 24 24"><path d="M4 17h16l-2.4 3H6.4L4 17Z"/><path d="M6 17V9l6-3 6 3v8M9 9V5h6v4M9 13h6"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.8 20h18.4L12 3Z"/><path d="M12 9v5M12 17.2v.2"/></symbol>
+      <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 6h6L7 7ZM17 7l-3 6h6l-3-6Z"/><path d="M8 21h8"/></symbol>
+      <symbol id="i-broadcast" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 16.2a6 6 0 0 0 0-8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 19.1a10 10 0 0 0 0-14.2"/></symbol>
+      <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M8 14h.1M16 14h.1M9 17h6"/><circle cx="12" cy="3" r="1.4"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3ZM19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9L19 16Z"/></symbol>
+      <symbol id="i-plan" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6V3Z"/><path d="M14 3v5h5M9 12h6M9 16h4"/></symbol>
+      <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="7" ry="2.6"/><path d="M5 5v6c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6V5M5 11v6c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6v-6"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5M3 17l9 5 9-5"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7V5Z"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></symbol>
+      <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 8c2.5 0 2.5 2 5 2s2.5-2 5-2 2.5 2 5 2 2.5-2 5-2M3 13c2.5 0 2.5 2 5 2s2.5-2 5-2 2.5 2 5 2 2.5-2 5-2M3 18c2.5 0 2.5 2 5 2s2.5-2 5-2 2.5 2 5 2 2.5-2 5-2"/></symbol>
+      <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5Z"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 13v6H5V6h6"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 10v7M12 7v.1"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h16v16H4V4ZM4 9h16M4 15h16M9 4v16M15 4v16"/></symbol>
+      <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.3 8 8 9 4.7-1 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.3 2.3 4.7-5"/></symbol>
+      <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+    </defs>
+  </svg>
+  <div class="boot" id="boot">
+    <div class="boot-radar"><i></i><i></i><b></b><span></span></div>
+    <div class="boot-brand">澜海 <b>LANHAI</b></div>
+    <div class="boot-sub">接入公开地理、法律、气象与叙事数据…</div>
+    <div class="boot-line"><span></span></div>
+    <div class="boot-note">PUBLIC DATA · SYNTHETIC SCENARIO · HUMAN-IN-THE-LOOP</div>
+  </div>
+  <div class="app hidden" id="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">
+          <svg viewBox="0 0 44 44" aria-hidden="true">
+            <path d="M22 4 38 13v18L22 40 6 31V13L22 4Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M22 10 32 15.5v11L22 32l-10-5.5v-11L22 10Z" fill="none" stroke="currentColor" stroke-width=".9" opacity=".7"/>
+            <path d="M12 26c4 0 4-3 8-3s4 3 8 3 4-3 8-3" fill="none" stroke="currentColor" stroke-width="1.2"/>
+            <circle cx="22" cy="21" r="2.4" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <div class="brand-name">澜海 <span>LANHAI</span></div>
+          <div class="brand-sub">南海海警联合执法 · 辅助决策演示</div>
+        </div>
+      </div>
+      <div class="mission">
+        <span class="mission-kicker">ACTIVE SCENARIO</span>
+        <b>2026-11 南海多域执法演练</b>
+        <span class="mission-tag">SYNTHETIC · PUBLIC DATA</span>
+      </div>
+      <div class="top-actions">
+        <div class="source-chips">
+          <span class="source-chip"><i class="dot live"></i>WX <b id="wxMode">LIVE</b></span>
+          <span class="source-chip"><i class="dot"></i>GDELT <b id="newsMode">CACHE</b></span>
+          <span class="source-chip"><i class="dot amber"></i>AIS <b>DEMO</b></span>
+        </div>
+        <div class="clock-block">
+          <span class="clock-label">SCENARIO CLOCK · CST</span>
+          <b id="clock">2026-11-06 14:00</b>
+          <em id="clockOffset">T+14:00</em>
+        </div>
+        <button class="search-trigger" id="searchBtn" title="搜索（Ctrl+K）">
+          <svg><use href="#i-search"/></svg><span>搜索对象 / 法规 / 事件</span><kbd>⌘K</kbd>
+        </button>
+        <div class="role-wrap">
+          <label for="role">角色</label>
+          <select id="role" class="select compact">
+            <option value="commander">指挥员</option>
+            <option value="legal">法制</option>
+            <option value="staff">参谋</option>
+            <option value="observer">观察员</option>
+          </select>
+        </div>
+        <div class="operator"><div class="avatar">指</div><div><b>联合值班</b><span>JOINT WATCH</span></div></div>
+      </div>
+    </header>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="side-scroll">
+          <div class="nav-label">态势感知</div>
+          <nav class="nav" id="nav">
+            <button class="nav-item active" data-view="map" data-mode="overview"><svg><use href="#i-globe"/></svg><span>态势总览</span><i></i></button>
+            <button class="nav-item" data-view="arch"><svg><use href="#i-grid"/></svg><span>分层架构</span><b class="nav-badge">V2</b></button>
+            <button class="nav-item" data-view="map" data-mode="focus"><svg><use href="#i-layers"/></svg><span>3D 海区</span><b class="nav-badge">3D</b></button>
+            <button class="nav-item" data-view="features"><svg><use href="#i-target"/></svg><span>岛礁库</span><b data-count="features">137</b></button>
+            <button class="nav-item" data-view="task"><svg><use href="#i-spark"/></svg><span>智能任务</span><b class="nav-badge">AGENTS</b></button>
+            <button class="nav-item" data-view="vessels"><svg><use href="#i-ship"/></svg><span>舰船本体</span><b data-count="vessels">37</b></button>
+            <button class="nav-item" data-view="incidents"><svg><use href="#i-alert"/></svg><span>事件与威胁</span><b data-count="incidents">10</b></button>
+            <button class="nav-item" data-view="warnings"><svg><use href="#i-alert"/></svg><span>预警中心</span><b data-count="warnings">—</b></button>
+          </nav>
+          <div class="nav-label">规则与方案</div>
+          <nav class="nav">
+            <button class="nav-item" data-view="legal"><svg><use href="#i-scale"/></svg><span>法律规则</span><b data-count="rules">27</b></button>
+            <button class="nav-item" data-view="cognitive"><svg><use href="#i-broadcast"/></svg><span>认知态势</span><b data-count="narratives">9</b></button>
+            <button class="nav-item" data-view="plans"><svg><use href="#i-plan"/></svg><span>联合方案</span><i class="nav-live"></i></button>
+            <button class="nav-item" data-view="data"><svg><use href="#i-db"/></svg><span>数据治理</span><b data-count="sources">17</b></button>
+          </nav>
+          <div class="nav-label">态势速览</div>
+          <div class="mini-stats" id="miniStats">
+            <div><span>高风险事件</span><b id="miniHigh">—</b></div>
+            <div class="meter red"><i id="miniHighBar" style="width:0%"></i></div>
+            <div><span>舰船在航</span><b id="miniVessels">—</b></div>
+            <div class="meter teal"><i id="miniVesselBar" style="width:0%"></i></div>
+            <div><span>证据链完整度</span><b id="miniEvidence">—</b></div>
+            <div class="meter amber"><i id="miniEvidenceBar" style="width:0%"></i></div>
+          </div>
+          <div class="side-note">
+            <svg><use href="#i-shield"/></svg>
+            <div><b>数据边界</b><span>公开数据 · 合成场景 · 人工授权</span></div>
+          </div>
+        </div>
+        <div class="side-foot">
+          <div class="exercise-seal"><span>DEMO</span><b>NOT FOR OPERATIONS</b></div>
+          <div class="side-legend">
+            <span><i class="dot teal"></i>中国</span>
+            <span><i class="dot blue"></i>菲律宾</span>
+            <span><i class="dot red"></i>越南</span>
+            <span><i class="dot green"></i>马来西亚</span>
+          </div>
+        </div>
+      </aside>
+      <main class="main" id="main">
+        <nav class="breadcrumb" id="breadcrumb" aria-label="面包屑导航"></nav>
+        <div class="view-stack" id="viewStack">
+        <section class="view active" id="view-map">
+          <div class="map-stage" id="mapStage">
+            <div class="globe-host" id="globeHost"></div>
+            <div class="chart-host hidden" id="chartHost"></div>
+            <div class="map-topline">
+              <div class="map-title">
+                <span class="eyebrow" id="mapEyebrow">OPERATIONAL PICTURE / SCS</span>
+                <h1 id="mapTitle">南海联合执法态势</h1>
+                <span class="map-sub" id="mapSub">3D WebGIS · 公开地名与合成目标</span>
+              </div>
+              <div class="map-actions">
+                <div class="segmented" id="viewToggle">
+                  <button class="active" data-map="3d">3D 地球</button>
+                  <button data-map="2d">2D 战术图</button>
+                </div>
+                <button class="ghost-btn" id="layerBtn"><svg><use href="#i-layers"/></svg>图层</button>
+                <button class="ghost-btn" id="focusBtn"><svg><use href="#i-target"/></svg>聚焦南沙</button>
+              </div>
+            </div>
+            <div class="map-kpis" id="mapKpis">
+              <button type="button" class="kpi" data-link-view="vessels" title="打开舰船本体"><span>在航目标</span><b id="kpiVessels">—</b><em>DEMO TRACKS ↗</em></button>
+              <button type="button" class="kpi" data-link-view="incidents" title="打开事件与威胁"><span>活跃事件</span><b id="kpiIncidents">—</b><em id="kpiIncidentsSub">—</em></button>
+              <button type="button" class="kpi warning" data-link-view="incidents" title="打开高风险事件"><span>高风险</span><b id="kpiHigh">—</b><em>THREAT ≥ 66 ↗</em></button>
+              <button type="button" class="kpi" data-link-view="data" title="打开数据治理"><span>数据源</span><b id="kpiSources">—</b><em id="kpiWx">WX LIVE</em></button>
+            </div>
+            <div class="map-tools">
+              <button class="icon-btn" id="zoomIn" title="放大"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+              <button class="icon-btn" id="zoomOut" title="缩小"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+              <button class="icon-btn" id="resetView" title="复位视角"><svg><use href="#i-target"/></svg></button>
+            </div>
+            <div class="map-legend" id="mapLegend">
+              <div class="legend-head"><span>海区风险</span><b>ANALYTIC OVERLAY</b></div>
+              <div class="legend-row"><i class="sq" style="--c:#e05555"></i>高敏感 / 高风险</div>
+              <div class="legend-row"><i class="sq" style="--c:#e0a052"></i>较高 / 重点监测</div>
+              <div class="legend-row"><i class="sq" style="--c:#4aa3c7"></i>常规 / 关注</div>
+              <div class="legend-divider"></div>
+              <div class="legend-row"><i class="ring"></i>12 / 24 / 200 海里主张环</div>
+              <div class="legend-row"><i class="dash"></i>法律地位争议（虚线）</div>
+              <div class="legend-foot">海区为分析图层，不是主权边界</div>
+            </div>
+            <div class="layer-panel hidden" id="layerPanel">
+              <div class="panel-head"><b>图层控制</b><button class="icon-btn small" id="layerClose"><svg><use href="#i-close"/></svg></button></div>
+              <label class="layer-toggle"><input type="checkbox" data-layer="seaAreas" checked><span>海区划分</span><em>11 areas</em></label>
+              <label class="layer-toggle"><input type="checkbox" data-layer="zones" checked><span>12 / 24 / 200 海里</span><em>claim rings</em></label>
+              <label class="layer-toggle"><input type="checkbox" data-layer="features" checked><span>岛礁与占有状态</span><em>57 features</em></label>
+              <label class="layer-toggle"><input type="checkbox" data-layer="vessels" checked><span>舰船目标</span><em>37 contacts</em></label>
+              <label class="layer-toggle"><input type="checkbox" data-layer="tracks" checked><span>动态轨迹</span><em>49 points / 24h</em></label>
+              <label class="layer-toggle"><input type="checkbox" data-layer="grid"><span>责任网格</span><em>2° cells</em></label>
+              <label class="layer-toggle"><input type="checkbox" data-layer="weather"><span>海况 / 浪向</span><em>Open-Meteo</em></label>
+              <label class="layer-toggle"><input type="checkbox" data-layer="labels" checked><span>标注</span><em>auto collision</em></label>
+              <div class="panel-note">合成轨迹仅用于演示；未接入真实 AIS。</div>
+            </div>
+            <div class="timebar" id="timebar">
+              <button class="icon-btn" id="playBtn" title="播放 / 暂停"><svg><use href="#i-play"/></svg></button>
+              <div class="time-copy"><b id="timeLabel">14:00</b><span>轨迹回放 · 过去 24 小时</span></div>
+              <input type="range" id="timeSlider" min="0" max="100" value="100" aria-label="轨迹时间">
+              <button class="ghost-btn slim" id="liveBtn">回到当前</button>
+            </div>
+            <div class="map-hint" id="mapHint">
+              <svg><use href="#i-info"/></svg>
+              <span>点击岛礁查看法律属性与主张；点击舰船查看本体与轨迹。</span>
+            </div>
+          </div>
+        </section>
+        <section class="view page-view" id="view-arch">
+          <div class="page-head">
+            <div><span class="eyebrow">PALANTIR-STYLE DYNAMIC ONTOLOGY / FOUR LAYERS</span><h1>四层架构与运行平面</h1><p>数据层 → 动态本体层 → AGENT/SKILL/编排层 → 业务层。层间通过窄接口隔离；SKILL 可动态加载并调用本体动作/函数；编排运行全程留档。</p></div>
+            <div class="page-actions"><span class="model-chip teal" id="archVersion">v2.0.0</span><button class="ghost-btn" id="refreshArch">刷新架构</button><button class="primary-btn" id="runWatchBtn">运行值班编排<svg><use href="#i-spark"/></svg></button></div>
+          </div>
+          <div class="layer-flow" id="layerFlow">
+            <button type="button" class="layer-card" data-link-view="data" title="打开数据治理"><span>01</span><b>数据层</b><em>Data</em><i id="archData">—</i></button>
+            <div class="layer-arrow">→</div>
+            <button type="button" class="layer-card" data-link-view="arch" data-link-hash="ontologyPanel" title="查看动态本体"><span>02</span><b>动态本体层</b><em>Ontology</em><i id="archOntology">—</i></button>
+            <div class="layer-arrow">→</div>
+            <button type="button" class="layer-card" data-link-view="arch" data-link-hash="agentPanel" title="查看 Agent / SKILL"><span>03</span><b>AGENT 管理层</b><em>Agents / Skills / Orchestration</em><i id="archAgent">—</i></button>
+            <div class="layer-arrow">→</div>
+            <button type="button" class="layer-card" data-link-view="arch" data-link-hash="businessPanel" title="查看业务层服务"><span>04</span><b>业务层</b><em>Business</em><i id="archBusiness">—</i></button>
+          </div>
+          <div class="arch-grid">
+            <div class="panel-card span2" id="ontologyPanel">
+              <div class="panel-head"><b>动态本体 / OBJECT–LINK–ACTION–FUNCTION</b><span id="ontologyMeta">—</span></div>
+              <div class="ontology-summary" id="ontologySummary"></div>
+              <div class="ontology-type-grid" id="ontologyTypes"></div>
+              <div class="ontology-actions" id="ontologyActions"></div>
+            </div>
+            <div class="panel-card" id="agentPanel">
+              <div class="panel-head"><b>AGENT / SKILL</b><span id="agentLayerMeta">—</span></div>
+              <div class="arch-agent-list" id="archAgents"></div>
+              <div class="arch-subhead">SKILL 能力库 <span id="skillMeta">—</span></div>
+              <div class="skill-list" id="archSkills"></div>
+            </div>
+            <div class="panel-card" id="orchestrationPanel">
+              <div class="panel-head"><b>编排引擎 / ORCHESTRATION</b><span>DAG · ROLE-GATED</span></div>
+              <div class="orch-list" id="orchList"></div>
+              <div class="arch-subhead">运行记录 <span id="runMeta">—</span></div>
+              <div class="run-list" id="runList"></div>
+            </div>
+            <div class="panel-card span2" id="businessPanel">
+              <div class="panel-head"><b>业务层服务 / BUSINESS SERVICES</b><span>situation · threat · warning · legal · cognitive · plan</span></div>
+              <div class="business-grid" id="businessGrid"></div>
+            </div>
+            <div class="panel-card span2">
+              <div class="panel-head"><b>层间接口与数据融合</b><span>UNIFIED CONTRACTS</span></div>
+              <div class="interface-grid" id="interfaceGrid"></div>
+            </div>
+          </div>
+          <div id="archResult"></div>
+        </section>
+        <section class="view page-view" id="view-warnings">
+          <div class="page-head">
+            <div><span class="eyebrow">BUSINESS LAYER / WARNING SERVICE</span><h1>预警中心</h1><p>由事件威胁、海域法律属性、AIS 状态、海况、叙事压力与数据时效共同生成。预警是审查触发器，不是行动命令。</p></div>
+            <div class="page-actions"><span class="model-chip amber" id="warningMeta">—</span><button class="ghost-btn" id="refreshWarnings">重新扫描</button></div>
+          </div>
+          <div class="warning-summary" id="warningSummary"></div>
+          <div class="warning-layout">
+            <div class="warning-list" id="warningList"></div>
+            <aside class="warning-rail">
+              <div class="panel-card"><div class="panel-head"><b>预警规则</b><span>DECLARATIVE</span></div>
+                <div class="guardrail"><li><b>BR-001</b>争议海域强制措施降级</li><li><b>BR-002</b>军用舰艇豁免</li><li><b>BR-003</b>高升级风险</li><li><b>BR-004</b>AIS 证据缺口</li><li><b>BR-005</b>高海况安全</li><li><b>BR-006</b>合成轨迹不作真实证据</li></div>
+              </div>
+              <div class="panel-card"><div class="panel-head"><b>业务层边界</b><span>HUMAN REVIEW</span></div><div class="legal-caveat">预警只用于触发人工复核、法制审核与降级沟通；不得作为使用武力或强制措施的唯一依据。</div></div>
+            </aside>
+          </div>
+        </section>
+        <section class="view page-view" id="view-features">
+          <div class="page-head">
+            <div><span class="eyebrow">GAZETTEER / PROVENANCE</span><h1>岛礁与公共地名库</h1><p>57 个人工整理记录 + 80 个 OSM 公共地名补充。人工记录含主张/控制/设施/法律属性；OSM 记录仅名称与坐标，不推断主权或占有。</p></div>
+            <div class="page-actions">
+              <div class="stat-inline"><b id="featureTotal">137</b><span>条记录</span></div>
+              <div class="stat-inline"><b id="featureCurated">57</b><span>人工整理</span></div>
+              <div class="stat-inline"><b id="featureOsm">80</b><span>OSM 地名</span></div>
+              <a class="ghost-btn" href="/api/export/features.csv">导出 CSV</a>
+            </div>
+          </div>
+          <div class="toolbar">
+            <div class="search-inline"><svg><use href="#i-search"/></svg><input id="featureSearch" placeholder="搜索岛礁中文名、英文名、编号…"></div>
+            <div class="filter-group" id="featureFilters">
+              <button class="chip active" data-feature-status="all">全部</button>
+              <button class="chip" data-feature-status="curated">人工整理</button>
+              <button class="chip" data-feature-status="osm_public">OSM 公共地名</button>
+            </div>
+            <span class="toolbar-note" id="featureCount">—</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="featureTable">
+              <thead><tr><th>岛礁 / 地名</th><th>类型</th><th>坐标</th><th>公开控制方</th><th>主张方</th><th>法律属性</th><th>数据状态</th><th>关联事件</th><th>置信度</th><th></th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <div class="page-foot-note"><svg><use href="#i-info"/></svg>坐标为公开资料近似值，精度约 0.01–0.05°；不能用于精确划界或航行。OSM 仅作为公开地名补充，系统不据此裁决主权。</div>
+        </section>
+        <section class="view page-view" id="view-task">
+          <div class="page-head">
+            <div><span class="eyebrow">MULTI-AGENT / PERSONALIZED TASK COMPILER</span><h1>智能任务工作台</h1><p>用自然语言描述目标、对象、约束与时限；任务规划、数据核验、法律、风险、物理、认知、红队与报告智能体协同生成可审查方案。</p></div>
+            <div class="page-actions"><span class="model-chip teal" id="agentModeChip">RULE ENGINE + OPTIONAL LLM</span></div>
+          </div>
+          <div class="task-layout">
+            <div class="task-left">
+              <div class="panel-card">
+                <div class="panel-head"><b>任务需求 / USER BRIEF</b><span>自然语言 · 可审计</span></div>
+                <textarea id="taskInput" class="task-textarea" rows="7" placeholder="例如：针对仁爱礁补给编队，生成未来24小时联合执法方案。避免登临，优先取证和降级，中英双语，并邀请第三方观察。"></textarea>
+                <div class="task-examples" id="taskExamples">
+                  <button data-task-example="仁爱礁">仁爱礁补给</button>
+                  <button data-task-example="铁线礁">铁线礁登礁</button>
+                  <button data-task-example="万安滩">万安滩调查船</button>
+                  <button data-task-example="黄岩岛">黄岩岛渔船群</button>
+                  <button data-task-example="外军">外军军舰通过</button>
+                </div>
+                <div class="task-options">
+                  <label>风险偏好
+                    <select id="taskRisk" class="select compact"><option value="低">低 / 优先降级</option><option value="中" selected>中 / 平衡</option><option value="高">高 / 强化执法</option></select>
+                  </label>
+                  <label>时间窗口
+                    <select id="taskWindow" class="select compact"><option value="6">6 小时</option><option value="24" selected>24 小时</option><option value="48">48 小时</option><option value="72">72 小时</option></select>
+                  </label>
+                  <label>语言
+                    <select id="taskLanguage" class="select compact"><option value="zh" selected>中文</option><option value="bilingual">中英双语</option><option value="en">英文</option></select>
+                  </label>
+                </div>
+                <div class="task-constraints" id="taskConstraints">
+                  <label><input type="checkbox" value="avoid_boarding"> 避免登临</label>
+                  <label><input type="checkbox" value="avoid_force"> 避免武力</label>
+                  <label><input type="checkbox" value="minimize_escalation" checked> 优先降级</label>
+                  <label><input type="checkbox" value="preserve_evidence" checked> 证据先行</label>
+                  <label><input type="checkbox" value="third_party"> 第三方观察</label>
+                  <label><input type="checkbox" value="bilingual"> 双语信息</label>
+                  <label><input type="checkbox" value="no_publicity"> 暂不公开</label>
+                </div>
+                <div class="task-run-row">
+                  <button class="ghost-btn" id="parseTaskBtn">解析任务</button>
+                  <button class="primary-btn" id="runTaskBtn">运行多智能体<svg><use href="#i-spark"/></svg></button>
+                  <span class="tiny" id="taskRunHint">角色：指挥员</span>
+                </div>
+                <div class="task-parse" id="taskParse">
+                  <div class="tiny">解析结果会显示在这里：目标、意图、约束、时间窗、需要澄清的问题。</div>
+                </div>
+              </div>
+              <div class="panel-card">
+                <div class="panel-head"><b>智能体编队 / AGENT ROSTER</b><span id="agentRosterMeta">—</span></div>
+                <div class="agent-roster" id="agentRoster"></div>
+                <div class="panel-note">模型绑定在 <span class="mono">lanhai/config/agents.json</span>；支持 DeepSeek / 通义千问 / OpenAI / Ollama 的 OpenAI-compatible 接口。无密钥时自动回退本地规则引擎，不会伪造“已调用大模型”。</div>
+              </div>
+              <div class="panel-card">
+                <div class="panel-head"><b>任务历史</b><span id="taskHistoryMeta">—</span></div>
+                <div class="task-history" id="taskHistory"></div>
+              </div>
+            </div>
+            <div class="task-right">
+              <div id="taskResult">
+                <div class="empty-state" style="height:360px"><svg><use href="#i-spark"/></svg><b>等待任务</b><span>输入需求并运行，系统会展示任务简报、智能体日志、方案效果与红队问题。</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="view page-view" id="view-vessels">
+          <div class="page-head">
+            <div><span class="eyebrow">ONTOLOGY / FLEET</span><h1>舰船本体信息库</h1><p>公开舰级参考 + 合成演示编成 + 公开命名参考舰。演示目标含 24 小时合成轨迹；公开参考舰只收录公开舰体资料，不含轨迹或部署信息。</p></div>
+            <div class="page-actions">
+              <div class="stat-inline"><b id="vesselTotal">37</b><span>演示目标</span></div>
+              <div class="stat-inline"><b id="refTotal">15</b><span>公开参考舰</span></div>
+              <button class="ghost-btn" id="vesselExport">导出本体 JSON</button>
+            </div>
+          </div>
+          <div class="toolbar">
+            <div class="search-inline"><svg><use href="#i-search"/></svg><input id="vesselSearch" placeholder="搜索舰名、舷号、操作方、国家…"></div>
+            <div class="filter-group" id="vesselTabs">
+              <button class="chip active" data-vessel-tab="demo">演示编成</button>
+              <button class="chip" data-vessel-tab="reference">公开参考舰</button>
+            </div>
+            <div class="filter-group" id="vesselFilters">
+              <button class="chip active" data-filter="all">全部</button>
+              <button class="chip" data-filter="coast_guard">海警 / 执法</button>
+              <button class="chip" data-filter="navy">海军</button>
+              <button class="chip" data-filter="fishing">渔船</button>
+              <button class="chip" data-filter="research">调查船</button>
+              <button class="chip" data-filter="unknown">不明</button>
+            </div>
+            <span class="toolbar-note" id="vesselCount">—</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="vesselTable">
+              <thead><tr><th>目标</th><th>操作方 / 船旗</th><th>类别</th><th>舰级</th><th>当前位置</th><th>最近岛礁</th><th>海域</th><th>轨迹</th><th></th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <div class="page-foot-note"><svg><use href="#i-info"/></svg>“演示编成”的舷号、MMSI、呼号与轨迹为合成；“公开参考舰”只收录公开命名舰与近似公开参数，不含轨迹、部署或武器运用数据。所有舰级参数以官方发布为准。</div>
+        </section>
+        <section class="view page-view" id="view-incidents">
+          <div class="page-head">
+            <div><span class="eyebrow">THREAT BOARD / LEGAL GATE</span><h1>事件与威胁评估</h1><p>透明加权模型：海域敏感度、目标类型、行为异常、距离、证据、历史、叙事与海况。评分不是敌意预测。</p></div>
+            <div class="page-actions"><span class="model-chip">MODEL v1.0 · EXPLAINABLE</span></div>
+          </div>
+          <div class="incident-layout">
+            <div class="incident-list" id="incidentList"></div>
+            <div class="incident-detail" id="incidentDetail">
+              <div class="empty-state"><svg><use href="#i-alert"/></svg><b>选择左侧事件</b><span>查看威胁因子、海域法律属性与可选执法措施。</span></div>
+            </div>
+          </div>
+        </section>
+        <section class="view page-view" id="view-legal">
+          <div class="page-head">
+            <div><span class="eyebrow">LEGAL OS / ZONE ENGINE</span><h1>法律规则与海域制度</h1><p>12 / 24 / 200 海里制度、岛礁法律属性、海警执法措施与武力使用边界。规则只提供选项，不创设权限。</p></div>
+            <div class="page-actions"><span class="model-chip amber">REFERENCE · NOT LEGAL ADVICE</span></div>
+          </div>
+          <div class="zone-bands" id="zoneBands"></div>
+          <div class="legal-layout">
+            <div class="legal-main">
+              <div class="seg-tabs" id="legalTabs">
+                <button class="active" data-legal-tab="rules">行动规则库</button>
+                <button data-legal-tab="instruments">法律文本</button>
+                <button data-legal-tab="documents">全文库</button>
+                <button data-legal-tab="prohibited">禁止事项</button>
+              </div>
+              <div id="legalContent"></div>
+            </div>
+            <aside class="legal-rail">
+              <div class="rail-section">
+                <div class="section-label">执法闸门</div>
+                <div class="gate-list">
+                  <div><b>G1</b><span>法制审核</span><em>登临 / 驱离 / 扣押前</em></div>
+                  <div><b>G2</b><span>指挥员授权</span><em>拦阻 / 警告升级前</em></div>
+                  <div><b>G3</b><span>上级 + 外交</span><em>扣押 / 军舰 / 争议海域</em></div>
+                  <div><b>G4</b><span>降级触发</span><em>伤亡 / 碰撞 / 商船受阻</em></div>
+                </div>
+              </div>
+              <div class="rail-section">
+                <div class="section-label">12 / 24 / 200 海里制度</div>
+                <div class="zone-mini">
+                  <div><i style="--c:#35d6c8"></i><b>12 nm</b><span>领海 · 主权</span><em>无害通过</em></div>
+                  <div><i style="--c:#e7b45b"></i><b>24 nm</b><span>毗连区 · 特定事项</span><em>海关/移民/卫生</em></div>
+                  <div><i style="--c:#5ba7e8"></i><b>200 nm</b><span>专属经济区</span><em>资源/科研/环保</em></div>
+                </div>
+              </div>
+              <div class="legal-caveat">岛礁法律属性存在争议。低潮高地、人工设施与岩礁不当然产生领海或专属经济区；系统对争议海域默认降级为监视、取证与外交沟通。</div>
+            </aside>
+          </div>
+        </section>
+        <section class="view page-view" id="view-cognitive">
+          <div class="page-head">
+            <div><span class="eyebrow">COGNITIVE DOMAIN / ATTRIBUTABLE COMMUNICATION</span><h1>认知态势与公共沟通</h1><p>叙事聚类、来源网络、语调与事件关联。只支持真实、可归因、可核验的公共沟通；禁止虚假信息与隐蔽账号。</p></div>
+            <div class="page-actions"><span class="model-chip teal">TRUTHFUL · ATTRIBUTABLE · VERIFIABLE</span></div>
+          </div>
+          <div class="cog-top">
+            <div class="cog-metric"><span>叙事簇</span><b id="cogNarratives">9</b><em>NARRATIVE CLUSTERS</em></div>
+            <div class="cog-metric"><span>关联报道</span><b id="cogPosts">16</b><em>PUBLIC ITEMS</em></div>
+            <div class="cog-metric"><span>平均语调</span><b id="cogTone">—</b><em>GDELT / DEMO</em></div>
+            <div class="cog-metric"><span>最高关联</span><b id="cogTop">—</b><em>CROSS-MODAL</em></div>
+            <div class="cog-metric"><span>虚假信息风险</span><b id="cogRisk">—</b><em>HUMAN REVIEW</em></div>
+          </div>
+          <div class="cog-layout">
+            <div class="cog-main">
+              <div class="panel-card">
+                <div class="panel-head"><b>叙事簇与语调</b><span>按关联报道加权</span></div>
+                <div class="narrative-bars" id="narrativeBars"></div>
+              </div>
+              <div class="panel-card">
+                <div class="panel-head"><b>事件—叙事关联</b><span>共现 + 语调 + 时间窗</span></div>
+                <div class="correlation-list" id="correlationList"></div>
+              </div>
+            </div>
+            <aside class="cog-rail">
+              <div class="panel-card graph-card">
+                <div class="panel-head"><b>来源—叙事网络</b><span id="graphMeta">—</span></div>
+                <canvas id="graphCanvas" height="260"></canvas>
+                <div class="graph-legend"><span><i style="--c:#e8b45a"></i>叙事</span><span><i style="--c:#5aa7ff"></i>来源</span><span><i style="--c:#6ad6c7"></i>岛礁/舰船</span></div>
+              </div>
+              <div class="panel-card">
+                <div class="panel-head"><b>沟通护栏</b><span>HUMAN APPROVAL</span></div>
+                <ul class="guardrail">
+                  <li><b>真实</b>只使用可核验事实与原始影像</li>
+                  <li><b>归因</b>不使用隐蔽账号、机器人放大</li>
+                  <li><b>比例</b>不攻击个人、不泄露隐私、不煽动</li>
+                  <li><b>纠错</b>发现错误时公开更正并说明</li>
+                  <li><b>第三方</b>邀请观察与独立核验</li>
+                </ul>
+              </div>
+              <div class="panel-card">
+                <div class="panel-head"><b>建议公共信息</b><span>DRAFT ONLY</span></div>
+                <div class="message-drafts" id="messageDrafts"></div>
+              </div>
+            </aside>
+          </div>
+        </section>
+        <section class="view page-view" id="view-plans">
+          <div class="page-head">
+            <div><span class="eyebrow">JOINT EFFECT / PHYSICAL × COGNITIVE</span><h1>联合行动方案</h1><p>物理执法与可归因公共沟通共用一条时间轴、一套证据包、一道法律闸门。协同指数不是胜率。</p></div>
+            <div class="page-actions"><button class="primary-btn" id="newPlanBtn"><svg><use href="#i-plan"/></svg>从事件生成</button></div>
+          </div>
+          <div class="plans-layout">
+            <div class="plans-list" id="plansList"></div>
+            <div class="plan-detail" id="planDetail">
+              <div class="empty-state"><svg><use href="#i-plan"/></svg><b>尚未生成方案</b><span>从「事件与威胁」或地图选中对象生成一份双域联合方案。</span></div>
+            </div>
+          </div>
+        </section>
+        <section class="view page-view" id="view-data">
+          <div class="page-head">
+            <div><span class="eyebrow">PROVENANCE / AUDIT / LIVE ADAPTERS</span><h1>数据治理与来源</h1><p>公开来源、授权状态、刷新记录与 SHA-256 哈希链审计。错误会如实记录，不伪装成成功。</p></div>
+            <div class="page-actions">
+              <button class="ghost-btn" id="validateData"><svg><use href="#i-check"/></svg>校验数据</button>
+              <button class="ghost-btn" id="refreshWeather"><svg><use href="#i-wave"/></svg>刷新海况</button>
+              <button class="ghost-btn" id="refreshNews"><svg><use href="#i-broadcast"/></svg>抓取新闻</button>
+              <button class="primary-btn" id="refreshAll"><svg><use href="#i-layers"/></svg>一键更新全部</button>
+            </div>
+          </div>
+          <div class="data-summary" id="dataSummary"></div>
+          <div class="data-grid">
+            <div class="panel-card span2">
+              <div class="panel-head"><b>数据校验与时效</b><span id="validationMeta">SCHEMA · COORD · REF · SHA-256</span></div>
+              <div id="validationSummary"></div>
+              <div class="validation-list" id="validationList"></div>
+            </div>
+            <div class="panel-card span2">
+              <div class="panel-head"><b>数据源登记</b><span>PUBLIC · LICENSED · SYNTHETIC</span></div>
+              <div class="source-list" id="sourceList"></div>
+            </div>
+            <div class="panel-card">
+              <div class="panel-head"><b>运行状态</b><span id="healthMeta">—</span></div>
+              <div class="health-grid" id="healthGrid"></div>
+            </div>
+            <div class="panel-card span2">
+              <div class="panel-head"><b>哈希链审计</b><span id="auditMeta">SHA-256 · GENESIS</span></div>
+              <div class="audit-list" id="auditList"></div>
+            </div>
+            <div class="panel-card">
+              <div class="panel-head"><b>采集记录</b><span>INGEST RUNS</span></div>
+              <div class="ingest-list" id="ingestList"></div>
+            </div>
+          </div>
+          <div class="boundary-card">
+            <svg><use href="#i-shield"/></svg>
+            <div><b>系统边界</b><p id="boundaryText">—</p></div>
+          </div>
+        </section>
+        </div>
+      </main>
+      <aside class="context-rail" id="mapRail">
+        <div class="rail-head">
+          <div><span class="eyebrow" id="railEyebrow">CONTEXT RAIL / WATCH SUMMARY</span><h2 id="railTitle">态势与上下文</h2></div>
+          <span class="rail-live"><i></i>LIVE</span>
+        </div>
+        <div class="rail-scroll">
+          <div class="rail-page-context" id="railPageContext"></div>
+          <div class="rail-section rail-object-context" id="railSelected">
+            <div class="section-label">选中对象 <span>ALL OBJECTS</span></div>
+            <select class="select object-picker" id="objectPicker" aria-label="选择全部对象"><option>加载对象目录…</option></select>
+            <div class="selected-card" id="selectedCard">加载中…</div>
+            <div class="object-actions" id="railObjectActions">
+              <button type="button" data-object-action="focus">聚焦</button>
+              <button type="button" data-object-action="detail">详情</button>
+              <button type="button" data-object-action="plan">方案</button>
+              <button type="button" data-object-action="legal">法律</button>
+            </div>
+            <div class="rail-object-detail" id="railObjectDetail"><div class="tiny">点击中央地图、表格或上方对象目录，详情将在此动态展开。</div></div>
+          </div>
+          <div class="rail-section rail-threat-context">
+            <div class="section-label">威胁排序 <span id="railThreatCount">—</span></div>
+            <div class="threat-list" id="threatList"></div>
+          </div>
+          <div class="rail-section rail-warning-context">
+            <div class="section-label">相关预警 <span id="railWarningCount">—</span></div>
+            <div class="rail-warning-list" id="railWarnings"></div>
+          </div>
+          <div class="rail-section rail-area-context">
+            <div class="section-label">海区态势</div>
+            <div class="area-list" id="areaList"></div>
+          </div>
+          <div class="rail-section">
+            <div class="section-label">数据与系统状态</div>
+            <div class="freshness" id="freshness"></div>
+            <div class="rail-system" id="railSystem"></div>
+          </div>
+          <div class="rail-section">
+            <div class="section-label">快速导航</div>
+            <div class="rail-nav" id="railNav">
+              <button data-go="arch"><svg><use href="#i-grid"/></svg>四层架构</button>
+              <button data-go="warnings"><svg><use href="#i-alert"/></svg>预警中心</button>
+              <button data-go="task"><svg><use href="#i-spark"/></svg>智能任务</button>
+              <button data-go="data"><svg><use href="#i-db"/></svg>数据治理</button>
+            </div>
+          </div>
+          <div class="rail-actions">
+            <button class="primary-btn" id="quickPlan">生成联合方案<svg><use href="#i-chevron"/></svg></button>
+            <button class="ghost-btn" id="quickLegal">查看法律依据</button>
+          </div>
+          <div class="rail-disclaimer">演示系统 · 非作战系统 · 所有强制措施需人工授权</div>
+        </div>
+      </aside>
+    </div>
+    <div class="drawer hidden" id="drawer" aria-live="polite">
+      <div class="drawer-head">
+        <div><span class="eyebrow" id="drawerKicker">OBJECT</span><h2 id="drawerTitle">对象详情</h2></div>
+        <button class="icon-btn" id="drawerClose"><svg><use href="#i-close"/></svg></button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+    </div>
+    <div class="drawer-scrim hidden" id="drawerScrim"></div>
+    <div class="toast-wrap" id="toastWrap"></div>
+    <div class="command hidden" id="command">
+      <div class="command-box">
+        <div class="command-input"><svg><use href="#i-search"/></svg><input id="commandInput" placeholder="搜索岛礁、舰船、事件、法规…" autocomplete="off"><kbd>ESC</kbd></div>
+        <div class="command-results" id="commandResults"></div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

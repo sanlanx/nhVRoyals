@@ -1,0 +1,108 @@
+{
+  "providers": {
+    "rule": {
+      "type": "rule",
+      "label": "本地规则引擎",
+      "model": "lanhai-rule-v1",
+      "description": "无需密钥，确定性解析/规则/方案生成；离线可用。"
+    },
+    "deepseek": {
+      "type": "openai",
+      "label": "DeepSeek",
+      "base_url": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "description": "OpenAI-compatible；配置 DEEPSEEK_API_KEY 后启用。"
+    },
+    "qwen": {
+      "type": "openai",
+      "label": "通义千问 / DashScope",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "model": "qwen-plus",
+      "api_key_env": "DASHSCOPE_API_KEY",
+      "description": "OpenAI-compatible；配置 DASHSCOPE_API_KEY 后启用。"
+    },
+    "openai": {
+      "type": "openai",
+      "label": "OpenAI",
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-4.1-mini",
+      "api_key_env": "OPENAI_API_KEY",
+      "description": "OpenAI-compatible；配置 OPENAI_API_KEY 后启用。"
+    },
+    "ollama": {
+      "type": "openai",
+      "label": "本地 Ollama",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "model": "qwen2.5:7b",
+      "api_key_env": "",
+      "description": "本地 OpenAI-compatible 服务；无需云端密钥。"
+    }
+  },
+  "agents": [
+    {
+      "id": "planner",
+      "name": "任务规划智能体",
+      "role": "把自然语言需求解析为任务简报、目标、约束与输出清单。",
+      "provider": "deepseek",
+      "temperature": 0.2,
+      "max_tokens": 1200
+    },
+    {
+      "id": "data",
+      "name": "数据核验智能体",
+      "role": "核对目标、岛礁、舰船、轨迹、来源与置信度，标记情报缺口。",
+      "provider": "rule",
+      "temperature": 0.0,
+      "max_tokens": 600
+    },
+    {
+      "id": "legal",
+      "name": "法律审查智能体",
+      "role": "按海域、目标类别、军事豁免与争议状态筛选执法措施和禁止事项。",
+      "provider": "qwen",
+      "temperature": 0.1,
+      "max_tokens": 1000
+    },
+    {
+      "id": "risk",
+      "name": "风险研判智能体",
+      "role": "解释威胁、升级、叙事压力与海况风险，提出降级触发点。",
+      "provider": "deepseek",
+      "temperature": 0.2,
+      "max_tokens": 800
+    },
+    {
+      "id": "physical",
+      "name": "物理域行动智能体",
+      "role": "从合法选项中编排观察、喊话、警告、拦阻、登临、驱离等物理行动。",
+      "provider": "rule",
+      "temperature": 0.1,
+      "max_tokens": 800
+    },
+    {
+      "id": "cognitive",
+      "name": "认知域沟通智能体",
+      "role": "把物理行动配对为真实、可归因、可核验的公共沟通，并检查伦理护栏。",
+      "provider": "qwen",
+      "temperature": 0.3,
+      "max_tokens": 1000
+    },
+    {
+      "id": "redteam",
+      "name": "红队审查智能体",
+      "role": "从法律、升级、证据、伦理与误判角度挑错，给出阻断/降级建议。",
+      "provider": "openai",
+      "temperature": 0.1,
+      "max_tokens": 900
+    },
+    {
+      "id": "report",
+      "name": "方案报告智能体",
+      "role": "生成任务简报、联合方案摘要和可导出的 Markdown/JSON。",
+      "provider": "deepseek",
+      "temperature": 0.2,
+      "max_tokens": 1200
+    }
+  ]
+}
